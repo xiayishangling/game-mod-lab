@@ -1,0 +1,31 @@
+# Cloudflare Pages 头规则
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+# 页面与数据：改动必须立刻可见
+/卡页.html
+  Cache-Control: no-cache
+/404.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/cards.json
+  Cache-Control: no-cache
+/_mod/*
+  Cache-Control: no-cache
+
+# 构建产物：文件名不带指纹（atlas/model3 里写死的是 .webp），改了必须能取到新版
+/_动图/*
+  Cache-Control: no-cache
+/_thumbs_art/*
+  Cache-Control: no-cache
+/_cards_web/*
+  Cache-Control: no-cache
+/_卡框_详情/*
+  Cache-Control: no-cache
+
+# 第三方运行时：版本固定，可以长缓存
+/_cubism/*
+  Cache-Control: public, max-age=31536000, immutable

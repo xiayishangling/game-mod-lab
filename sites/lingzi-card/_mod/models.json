@@ -1,0 +1,472 @@
+{
+ "10008": {
+  "engine": "spine",
+  "dir": "spi_107003_008",
+  "atlas": "spi_107003_008.atlas.txt",
+  "skel": "spi_107003_008.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -1691,
+   5522,
+   3382
+  ]
+ },
+ "10011": {
+  "engine": "spine",
+  "dir": "spi_101007_011",
+  "atlas": "spi_101007_011.atlas.txt",
+  "skel": "spi_101007_011.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2597,
+   3,
+   5122,
+   2882
+  ]
+ },
+ "10018": {
+  "engine": "spine",
+  "dir": "spi_108003_018",
+  "atlas": "spi_108003_018.atlas.txt",
+  "skel": "spi_108003_018.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2732,
+   436,
+   5122,
+   2882
+  ]
+ },
+ "10021": {
+  "engine": "spine",
+  "dir": "spi_101008_021",
+  "atlas": "spi_101008_021.atlas.txt",
+  "skel": "spi_101008_021.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2561,
+   -1579,
+   5122,
+   3158
+  ]
+ },
+ "10032": {
+  "engine": "cubism",
+  "model": "108002_032",
+  "motion": [
+   "Seg1",
+   0
+  ]
+ },
+ "10037": {
+  "engine": "cubism",
+  "model": "109001_037",
+  "motion": [
+   "Seg1",
+   1
+  ]
+ },
+ "10044": {
+  "engine": "spine",
+  "dir": "spi_108001_044",
+  "atlas": "spi_108001_044.atlas.txt",
+  "skel": "spi_108001_044.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2549,
+   -1444,
+   5122,
+   2882
+  ]
+ },
+ "10071": {
+  "engine": "cubism",
+  "model": "109002_071",
+  "motion": [
+   "Seg2",
+   4
+  ]
+ },
+ "10076": {
+  "engine": "cubism",
+  "model": "111001_076",
+  "motion": [
+   "Seg1",
+   1
+  ]
+ },
+ "10078": {
+  "engine": "spine",
+  "dir": "spi_109001_078",
+  "atlas": "spi_109001_078.atlas.txt",
+  "skel": "spi_109001_078.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -116,
+   -125,
+   5239,
+   3148
+  ]
+ },
+ "10083": {
+  "engine": "cubism",
+  "model": "101014_083",
+  "motion": [
+   "Seg2",
+   2
+  ]
+ },
+ "10084": {
+  "engine": "spine",
+  "dir": "spi_107001_084",
+  "atlas": "spi_107001_084.atlas.txt",
+  "skel": "spi_107001_084.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2431,
+   6,
+   5269,
+   3155
+  ]
+ },
+ "10094": {
+  "engine": "spine",
+  "dir": "spi_109002_094",
+  "atlas": "spi_109002_094.atlas.txt",
+  "skel": "spi_109002_094.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -3105,
+   -1,
+   5808,
+   3392
+  ]
+ },
+ "10095": {
+  "engine": "spine",
+  "dir": "spi_102001_095",
+  "atlas": "spi_102001_095.atlas.txt",
+  "skel": "spi_102001_095.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2646,
+   -7,
+   5123,
+   2884
+  ]
+ },
+ "10098": {
+  "engine": "spine",
+  "dir": "spi_109002_098",
+  "atlas": "spi_109002_098.atlas.txt",
+  "skel": "spi_109002_098.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   60,
+   -2854,
+   5000,
+   2820
+  ]
+ },
+ "10101": {
+  "engine": "spine",
+  "dir": "spi_111001_101",
+  "atlas": "spi_111001_101.atlas.txt",
+  "skel": "spi_111001_101.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2757,
+   -257,
+   5522,
+   3382
+  ]
+ },
+ "10107": {
+  "engine": "spine",
+  "dir": "spi_108002_107",
+  "atlas": "spi_108002_107.atlas.txt",
+  "skel": "spi_108002_107.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -3031,
+   -249,
+   5522,
+   3382
+  ]
+ },
+ "10120": {
+  "engine": "spine",
+  "dir": "spi_101014_120",
+  "atlas": "spi_101014_120.atlas.txt",
+  "skel": "spi_101014_120.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -252,
+   5522,
+   3382
+  ]
+ },
+ "10121": {
+  "engine": "spine",
+  "dir": "spi_101010_121",
+  "atlas": "spi_101010_121.atlas.txt",
+  "skel": "spi_101010_121.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -1478,
+   -141,
+   2761,
+   1691
+  ]
+ },
+ "10122": {
+  "engine": "cubism",
+  "model": "101010_122",
+  "motion": [
+   "Seg1",
+   0
+  ]
+ },
+ "10123": {
+  "engine": "spine",
+  "dir": "spi_101010_123",
+  "atlas": "spi_101010_123.atlas.txt",
+  "skel": "spi_101010_123.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2576,
+   -257,
+   5522,
+   3382
+  ]
+ },
+ "10130": {
+  "engine": "spine",
+  "dir": "spi_112001_130",
+  "atlas": "spi_112001_130.atlas.txt",
+  "skel": "spi_112001_130.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2580,
+   -39,
+   5125,
+   2919
+  ]
+ },
+ "10132": {
+  "engine": "spine",
+  "dir": "spi_107002_132",
+  "atlas": "spi_107002_132.atlas.txt",
+  "skel": "spi_107002_132.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -254,
+   5522,
+   3382
+  ]
+ },
+ "10146": {
+  "engine": "cubism",
+  "model": "107002_146",
+  "motion": [
+   "Seg1",
+   0
+  ]
+ },
+ "10147": {
+  "engine": "cubism",
+  "model": "107003_147",
+  "motion": [
+   "Seg1",
+   5
+  ]
+ },
+ "10149": {
+  "engine": "spine",
+  "dir": "spi_101003_149",
+  "atlas": "spi_101003_149.atlas.txt",
+  "skel": "spi_101003_149.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2696,
+   121,
+   5226,
+   3130
+  ]
+ },
+ "10154": {
+  "engine": "cubism",
+  "model": "103002_154",
+  "motion": [
+   "Seg1",
+   4
+  ]
+ },
+ "10155": {
+  "engine": "spine",
+  "dir": "spi_103002_155",
+  "atlas": "spi_103002_155.atlas.txt",
+  "skel": "spi_103002_155.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2561,
+   0,
+   5122,
+   2882
+  ]
+ },
+ "10170": {
+  "engine": "spine",
+  "dir": "spi_108005_170",
+  "atlas": "spi_108005_170.atlas.txt",
+  "skel": "spi_108005_170.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -253,
+   5522,
+   3382
+  ]
+ },
+ "10175": {
+  "engine": "spine",
+  "dir": "spi_112002_175",
+  "atlas": "spi_112002_175.atlas.txt",
+  "skel": "spi_112002_175.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -1691,
+   5522,
+   3382
+  ]
+ },
+ "10200": {
+  "engine": "spine",
+  "dir": "spi_199008_200",
+  "atlas": "spi_199008_200.atlas.txt",
+  "skel": "spi_199008_200.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2772,
+   -1701,
+   5542,
+   3404
+  ]
+ },
+ "10237": {
+  "engine": "spine",
+  "dir": "spi_1_237",
+  "atlas": "spi_1_237.atlas.txt",
+  "skel": "spi_1_237.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2887,
+   -1,
+   5522,
+   3382
+  ]
+ },
+ "10238": {
+  "engine": "spine",
+  "dir": "spi_1_238",
+  "atlas": "spi_1_238.atlas.txt",
+  "skel": "spi_1_238.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -1691,
+   5522,
+   3382
+  ]
+ },
+ "10239": {
+  "engine": "spine",
+  "dir": "spi_1_239",
+  "atlas": "spi_1_239.atlas.txt",
+  "skel": "spi_1_239.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2697,
+   -1637,
+   5522,
+   3382
+  ]
+ },
+ "10240": {
+  "engine": "spine",
+  "dir": "spi_1_240",
+  "atlas": "spi_1_240.atlas.txt",
+  "skel": "spi_1_240.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -1099,
+   -1,
+   2402,
+   1472
+  ]
+ },
+ "10241": {
+  "engine": "spine",
+  "dir": "spi_1_241",
+  "atlas": "spi_1_241.atlas.txt",
+  "skel": "spi_1_241.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2689,
+   29,
+   5586,
+   3169
+  ]
+ },
+ "10248": {
+  "engine": "spine",
+  "dir": "spi_101008_248",
+  "atlas": "spi_101008_248.atlas.txt",
+  "skel": "spi_101008_248.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -208,
+   5522,
+   3382
+  ]
+ },
+ "10253": {
+  "engine": "spine",
+  "dir": "spi_199001_253",
+  "atlas": "spi_199001_253.atlas.txt",
+  "skel": "spi_199001_253.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2761,
+   -1691,
+   5522,
+   3382
+  ]
+ },
+ "10255": {
+  "engine": "spine",
+  "dir": "spi_112001_255",
+  "atlas": "spi_112001_255.atlas.txt",
+  "skel": "spi_112001_255.skel.txt",
+  "jsonfile": "skeleton.json",
+  "fit": [
+   -2774,
+   -149,
+   5522,
+   3399
+  ]
+ },
+ "10164": {
+  "engine": "cubism",
+  "model": "104001_164",
+  "motion": [
+   "Seg2",
+   0
+  ]
+ }
+}
