@@ -220,7 +220,7 @@
     els.shDec.src = C.DEC[tone];
     var corner = (C.CORNER_TONE && C.CORNER_TONE[tone]) || C.CORNER;   /* 档位角件：R/SR/SSR 三张真图 */
     els.shTr.src = corner; els.shBl.src = corner;
-    /* comp 卡的插图里自带烤死的签名 → 不再叠我们的大字层，避免双签 */
+    /* 插图自带签名（sign = "baked"）时不叠大字层，避免重复签名 */
     els.shLogo.hidden = (c.sign === "baked");
     if (!els.shLogo.hidden) els.shLogo.src = (C.SIGN_IMG && C.SIGN_IMG[C.SIGN[c.stars]]) || C.LOGO(5);
     /* 三态：空置（无大图无骨架）/ 动图（真骨架）/ 静图（大图）

@@ -1,4 +1,4 @@
-/* spine.js —— Spine 动图适配器（绕开 SpinePlayer，直接用 spine-core 渲染）
+/* spine.js —— Spine 动图适配器（加载 spine-player.js 运行时，只用 spine-core 的 SceneRenderer）
  * 素材：_动图/_spine/<dir>/{*skel.txt,*atlas.txt,*.png}
  * 取景：先用 DL* 层的顶点求粗框 → 渲染一帧读像素求真实 alpha 包围盒 → 按真实框 cover
  */
@@ -11,7 +11,7 @@
     if (libP) return libP;
     libP = new Promise(function (res, rej) {
       var s = document.createElement("script");
-      s.src = "_动图/_probe/spine-player.js";
+      s.src = "_动图/_lib/spine-player.js";
       s.onload = res; s.onerror = function () { rej(new Error("spine-player.js 载入失败")); };
       document.head.appendChild(s);
     });
@@ -26,6 +26,7 @@
 
   var _PM = !/[?&]pm=0/.test(location.search);   /* 图集是预乘 alpha，必须按预乘渲染，否则每片贴图边缘都是暗边 */
   var HIDE_PAT = /[?&]hide=([a-z0-9,]+)/.exec(location.search);
+  /* 游戏骨架自带的卡框层以 2gg/gg 开头，默认隐藏，避免与外框叠两层 */
   var FRAME_RE = HIDE_PAT ? new RegExp("^(" + HIDE_PAT[1].split(",").join("|") + ")") : /^(2gg|gg)/;
   function hideFrameSlots(sk) {
     for (var i = 0; i < sk.slots.length; i++) {
