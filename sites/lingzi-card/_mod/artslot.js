@@ -169,14 +169,6 @@
     return dev;
   };
 
-  ArtSlot.prototype.dispose = function () {
-    if (this._raf) cancelAnimationFrame(this._raf);
-    this._raf = 0;
-    if (this._io) this._io.disconnect();
-    if (this.img && this.img.parentNode) this.img.parentNode.removeChild(this.img);
-    if (this.canvas && this.canvas.parentNode) this.canvas.parentNode.removeChild(this.canvas);
-  };
-
   ArtSlot.mount = function (el, opts) { return new ArtSlot(el, opts); };
   global.ArtSlot = ArtSlot;
 })(window);

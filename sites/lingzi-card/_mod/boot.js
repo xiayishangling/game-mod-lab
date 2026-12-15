@@ -1,7 +1,7 @@
 /* boot.js —— 唯一入口。装载数据 → 首次渲染 → 绑交互 */
 (function (APP) {
   "use strict";
-  var S = APP.state, C = APP.C;
+  var S = APP.state;
 
   function say(text, bad) {
     var el = document.getElementById("status");
@@ -127,14 +127,6 @@
       strip.scrollLeft = before + (e.deltaY + (e.deltaX || 0));
       if (strip.scrollLeft !== before) e.preventDefault();
     }, { passive: false });
-    /* 收起 / 展开缩略条 */
-    var tog = document.getElementById("tog");
-    if (tog) {
-      tog.addEventListener("click", function () {
-        var down = strip.classList.toggle("down");
-        tog.textContent = down ? "展开" : "收起";
-      });
-    }
     document.addEventListener("keydown", function (e) {
       if (e.key === "ArrowLeft") { step(-1); e.preventDefault(); }
       else if (e.key === "ArrowRight") { step(1); e.preventDefault(); }

@@ -15,8 +15,6 @@
 
   function applyTheme() {
     document.body.dataset.theme = st.theme;
-    var dot = document.getElementById("themeDot");
-    if (dot) dot.style.background = st.theme === "black" ? "#14121a" : st.theme === "navy" ? "#101826" : "#eef3f8";
     if (APP.fx) APP.fx.theme(st.theme);
   }
 
@@ -136,7 +134,6 @@
   };
 
   APP.ui = {
-    init: function () { wire(); applyTheme(); applyHide(); APP.fx = new FX(); APP.fx.theme(st.theme); APP.fx.loop(performance.now()); },
-    theme: function () { return st.theme; }
+    init: function () { wire(); applyTheme(); applyHide(); APP.fx = new FX(); APP.fx.theme(st.theme); APP.fx.loop(performance.now()); }
   };
 })(window.APP = window.APP || {});

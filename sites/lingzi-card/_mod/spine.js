@@ -24,7 +24,6 @@
   }
 
   var _PM = !/[?&]pm=0/.test(location.search);   /* 图集是预乘 alpha，必须按预乘渲染，否则每片贴图边缘都是暗边 */
-  var HIDE_RE = new RegExp("[?&]hide=([a-z0-9,]+)".replace(/[?&]hide=([a-z0-9,]+)/, function (m, v) { return m; }));
   var HIDE_PAT = /[?&]hide=([a-z0-9,]+)/.exec(location.search);
   var FRAME_RE = HIDE_PAT ? new RegExp("^(" + HIDE_PAT[1].split(",").join("|") + ")") : /^(2gg|gg)/;
   function hideFrameSlots(sk) {
@@ -97,37 +96,6 @@
     return best;
   }
 
-  /* 精框：按给定相机画一帧，读 alpha 求真实可见范围，再反算世界坐标 */
-  function pixelBounds(renderer, gl, sk, cam, W, H) {
-    var zoom = cam.zoom;
-    var left = cam.position.x - zoom * cam.viewportWidth / 2;
-    var bottom = cam.position.y - zoom * cam.viewportHeight / 2;
-    renderer.begin();
-    renderer.drawSkeleton(sk, _PM);
-    renderer.end();
-    var buf = new Uint8Array(W * H * 4);
-    gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, buf);
-    var minX = W, minY = H, maxX = -1, maxY = -1;
-    for (var y = 0; y < H; y++) {
-      for (var x = 0; x < W; x++) {
-        if (buf[((y * W + x) << 2) + 3] > 8) {
-          if (x < minX) minX = x; if (x > maxX) maxX = x;
-          if (y < minY) minY = y; if (y > maxY) maxY = y;
-        }
-      }
-    }
-    window.__spineLit = window.__spineLit || [];
-    if (maxX < 0) { window.__spineLit.push([W, H, zoom, Math.round(cam.position.x), Math.round(cam.position.y)]); return null; }
-    window.__spineLit.push(['hit', maxX - minX + 1, maxY - minY + 1]);
-    var sx = zoom * cam.viewportWidth / W, sy = zoom * cam.viewportHeight / H;
-    return {
-      x: left + minX * sx,
-      y: bottom + minY * sy,
-      w: Math.max(1, (maxX - minX + 1) * sx),
-      h: Math.max(1, (maxY - minY + 1) * sy)
-    };
-  }
-
   function show(card, host, token) {
     hide();   /* 先释放上一个实例：否则每切一张就多留一个 WebGL 上下文，累积到 16 就黑屏 */
     show.token = token;
@@ -181,57 +149,11 @@
               var renderer = new spine.SceneRenderer(canvas, mg, false);
               var redBg = /[?&]bg=red/.test(location.search);
               renderer.backgroundColor = redBg ? new spine.Color(1, 0, 0, 1) : new spine.Color(0, 0, 0, 0);
-              var premult = /[?&]pm=1/.test(location.search);
               hideFrameSlots(sk);
               uw(sk);
               var anim = data.animations && data.animations.length ? data.animations[0].name : null;
               if (anim) state.setAnimation(0, anim, true);
 
-              /* 单会话调试接口：列出槽位 / 开关槽位，用同一 WebGL 上下文逐槽排除 */
-              window.__spineSlots = sk.slots.map(function (s) { return s.data.name; });
-              window.__spineToggle = function (name, off) {
-                for (var i = 0; i < sk.slots.length; i++) {
-                  if (sk.slots[i].data.name !== name) continue;
-                  if (off === false) { sk.slots[i].setAttachment(sk.slots[i].data.attachment || null); }
-                  else { sk.slots[i].setAttachment(null); }
-                  return true;
-                }
-                return false;
-              };
-              window.__spineSkeleton = sk;
-              window.__spineSetFit = function (x, y, w, h) { fit = { x: x, y: y, w: w, h: h }; return fit; };
-              window.__spineBoxes = function () {
-                var out = [];
-                for (var i = 0; i < sk.slots.length; i++) {
-                  var slot = sk.slots[i], att = slot.getAttachment();
-                  if (!att || typeof att.computeWorldVertices !== "function") continue;
-                  var n = att.worldVerticesLength || (att.vertices ? att.vertices.length : 0);
-                  if (!n) continue;
-                  var arr = new Float32Array(n);
-                  try { att.computeWorldVertices(slot, 0, n, arr, 0, 2); } catch (e) { continue; }
-                  var a = 1e9, b = 1e9, c = -1e9, d = -1e9, ok = 0;
-                  for (var k = 0; k < n; k += 2) { var x = arr[k], y = arr[k + 1]; if (!isFinite(x) || !isFinite(y)) continue; if (x < a) a = x; if (x > c) c = x; if (y < b) b = y; if (y > d) d = y; ok++; }
-                  if (!ok) continue;
-                  out.push([slot.data.name, Math.round(a), Math.round(b), Math.round(c - a), Math.round(d - b), +(  (c - a) / Math.max(1, d - b) ).toFixed(3)]);
-                }
-                return out;
-              };
-              window.__spineBBoxOf = function (name) {
-                for (var i = 0; i < sk.slots.length; i++) {
-                  var slot = sk.slots[i];
-                  if (slot.data.name !== name) continue;
-                  var att = slot.getAttachment();
-                  if (!att || !att.computeWorldVertices) return null;
-                  var n = att.worldVerticesLength || (att.vertices ? att.vertices.length : 0);
-                  if (!n) return null;
-                  var arr = new Float32Array(n);
-                  att.computeWorldVertices(slot, 0, n, arr, 0, 2);
-                  var a = 1e9, b = 1e9, c = -1e9, d = -1e9;
-                  for (var k = 0; k < n; k += 2) { var x = arr[k], y = arr[k + 1]; if (!isFinite(x) || !isFinite(y)) continue; if (x < a) a = x; if (x > c) c = x; if (y < b) b = y; if (y > d) d = y; }
-                  return [Math.round(a), Math.round(b), Math.round(c - a), Math.round(d - b)];
-                }
-                return null;
-              };
               var dpr = Math.min(window.devicePixelRatio || 1, 2);
               var cam = renderer.camera;
               var fit = null;          /* 精框结果，卡尺寸变化时重算 */
@@ -317,7 +239,6 @@
         if (ext) ext.loseContext();
       } catch (e) {}
       try { if (cur.canvas && cur.canvas.parentNode) cur.canvas.parentNode.removeChild(cur.canvas); } catch (e) {}
-      delete window.__spineToggle; delete window.__spineBoxes; delete window.__spineSetFit;
     }
     cur = null;
   }

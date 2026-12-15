@@ -83,5 +83,5 @@
       destroy(); return false;
     });
   }
-  APP.Cubism = { enabled: enabled, show: show, hide: hide, refit: fit };
+  APP.Cubism = { enabled: enabled, show: show, hide: hide };
 })(window.APP = window.APP || {});
