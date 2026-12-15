@@ -322,7 +322,13 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
     var grades = document.getElementById('grades'), q = document.getElementById('q');
     var cap = document.getElementById('cap'), strip = document.getElementById('strip');
     var count = document.getElementById('count'), hint = rail && rail.querySelector('.hint');
-    if (m === 'p'){ moveTo(grades, top2); moveTo(q, top2); moveTo(cap, document.body); moveTo(strip, document.body); }
+    if (m === 'p'){
+      /* 键盘弹出会触发 resize；已归位时不再重插 q，避免聚焦的搜索框失焦 */
+      if (!(grades.parentNode === top2 && q.parentNode === top2 && grades.nextElementSibling === q)) {
+        moveTo(grades, top2); moveTo(q, top2);
+      }
+      moveTo(cap, document.body); moveTo(strip, document.body);
+    }
     else if (m === 'l'){ if (barTh){ moveTo(grades, bar, barTh); moveTo(q, bar, barTh); } moveTo(strip, document.body); moveTo(cap, document.body); }
     else if (rail){ moveTo(grades, rail, count); moveTo(q, rail, count); moveTo(cap, rail, count); moveTo(strip, rail, hint); }
   }
