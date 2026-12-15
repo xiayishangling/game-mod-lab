@@ -26,7 +26,6 @@
     FRAME_DARK: "_卡框_详情/frame_1_dark.png",
     LOGO: function (n) { return "_卡框_详情/logo_sign" + n + ".png"; },
     CORNER: "_卡框_详情/ssr_frame.png",
-    ART: function (id) { return "_cards_large/" + id + ".png"; },   /* 备用原画路径 */
 
     /* 版式（相对卡片盒 1200×697.4） */
     W: 1200, H: 697.4,

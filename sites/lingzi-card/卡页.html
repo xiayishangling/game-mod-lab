@@ -40,10 +40,7 @@ body{
   mask-image:linear-gradient(to right,#000 86%,transparent 100%);
 }
 /* 顶栏常驻不收；收起只隐藏内容区（档位/计数/卡名/缩略图/快捷键），左轨保留一条窄带放顶栏 */
-body.hide-rail #rail{width:0;min-width:0;padding-left:16px;padding-right:0}
 body.hide-rail #rail>*:not(#railTop){display:none}
-body.hide-rail{grid-template-columns:96px minmax(0,1fr)}
-body.hide-rail h1 small{display:none}
 #railTop{display:flex;align-items:flex-start;gap:10px}
 #railTop h1{flex:1 1 auto;min-width:0}
 h1{font-size:19px;font-weight:600;letter-spacing:.06em;line-height:1.3}

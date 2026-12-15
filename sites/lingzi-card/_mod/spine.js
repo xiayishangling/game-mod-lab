@@ -19,6 +19,7 @@
   }
   function loadModels() {
     if (models) return Promise.resolve(models);
+    if (APP._models) { models = APP._models; return Promise.resolve(models); }   /* 使用入口预拉的模型表，避免重复请求 */
     return fetch("_mod/models.json", { cache: "no-store" }).then(function (r) { return r.json(); })
       .then(function (j) { models = j; APP._models = j; document.dispatchEvent(new Event("spine-models")); return j; });
   }

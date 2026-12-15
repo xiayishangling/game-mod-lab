@@ -254,7 +254,8 @@
       }).catch(function () { if (alive()) slot.blank('spine-fail'); });
     } else {
       if (APP.Spine) APP.Spine.hide();
-      slot.setStatic(c.art || C.ART(c.id));    /* 静图：large 2560×1440 */
+      if (c.art) slot.setStatic(c.art);    /* 静图：1600px WebP */
+      else slot.blank('no-art');
     }
     els.stage.classList.add("on");
     if (els.refit) els.refit();
