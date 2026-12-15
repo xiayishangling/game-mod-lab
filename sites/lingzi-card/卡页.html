@@ -230,7 +230,7 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
   function mode(){
     var W = window.innerWidth, H = window.innerHeight;
     if (!canTouch && W > 820) return 'd';          /* 触屏闸门：桌面窗口拉小不冒充手机 */
-    if (H <= 520 && W > H) return 'l';
+    if (H <= 520 && W > H && W > 520) return 'l';   /* 软键盘可能把 H 压到 < W；窄宽度不判横屏 */
     if (W <= 820 || H > W) return 'p';
     return 'd';
   }
