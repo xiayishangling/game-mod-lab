@@ -5,7 +5,7 @@
   'use strict';
 
   var DEFAULTS = { fit: 'contain', pad: 0, dprCap: 2 };
-  /* 失败可见性唯一出口：谁加载失败都走这里，页面把它接到状态条（审查 BL-4） */
+  /* 失败可见性唯一出口：谁加载失败都走这里，页面把它接到状态条 */
   var stateCb = null;
   function notify(kind, detail) {
     var cb = (global.APP && global.APP.notifyArt) || stateCb;   /* 优先用 APP 上的总口，避免脚本顺序依赖 */
@@ -57,7 +57,7 @@
   /* 静图 */
   ArtSlot.prototype.setStatic = function (url) {
     var self = this;
-    /* 每次换静图递增序号：上一次的重试定时器/回调不许再写这一张（复审 t172 blocker ①） */
+    /* 每次换静图递增序号：上一次的重试定时器/回调不许再写这一张 */
     var mySeq = this._seq = (this._seq || 0) + 1;
     var stale = function () { return self._seq !== mySeq; };
     if (!this.img) {
@@ -90,7 +90,7 @@
 
   /* 空置：既无大图又无骨架时用。清掉 img/canvas，槽位留空并报状态，禁止拿合成图充数 */
   ArtSlot.prototype.clearImg = function () {
-    this._seq = (this._seq || 0) + 1;     /* 走静图→动图：作废在飞的静图重试（三审 t174 ①） */
+    this._seq = (this._seq || 0) + 1;     /* 走静图→动图：作废在飞的静图重试 */
     if (this.img) { this.img.style.display = 'none'; this.img.removeAttribute('src'); this.img.dataset.ready = ''; }
   };
 
@@ -154,7 +154,7 @@
   ArtSlot.prototype.report = function (kind, srcW, srcH, bbox) {
     var r = this.rect(), f = this.fit(srcW, srcH);
     var box = bbox || { x: f.dx, y: f.dy, w: f.w, h: f.h };
-    /* cover 时画面本来就该溢出，判据改成「有没有盖不满的地方」；contain/fill 仍按四边偏差 */
+    /* cover 时画面本来就该溢出，改成按「有没有盖不满的地方」判；contain/fill 仍按四边偏差 */
     var dev = this.o.fit === 'cover'
       ? Math.max(0, box.x, box.y, (r.w - (box.x + box.w)), (r.h - (box.y + box.h)))
       : Math.max(Math.abs(box.x), Math.abs(box.y), Math.abs(box.x + box.w - r.w), Math.abs(box.y + box.h - r.h));

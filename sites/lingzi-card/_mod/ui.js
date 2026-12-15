@@ -5,7 +5,7 @@
   var LS = "lz_ui_v1";
   var st = { theme: "black", hide: { rail: 0 } };
 
-  /* 只记主题；收起状态不持久化 —— 作者误触一次不该变成永久默认 */
+  /* 只记主题；收起状态不持久化 */
   try {
     var saved = JSON.parse(localStorage.getItem(LS) || "null");
     if (saved && saved.theme && THEMES.indexOf(saved.theme) >= 0) st.theme = saved.theme;
@@ -52,7 +52,7 @@
     document.addEventListener("keydown", function (e) {
       if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
       if (e.ctrlKey || e.altKey || e.metaKey) return;
-      /* 只留 T 换底色；Tab 与 1-4 是作者的键，不抢 */
+      /* 只留 T 换底色；Tab 与 1-4 不拦截 */
       if (e.key === "t" || e.key === "T") cycleTheme();
     });
   }

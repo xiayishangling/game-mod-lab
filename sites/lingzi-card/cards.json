@@ -2,7 +2,7 @@
  "count": 76,
  "generated": "2026-12-09",
  "rebuilt": "2026-12-12",
- "note": "art 指向 1600px WebP（artHd 保留原图路径，?hd=1 时用）",
+ "note": "art 指向 1600px WebP（artHd 为原图路径）",
  "cards": [
   {
    "i": 0,

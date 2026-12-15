@@ -10,7 +10,7 @@
     el.classList.toggle("bad", !!bad);
   }
 
-  /* 素材失败的唯一展示口：状态条一行字 + 点一下重试（不遮挡画面，审查 BL-4） */
+  /* 素材失败的唯一展示口：状态条一行字 + 点一下重试，不遮挡画面 */
   var FAIL_TEXT = {
     "static-err": "卡面没加载出来", "no-art": "这张卡没有卡面",
     "spine-fail": "骨架加载失败", "cubism-fail": "Cubism 模型加载失败",
@@ -18,7 +18,7 @@
   };
   APP.notifyArt = function (kind, detail) {
     var cur = S.cur();
-    if (detail && detail.id && cur && detail.id !== cur.id) return;   /* 旧卡的失败别贴到新卡上（复审 t172） */
+    if (detail && detail.id && cur && detail.id !== cur.id) return;   /* 旧卡的失败别贴到新卡上 */
     var txt = FAIL_TEXT[kind] || "素材加载失败";
     if (cur) txt += "：" + cur.id;
     if (kind === "static-err" && detail && detail.url) txt += "（" + String(detail.url).split("/").pop() + "）";
@@ -91,7 +91,7 @@
     var q = document.getElementById("q");
     if (q) {
       q.value = S.q || "";
-      /* 搜索：200ms 防抖 + 输入法合成期不刷新 + 保住当前卡的位置（审查 HI-5） */
+      /* 搜索：200ms 防抖 + 输入法合成期不刷新 + 保住当前卡的位置 */
       var timer = 0, composing = false;
       function applyQuery() {
         var curId = (S.cur() && S.cur().id) || null;
@@ -150,11 +150,9 @@
     var box = document.getElementById("fail");
     box.hidden = false;
     var p = box.querySelector("p");
-    /* file:// 直接双击打开时 fetch 必被打断：给出人话指引（复审 t173 R1） */
+    /* file:// 直接双击打开时 fetch 必被打断：给出提示 */
     if (location.protocol === "file:") {
-      p.innerHTML = "这个页面要用 http 打开，双击 html 不行。<br>"
-        + "在 <b>_产物_卡页</b> 目录里双击 <b>打开卡页（双击我）.cmd</b>，"
-        + "或执行 <b>node serve.js 8791</b>，或用任意静态服务器托管本目录，再访问对应地址";
+      p.textContent = "这个页面要用 http 打开，双击 html 不行。用任意静态服务器托管本目录，再访问对应地址";
     } else {
       p.textContent = "读不到 cards.json：" + (err && err.message ? err.message : err);
     }
@@ -162,7 +160,7 @@
     say("装载失败", true);
   }
 
-  /* 模型表提前拉：Spine 与 Cubism 都要用它判引擎；只拉一次，两处共用 APP._models */
+  /* 模型表提前拉：Spine 与 Cubism 都要用它判引擎 */
   function preloadModels() {
     if (APP._models) return Promise.resolve(APP._models);
     return fetch("_mod/models.json", { cache: "no-store" })

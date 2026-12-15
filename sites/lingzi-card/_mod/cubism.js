@@ -1,11 +1,11 @@
 /* cubism.js —— Cubism 卡动效适配（PIXI + pixi-live2d-display cubism4）
-   口径：模型按「cover」铺满画面槽；默认动作取 models.json 的 motion；
+   模型按「cover」铺满画面槽；默认动作取 models.json 的 motion；
    失败一律返回 false，由 cardshell 走空置态，禁止静默回落静图。
    ?cubism=0 可整体关闭。 */
 (function (APP) {
   "use strict";
   var app = null, model = null, tok = 0, hostEl = null;
-  /* 三个库共 783 KB：首屏不付这个钱，第一次遇到 Cubism 卡才拉（审查 C8） */
+  /* 三个库共 783 KB：首屏不付这个钱，第一次遇到 Cubism 卡才拉 */
   var LIB_V = '20261213a';   /* 换 SDK 就改这里：文件名固定，靠查询串破 immutable 缓存 */
   var LIBS = ['_cubism/live2dcubismcore.min.js', '_cubism/pixi.min.js', '_cubism/cubism4.min.js']
     .map(function (p) { return p + '?v=' + LIB_V; });
@@ -51,7 +51,7 @@
     if (!enabled()) return Promise.resolve(false);
     var m = (APP._models && APP._models[c.id]) || null;
     if (!m || m.engine !== 'cubism' || !m.model) return Promise.resolve(false);
-    var my = tok;                                  /* 必须在 await 库之前取号，否则并发切卡串台（复审 t172 blocker ③） */
+    var my = tok;                                  /* 必须在 await 库之前取号，否则并发切卡串台 */
     return ensureLibs().then(function () { return run(c, el, m, my); })
       .catch(function () { return false; });
   }

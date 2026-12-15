@@ -39,7 +39,7 @@
     function refit() {
       var r = stage.getBoundingClientRect();
       if (!r.width || !r.height) return;
-      var k = Math.min((r.width - 96) / C.W, (r.height - 76) / C.H) * 0.75;   /* 20261213：按作者「再缩一成」折算，可见宽度约 1120 */
+      var k = Math.min((r.width - 96) / C.W, (r.height - 76) / C.H) * 0.75;   /* 可见宽度约 1120 */
       els.fit.style.transform = "scale(" + Math.max(0.25, Math.min(1.04, k)).toFixed(4) + ")";
     }
     addEventListener("resize", refit);
@@ -68,7 +68,7 @@
   function makeTilt() {
     /* spring 跟随（有惯性、有回弹），不再用指数趋近；角度收到 ±8° —— 越大越假 */
     /* EFF_MAX = 指针到卡边缘时的实际角度（旧代码 MAX*FALLOFF*2=6.72°，clamp 到 MAX 那行永远不生效）
-       对角映射可切换实测：?tilt=rect|ellipse|soft|atan（默认 ellipse） */
+       对角映射可切换：?tilt=rect|ellipse|soft|atan（默认 ellipse） */
     var MODE = (/[?&]tilt=(rect|ellipse|soft|atan|vt)/.exec(location.search) || [0, "vt"])[1];
     var VT_MAX = +((/[?&]tmax=(\d+(?:\.\d+)?)/.exec(location.search) || [0, "5.0"])[1]);   /* 幅度上限（灵敏度） */
     var SMOOTH = 0.25;                                                                        /* 映射曲线：0 线性（最跟手）→ 1 全 S 形（最柔） */
@@ -97,7 +97,7 @@
       if (MODE === "ellipse") {
         var L = Math.hypot(u, v);
         if (L > 1) { u /= L; v /= L; }        /* 椭圆归一：对角线不吃满两轴 */
-        return [-u * EFF_MAX, v * EFF_Y];   /* 横向取负：指针在右时右边缘向后缩（作者定的方向） */
+        return [-u * EFF_MAX, v * EFF_Y];   /* 横向取负：指针在右时右边缘向后缩 */
       }
       if (MODE === "atan") {
         var s = 1.15;
@@ -224,7 +224,7 @@
     els.shLogo.hidden = (c.sign === "baked");
     if (!els.shLogo.hidden) els.shLogo.src = (C.SIGN_IMG && C.SIGN_IMG[C.SIGN[c.stars]]) || C.LOGO(5);
     /* 三态：空置（无大图无骨架）/ 动图（真骨架）/ 静图（大图）
-       口径见 00-现状-卡页 §〇之三：加载失败一律空置并报状态，禁止静默回落合成图 */
+       加载失败一律空置并报状态，禁止静默回落合成图 */
     var seq = (show.seq = (show.seq || 0) + 1);
     function alive() { return seq === show.seq; }
     var cm = (APP._models && APP._models[c.id]) || null;

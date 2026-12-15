@@ -17,7 +17,7 @@
   }
 
   /* 节点复用：数量不足才补建，多余的隐藏不删；只在换卡（id 变）时换图。
-     避免搜索每敲一个字就重建 76 个 DOM 与 76 个观察目标（审查 HI-4）。 */
+     避免搜索每敲一个字就重建 76 个 DOM 与 76 个观察目标 */
   function paint() {
     if (!box) buildStrip();
     var n = S.shown.length;
@@ -47,7 +47,7 @@
         im.dataset.src = card.thumb + "?v=" + THUMB_V;
         io.observe(c);
       } else if (wasHidden) {
-        io.observe(c);                             /* 从隐藏恢复：重新纳入观察，否则图永远不加载（复审 t172 blocker ②） */
+        io.observe(c);                             /* 从隐藏恢复：重新纳入观察，否则图永远不加载 */
       }
     });
     mark();

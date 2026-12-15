@@ -1,5 +1,4 @@
 /* spine.js —— Spine 动图适配器（绕开 SpinePlayer，直接用 spine-core 渲染）
- * 依据：_动图/00-t134（骨架里没有卡框）、_动图/00-t118（cover 铺满）、_Frontend/03（播放器接法）
  * 素材：_动图/_spine/<dir>/{*skel.txt,*atlas.txt,*.png}
  * 取景：先用 DL* 层的顶点求粗框 → 渲染一帧读像素求真实 alpha 包围盒 → 按真实框 cover
  */
@@ -24,7 +23,7 @@
       .then(function (j) { models = j; APP._models = j; document.dispatchEvent(new Event("spine-models")); return j; });
   }
 
-  var _PM = !/[?&]pm=0/.test(location.search);   /* 图集是预乘 alpha，必须按预乘渲染，否则每片贴图边缘都是暗边（作者看到的一圈圈黑线） */
+  var _PM = !/[?&]pm=0/.test(location.search);   /* 图集是预乘 alpha，必须按预乘渲染，否则每片贴图边缘都是暗边 */
   var HIDE_RE = new RegExp("[?&]hide=([a-z0-9,]+)".replace(/[?&]hide=([a-z0-9,]+)/, function (m, v) { return m; }));
   var HIDE_PAT = /[?&]hide=([a-z0-9,]+)/.exec(location.search);
   var FRAME_RE = HIDE_PAT ? new RegExp("^(" + HIDE_PAT[1].split(",").join("|") + ")") : /^(2gg|gg)/;
@@ -140,7 +139,7 @@
       var force = /[?&]force=1/.test(location.search);   /* 调试：绕过 fit 门槛，看未解算模型的默认取景 */
       if (!m || m.engine !== "spine" || (!m.fit && !force)) { hide(); return false; }
       var base = "_动图/_spine/" + m.dir + "/";
-      /* 只清掉旧 canvas，绝不能清 textContent —— 画槽里的 <img> 是同父级，清掉就永久空白（P0） */
+      /* 只清掉旧 canvas，绝不能清 textContent —— 画槽里的 <img> 是同父级，清掉就永久空白 */
       Array.prototype.slice.call(host.querySelectorAll("canvas")).forEach(function (n) { n.parentNode.removeChild(n); });
       var canvas = document.createElement("canvas");
       canvas.style.cssText = "width:100%;height:100%;display:block";
@@ -308,7 +307,7 @@
   }
 
   function hide() {
-    /* 作废所有在飞的加载链：hide 后旧链既不许挂 canvas，也不许再写画面（审查 BL-5） */
+    /* 作废所有在飞的加载链：hide 后旧链既不许挂 canvas，也不许再写画面 */
     show.token = (show.token || 0) + 1;
     if (cur) {
       try { cur.stop(); } catch (e) {}
