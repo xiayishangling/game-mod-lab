@@ -250,7 +250,7 @@ function buildFooter() {
   const footer = document.createElement("footer");
   footer.className = "site-footer";
   footer.innerHTML = '<span>AZUR PROMILIA / 2D ART ARCHIVE</span>' +
-    '<span>V0.7-D CANDIDATE · <a href="assets/vendor/THIRD_PARTY_NOTICES.md">THIRD-PARTY NOTICES</a></span>' +
+    '<span>V0.7-D ACCEPTED · <a href="assets/vendor/THIRD_PARTY_NOTICES.md">THIRD-PARTY NOTICES</a></span>' +
     '<span class="site-credit site-footer-credit">素材版权归原作者 / 官方所有 · 本页仅整理展示，不作商用</span>';
   return footer;
 }
