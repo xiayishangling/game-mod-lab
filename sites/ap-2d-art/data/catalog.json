@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "shop-q",
+      "title": "充值Q版",
+      "manifest": "data/manifests/shop-q.json"
+    },
+    {
+      "id": "cutscene",
+      "title": "过场图",
+      "manifest": "data/manifests/cutscene.json"
+    },
+    {
+      "id": "dingxian",
+      "title": "定弦图",
+      "manifest": "data/manifests/dingxian.json"
+    }
+  ],
+  "home": {
+    "hero": {
+      "category": "cutscene",
+      "itemIds": [
+        "cutscene-106",
+        "cutscene-111",
+        "cutscene-119"
+      ],
+      "intervalMs": 8000
+    },
+    "sections": [
+      {
+        "category": "cutscene",
+        "limit": 4
+      },
+      {
+        "category": "dingxian",
+        "limit": 4
+      },
+      {
+        "category": "shop-q",
+        "limit": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# Closed assets and private release material
+media/
+_归档/
+_过程_*/
+*.zip
+*.log

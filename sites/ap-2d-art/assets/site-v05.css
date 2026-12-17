@@ -1,0 +1,22 @@
+.export-row{grid-template-columns:repeat(5,minmax(0,1fr))}
+.export-row .format{min-height:44px}
+.export-scale{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:7px}
+.scale{
+  min-height:44px;
+  padding:8px 5px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  color:var(--text-2);
+  font-family:var(--latin);
+  font-size:9px;
+  letter-spacing:.08em;
+  text-align:center;
+}
+.scale.is-active{
+  border-color:rgba(201,180,139,.38);
+  color:var(--accent-2);
+  background:rgba(201,180,139,.07);
+}
+@media (max-width:420px){
+  .export-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+}

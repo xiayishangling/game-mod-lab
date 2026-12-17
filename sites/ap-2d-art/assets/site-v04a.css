@@ -1,0 +1,67 @@
+/* v0.4-a: quiet forward links.
+   Weak navigation is text + gold hairline + chevron; the B back control
+   stays a circular control and is not restyled here. */
+.quiet-link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  padding:0;
+  color:var(--text-3);
+  font-family:var(--latin);
+  letter-spacing:.16em;
+  line-height:1;
+  text-decoration:none;
+  transition:color .25s ease;
+}
+.quiet-link:hover,
+.quiet-link:focus-visible{color:var(--accent-2)}
+.quiet-link-label{
+  position:relative;
+  display:inline-block;
+  padding-bottom:6px;
+}
+.quiet-link-label::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:1px;
+  background:rgba(201,180,139,.24);
+  transition:background-color .25s ease;
+}
+.quiet-link:hover .quiet-link-label::after,
+.quiet-link:focus-visible .quiet-link-label::after{
+  background:rgba(201,180,139,.46);
+}
+.quiet-link-icon{
+  width:14px;
+  height:14px;
+  flex:none;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  color:var(--accent);
+  opacity:.7;
+  transition:color .25s ease,opacity .25s ease;
+}
+.quiet-link:hover .quiet-link-icon,
+.quiet-link:focus-visible .quiet-link-icon{
+  color:var(--accent-2);
+  opacity:1;
+}
+.quiet-link:focus-visible{
+  outline:2px solid rgba(227,212,182,.72);
+  outline-offset:4px;
+  border-radius:4px;
+}
+.quiet-link:active{color:var(--accent-2)}
+
+@media (prefers-reduced-motion:reduce){
+  .quiet-link,
+  .quiet-link-label::after,
+  .quiet-link-icon{transition:none}
+}

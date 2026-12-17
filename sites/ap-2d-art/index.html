@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN" data-type="b">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    (() => {
+      try {
+        if (localStorage.getItem("ap-theme") === "light") document.documentElement.dataset.theme = "light";
+      } catch {}
+    })();
+  </script>
+  <meta name="description" content="Azur Promilia 2D 美术档案 · v0.7-d 候选 · 6 Q版 / 20 过场 / 216 定弦">
+  <title>Azur Promilia — 2D 美术档案</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site-v02.css">
+  <link rel="stylesheet" href="assets/site-v03.css">
+  <link rel="stylesheet" href="assets/site-v04.css">
+  <link rel="stylesheet" href="assets/site-v04a.css">
+  <link rel="stylesheet" href="assets/site-v04b.css">
+  <link rel="stylesheet" href="assets/site-v04c.css">
+  <link rel="stylesheet" href="assets/site-v05.css">
+  <link rel="stylesheet" href="assets/site-v06.css">
+  <link rel="stylesheet" href="assets/site-v06b.css">
+  <link rel="stylesheet" href="assets/site-v07a.css?v=07a">
+  <link rel="stylesheet" href="assets/site-v07b.css?v=07b">
+  <link rel="stylesheet" href="assets/site-v07c.css?v=07c11">
+  <link rel="stylesheet" href="assets/site-v07d.css?v=07d1">
+</head>
+<body class="page-home">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-eye" viewBox="0 0 24 24">
+      <path d="M2.5 12s3.6-6.5 9.5-6.5S21.5 12 21.5 12s-3.6 6.5-9.5 6.5S2.5 12 2.5 12Z"/>
+      <circle cx="12" cy="12" r="2.8"/>
+    </symbol>
+  </svg>
+
+  <div class="atmosphere" aria-hidden="true">
+    <div class="ambient" id="ambient"></div>
+    <svg class="geo geo-home" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="rgba(255,255,255,.065)" stroke-width="1">
+        <circle cx="1175" cy="285" r="365"/>
+        <circle cx="1175" cy="285" r="470" opacity=".58"/>
+        <circle cx="-120" cy="360" r="430" opacity=".45"/>
+        <path d="M 0 742 L 580 180" opacity=".45"/>
+        <path d="M 1180 900 L 1470 610" opacity=".34"/>
+        <path d="M 64 152 H 335" opacity=".4"/>
+      </g>
+      <g class="orbit" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1">
+        <circle cx="1175" cy="285" r="365" stroke-dasharray="1 24"/>
+        <circle cx="1540" cy="285" r="1.8" fill="rgba(201,180,139,.55)" stroke="none"/>
+      </g>
+      <g fill="rgba(201,180,139,.38)">
+        <circle cx="1175" cy="-80" r="2.2"/>
+      </g>
+    </svg>
+    <svg class="geo geo-viewer" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="rgba(255,255,255,.065)" stroke-width="1">
+        <circle cx="535" cy="450" r="330"/>
+        <circle cx="535" cy="450" r="430" opacity=".55"/>
+        <circle cx="-110" cy="500" r="360" opacity=".4"/>
+        <path d="M 64 840 L 560 330" opacity=".4"/>
+        <path d="M 1180 820 L 1410 590" opacity=".3"/>
+        <path d="M 110 142 H 350" opacity=".4"/>
+      </g>
+      <g fill="rgba(201,180,139,.38)">
+        <circle cx="535" cy="120" r="2"/>
+      </g>
+    </svg>
+    <div class="dust" id="dust"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="返回总览">
+      <span class="brand-mark" aria-hidden="true">AP</span>
+      <span class="brand-copy">
+        <strong>AZUR PROMILIA</strong>
+        <small>2D ART ARCHIVE</small>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="内容分类"></nav>
+    <div class="header-tools">
+      <button class="fs-toggle" type="button" data-fullscreen-toggle aria-label="进入全屏" title="进入全屏" hidden><span class="fs-label">全屏</span></button>
+      <button type="button" class="theme-toggle" data-action="toggle-theme" aria-pressed="false" aria-label="切换到纸白主题" title="切换黑白主题">
+        <span class="theme-option theme-option-light" aria-hidden="true">白</span>
+        <span class="theme-option theme-option-dark" aria-hidden="true">黑</span>
+      </button>
+      <div class="header-note"><span class="status-dot"></span><span>CANDIDATE / 07D</span></div>
+    </div>
+  </header>
+
+  <main id="app-root" class="page"></main>
+
+  <button class="to-top" type="button" data-to-top aria-label="回到顶部" title="回到顶部" hidden><span aria-hidden="true">↑</span></button>
+
+  <p class="site-credit site-credit-global">素材版权归原作者 / 官方所有 · 本页仅整理展示，不作商用</p>
+
+  <noscript>
+    <div class="page" style="padding-top:120px">
+      <div class="route-error">
+        <h1>需要启用 JavaScript</h1>
+        <p>内容清单和查看器需要 JavaScript；请通过本地 HTTP 服务打开本站点。</p>
+      </div>
+    </div>
+  </noscript>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

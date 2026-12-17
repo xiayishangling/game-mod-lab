@@ -1,0 +1,107 @@
+/* v0.7-b: mobile adaptation.
+   Portrait detail stage follows content; landscape uses a compact fallback.
+   No dedicated landscape layout. */
+
+@media (max-width:760px){
+  .viewer-stage{
+    min-height:0;
+    padding:148px 16px 64px;
+  }
+  .viewer-host{
+    position:relative;
+    inset:auto;
+    width:100%;
+    padding:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .viewer-image{max-width:100%;max-height:none}
+}
+
+@media (orientation: landscape) and (max-height:500px){
+  .site-header{position:absolute}
+  .brand-copy,.header-note{display:none}
+  .brand{min-width:44px;min-height:44px;align-items:center}
+  .site-nav .nav-item{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:44px;
+    min-height:44px;
+  }
+
+  .hero-open,
+  .hero-play{
+    display:inline-flex;
+    align-items:center;
+    min-height:44px;
+  }
+  .hero-play{padding-top:0;padding-bottom:0}
+  .hero-dots{gap:0}
+  .hero-dot{
+    width:44px;
+    height:44px;
+    border:0;
+    background:none;
+  }
+  .hero-dot::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:25px;
+    height:16px;
+    transform:translate(-50%,-50%);
+    border:1px solid transparent;
+    border-radius:999px;
+    background:none;
+    transition:border-color .25s ease,background .25s ease;
+  }
+  .hero-dot::after{
+    left:50%;
+    right:auto;
+    top:50%;
+    width:17px;
+    height:1px;
+    transform:translate(-50%,-50%);
+  }
+  .hero-dot:hover{border-color:transparent;background:none}
+  .hero-dot:hover::before{border-color:var(--line)}
+  .hero-dot.is-active{border-color:transparent;background:none}
+  .hero-dot.is-active::before{
+    border-color:rgba(201,180,139,.34);
+    background:rgba(201,180,139,.05);
+  }
+
+  .viewer-stage{
+    min-height:calc(100dvh - 72px);
+    padding:0;
+  }
+  .viewer-host{
+    position:absolute;
+    inset:0;
+    width:auto;
+    padding:80px 20px 56px;
+  }
+  .stage-copy{left:20px;top:16px;display:flex;align-items:center;gap:10px}
+  .stage-copy small{display:none}
+  .stage-copy h1{margin:0;font-size:20px;line-height:1.2}
+  .stage-back{margin-bottom:0;gap:0}
+  .stage-back-label{
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+    white-space:nowrap;
+  }
+  .stage-foot{left:20px;bottom:14px}
+  .viewer-image{max-height:100%}
+  .spine-stage{
+    width:auto;
+    height:100%;
+    max-width:100%;
+    aspect-ratio:4/3;
+  }
+}

@@ -9,8 +9,9 @@
 | 目录 | 项目 | 说明 | 状态 |
 |---|---|---|---|
 | [`sites/lingzi-card/`](sites/lingzi-card/) | 灵子卡查看器 | 76 张卡的在线浏览页，含 Spine / Cubism 动效与三态版式 | 在线 |
+| [`sites/ap-2d-art/`](sites/ap-2d-art/) | 2D 美术档案 | 20 过场 / 216 定弦 / 6 Q版；图片与 Spine 查看、手机页面模板 | 在线 |
 
-在线：https://lingzi-card.pages.dev
+在线：https://lingzi-card.pages.dev · https://ap-2d-art.pages.dev
 
 ## sites/lingzi-card
 
@@ -54,6 +55,17 @@
 | Live2D Cubism Core | Live2D 运行时 | Live2D Proprietary Software License |
 
 Cubism 相关三个库合计 783 KB，按需加载：仅当首次遇到 Cubism 卡时才拉取，首屏不为它付费。
+
+## sites/ap-2d-art
+
+静态、无构建的 2D 美术展示站；详见 [站点 README](sites/ap-2d-art/README.md)。
+
+- 20 张过场图、216 张定弦图（24 角色）、Q版 01–06
+- 图片查看器与图片灯箱，Q版 Spine 运行时与导出
+- 黑白主题、整页全屏、手机竖屏 / 横屏页面模板
+- 公开仓库不含 `media/`；素材边界与运行说明见站点 README
+
+在线：https://ap-2d-art.pages.dev
 
 ## 声明
 

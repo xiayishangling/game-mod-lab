@@ -1,0 +1,101 @@
+/* v0.3 selected refinements, on top of v0.2 + the approved v0.1 style.
+   - font B: functional small-text floor 10.5px; ambient microtype stays 9px
+   - back control B: circle chevron + parent label; real link, 44px hit area */
+
+html[data-type="b"]{--font-floor:10.5px}
+
+html[data-type="b"] :is(
+  .stat-label,
+  .art-caption,
+  .section-more,
+  .hero-open,
+  .hero-play,
+  .card-meta span:last-child,
+  .rail-head,
+  .rail-foot,
+  .stage-copy small,
+  .stage-foot,
+  .panel-kicker,
+  .panel-meta,
+  .panel-label,
+  .layer-index,
+  .format,
+  .panel-note,
+  .category-meta,
+  .stage-back,
+  .mini-action,
+  .mini-link,
+  .panel-status,
+  .image-info small
+){
+  font-size:max(9px,var(--font-floor));
+}
+
+html[data-type="b"] :is(
+  .section-meta,
+  .group-count,
+  .anim,
+  .layer-name,
+  .route-status,
+  .viewer-loading
+){
+  font-size:max(10px,var(--font-floor));
+}
+
+/* Back B — circle chevron + parent label (quiet viewer control). */
+.stage-back{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  min-height:44px;
+  width:auto;
+  margin-bottom:16px;
+  padding:0;
+  border:0;
+  border-radius:999px;
+  background:transparent;
+  color:var(--text-2);
+  font-family:var(--sans);
+  font-weight:500;
+  letter-spacing:.08em;
+  line-height:1;
+  text-decoration:none;
+  cursor:pointer;
+  transition:color .2s ease,border-color .2s ease,background-color .2s ease;
+}
+.stage-back-icon{
+  display:block;
+  width:40px;
+  height:40px;
+  flex:none;
+  padding:12px;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:50%;
+  background:rgba(7,8,10,.42);
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  color:var(--accent);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+}
+.stage-back-label{display:block}
+.stage-back:hover,
+.stage-back:focus-visible{color:var(--accent-2)}
+.stage-back:hover .stage-back-icon,
+.stage-back:focus-visible .stage-back-icon{
+  color:var(--accent-2);
+  border-color:rgba(201,180,139,.36);
+  background:rgba(7,8,10,.56);
+}
+.stage-back:focus-visible{
+  outline:2px solid rgba(227,212,182,.72);
+  outline-offset:4px;
+}
+.stage-back:active .stage-back-icon{background:rgba(7,8,10,.64)}
+
+@media (prefers-reduced-motion:reduce){
+  .stage-back{transition:none}
+}

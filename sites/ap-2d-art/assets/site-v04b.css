@@ -1,0 +1,6 @@
+/* v0.4-b: large master image presentation.
+   The 2048x1133 BG / BG BLACK images get a top safe area under the
+   absolute title/back block; regular illustrations keep the v0.4 view. */
+.viewer-stage[data-presentation="master"] .viewer-host{
+  padding-top:168px;
+}

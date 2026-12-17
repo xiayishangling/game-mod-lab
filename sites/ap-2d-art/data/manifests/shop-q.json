@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "id": "shop-q",
+  "title": "充值Q版",
+  "kicker": "CHIBI",
+  "description": "Spine 4.2 动态 Q版；01–06 六套对应六档充值档位。",
+  "unit": "套",
+  "items": [
+    {
+      "id": "shop-q-01",
+      "title": "充值Q版 01",
+      "kind": "spine",
+      "kindVersion": 1,
+      "cover": "media/covers/shop-q/q01.png",
+      "alt": "充值Q版 01：晶石与星屑",
+      "label": "Q版 01 · ¥6",
+      "badge": "SPINE",
+      "tags": [
+        "shop-q",
+        "spine",
+        "01"
+      ],
+      "tier": {
+        "index": 1,
+        "priceCny": 6,
+        "priceLabel": "¥6",
+        "stars": 60,
+        "starsBase": 60,
+        "firstDouble": false
+      },
+      "source": {
+        "skel": "media/spine/shop-q/moduleShopDiamond_Spine_01.skel",
+        "atlas": "media/spine/shop-q/moduleShopDiamond_Spine.atlas",
+        "texture": "media/spine/shop-q/moduleShopDiamond_Spine.png",
+        "animations": [
+          "Normal",
+          "HL_Loop"
+        ],
+        "defaultAnimation": "Normal",
+        "version": "4.2.43"
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFiles": [
+          {
+            "path": "moduleShopDiamond_Spine_01.skel",
+            "sha256": "b09488813748d25da4a0b34c6f1db84e463bba9d6d0936b35498f312506cc3b1"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.atlas",
+            "sha256": "4189c498d6c44cd4ddaaf19cbc7c0675192bc29b9826c6e04a1ff20e92c6c12a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.png",
+            "sha256": "a314c7f2ecd0c41ed52d0881f68481dfb9c0d63c7e46c79d6d08749e252fbd9a"
+          }
+        ],
+        "coverSource": "tex_mallshop_diamond_icon_01.png",
+        "coverSha256": "89b7804eeeabfdb1cbf4492685a7a6c14e9d3b67ec308dce5d4300f75ffaaee1"
+      }
+    },
+    {
+      "id": "shop-q-02",
+      "title": "充值Q版 02",
+      "kind": "spine",
+      "kindVersion": 1,
+      "cover": "media/covers/shop-q/q02.png",
+      "alt": "充值Q版 02：晶石、小圣诞帽与宝箱",
+      "label": "Q版 02 · ¥30",
+      "badge": "SPINE",
+      "tags": [
+        "shop-q",
+        "spine",
+        "02"
+      ],
+      "tier": {
+        "index": 2,
+        "priceCny": 30,
+        "priceLabel": "¥30",
+        "stars": 600,
+        "starsBase": 300,
+        "firstDouble": true
+      },
+      "source": {
+        "skel": "media/spine/shop-q/moduleShopDiamond_Spine_02.skel",
+        "atlas": "media/spine/shop-q/moduleShopDiamond_Spine.atlas",
+        "texture": "media/spine/shop-q/moduleShopDiamond_Spine.png",
+        "animations": [
+          "Normal",
+          "HL_Loop"
+        ],
+        "defaultAnimation": "Normal",
+        "version": "4.2.43"
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFiles": [
+          {
+            "path": "moduleShopDiamond_Spine_02.skel",
+            "sha256": "836c8f24cec6ea0f15fcda0f7527961bf30e60474c55a4a71efb8c6ed87098e8"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.atlas",
+            "sha256": "4189c498d6c44cd4ddaaf19cbc7c0675192bc29b9826c6e04a1ff20e92c6c12a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.png",
+            "sha256": "a314c7f2ecd0c41ed52d0881f68481dfb9c0d63c7e46c79d6d08749e252fbd9a"
+          }
+        ],
+        "coverSource": "tex_mallshop_diamond_icon_02.png",
+        "coverSha256": "c361db6f0d20e819b5fa9de60f47f91abb436cce372f14fb17790eb150421241"
+      }
+    },
+    {
+      "id": "shop-q-03",
+      "title": "充值Q版 03",
+      "kind": "spine",
+      "kindVersion": 1,
+      "cover": "media/covers/shop-q/q03.png",
+      "alt": "充值Q版 03：宝箱、晶石与Q版角色",
+      "label": "Q版 03 · ¥98",
+      "badge": "SPINE",
+      "tags": [
+        "shop-q",
+        "spine",
+        "03"
+      ],
+      "tier": {
+        "index": 3,
+        "priceCny": 98,
+        "priceLabel": "¥98",
+        "stars": 1960,
+        "starsBase": 980,
+        "firstDouble": true
+      },
+      "source": {
+        "skel": "media/spine/shop-q/moduleShopDiamond_Spine_03.skel",
+        "atlas": "media/spine/shop-q/moduleShopDiamond_Spine.atlas",
+        "texture": "media/spine/shop-q/moduleShopDiamond_Spine.png",
+        "animations": [
+          "Normal",
+          "HL_Loop"
+        ],
+        "defaultAnimation": "Normal",
+        "version": "4.2.43"
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFiles": [
+          {
+            "path": "moduleShopDiamond_Spine_03.skel",
+            "sha256": "8eea642b417c7dd10ed9e35931e85c9ce8acf2f60d86ffdd6afd2bc5c9e1b58a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.atlas",
+            "sha256": "4189c498d6c44cd4ddaaf19cbc7c0675192bc29b9826c6e04a1ff20e92c6c12a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.png",
+            "sha256": "a314c7f2ecd0c41ed52d0881f68481dfb9c0d63c7e46c79d6d08749e252fbd9a"
+          }
+        ],
+        "coverSource": "tex_mallshop_diamond_icon_03.png",
+        "coverSha256": "597741ef0addb6891452773da4bdab8873e52571e20212776889aa3759428c03"
+      }
+    },
+    {
+      "id": "shop-q-04",
+      "title": "充值Q版 04",
+      "kind": "spine",
+      "kindVersion": 1,
+      "cover": "media/covers/shop-q/q04.png",
+      "alt": "充值Q版 04：宝箱与Q版角色",
+      "label": "Q版 04 · ¥198",
+      "badge": "SPINE",
+      "tags": [
+        "shop-q",
+        "spine",
+        "04"
+      ],
+      "tier": {
+        "index": 4,
+        "priceCny": 198,
+        "priceLabel": "¥198",
+        "stars": 3960,
+        "starsBase": 1980,
+        "firstDouble": true
+      },
+      "source": {
+        "skel": "media/spine/shop-q/moduleShopDiamond_Spine_04.skel",
+        "atlas": "media/spine/shop-q/moduleShopDiamond_Spine.atlas",
+        "texture": "media/spine/shop-q/moduleShopDiamond_Spine.png",
+        "animations": [
+          "Normal",
+          "HL_Loop"
+        ],
+        "defaultAnimation": "Normal",
+        "version": "4.2.43"
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFiles": [
+          {
+            "path": "moduleShopDiamond_Spine_04.skel",
+            "sha256": "f174fe838f9a5419a9796d49d792771b835ea8a6f8b363c0abedd0bf40854608"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.atlas",
+            "sha256": "4189c498d6c44cd4ddaaf19cbc7c0675192bc29b9826c6e04a1ff20e92c6c12a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.png",
+            "sha256": "a314c7f2ecd0c41ed52d0881f68481dfb9c0d63c7e46c79d6d08749e252fbd9a"
+          }
+        ],
+        "coverSource": "tex_mallshop_diamond_icon_04.png",
+        "coverSha256": "134925245630ba1e0b72fcbdf5403ca35a8b9657db34b8f32ede30e6b87646cd"
+      }
+    },
+    {
+      "id": "shop-q-05",
+      "title": "充值Q版 05",
+      "kind": "spine",
+      "kindVersion": 1,
+      "cover": "media/covers/shop-q/q05.png",
+      "alt": "充值Q版 05：宝箱、Q版角色与小精灵",
+      "label": "Q版 05 · ¥328",
+      "badge": "SPINE",
+      "tags": [
+        "shop-q",
+        "spine",
+        "05"
+      ],
+      "tier": {
+        "index": 5,
+        "priceCny": 328,
+        "priceLabel": "¥328",
+        "stars": 6560,
+        "starsBase": 3280,
+        "firstDouble": true
+      },
+      "source": {
+        "skel": "media/spine/shop-q/moduleShopDiamond_Spine_05.skel",
+        "atlas": "media/spine/shop-q/moduleShopDiamond_Spine.atlas",
+        "texture": "media/spine/shop-q/moduleShopDiamond_Spine.png",
+        "animations": [
+          "Normal",
+          "HL_Loop"
+        ],
+        "defaultAnimation": "Normal",
+        "version": "4.2.43"
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFiles": [
+          {
+            "path": "moduleShopDiamond_Spine_05.skel",
+            "sha256": "78eeb839f776783fbbe78352072b6dadb9eadb2c774899ef0b64496194793896"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.atlas",
+            "sha256": "4189c498d6c44cd4ddaaf19cbc7c0675192bc29b9826c6e04a1ff20e92c6c12a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.png",
+            "sha256": "a314c7f2ecd0c41ed52d0881f68481dfb9c0d63c7e46c79d6d08749e252fbd9a"
+          }
+        ],
+        "coverSource": "tex_mallshop_diamond_icon_05.png",
+        "coverSha256": "66fd9115307be308e9977552f5c302ddb57daec139b17fba100396f93d54af5a"
+      }
+    },
+    {
+      "id": "shop-q-06",
+      "title": "充值Q版 06",
+      "kind": "spine",
+      "kindVersion": 1,
+      "cover": "media/covers/shop-q/q06.png",
+      "alt": "充值Q版 06：打开宝箱的Q版角色与晶石",
+      "label": "Q版 06 · ¥648",
+      "badge": "SPINE",
+      "tags": [
+        "shop-q",
+        "spine",
+        "06"
+      ],
+      "tier": {
+        "index": 6,
+        "priceCny": 648,
+        "priceLabel": "¥648",
+        "stars": 12960,
+        "starsBase": 6480,
+        "firstDouble": true
+      },
+      "source": {
+        "skel": "media/spine/shop-q/moduleShopDiamond_Spine_06.skel",
+        "atlas": "media/spine/shop-q/moduleShopDiamond_Spine.atlas",
+        "texture": "media/spine/shop-q/moduleShopDiamond_Spine.png",
+        "animations": [
+          "Normal",
+          "HL_Loop"
+        ],
+        "defaultAnimation": "Normal",
+        "version": "4.2.43"
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFiles": [
+          {
+            "path": "moduleShopDiamond_Spine_06.skel",
+            "sha256": "e1ebd430d47945b4c97aae6e635016aeeee281d4d4c31c83c1e2059185cae0bd"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.atlas",
+            "sha256": "4189c498d6c44cd4ddaaf19cbc7c0675192bc29b9826c6e04a1ff20e92c6c12a"
+          },
+          {
+            "path": "moduleShopDiamond_Spine.png",
+            "sha256": "a314c7f2ecd0c41ed52d0881f68481dfb9c0d63c7e46c79d6d08749e252fbd9a"
+          }
+        ],
+        "coverSource": "tex_mallshop_diamond_icon_06.png",
+        "coverSha256": "52d8a76cfaeb6d8fe7670acf90c871bbe0bd9ec4eb3031e77d23639a6970f770"
+      }
+    }
+  ]
+}

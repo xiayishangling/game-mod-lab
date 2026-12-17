@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "id": "cutscene",
+  "title": "过场图",
+  "kicker": "CUTSCENES",
+  "description": "不分组，按帧展示。",
+  "unit": "帧",
+  "items": [
+    {
+      "id": "cutscene-101",
+      "title": "过场图 101",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/101.webp",
+      "alt": "过场图 101",
+      "label": "过场图 101",
+      "badge": "CUT 101",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/101.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_101.png",
+        "sourceSha256": "dab0942cd1ed63f7e761f5a1f759b099b04875ab4c0e128290af41bf73f9f264",
+        "coverSource": "tex_bg_loading_101.png",
+        "coverSha256": "18249f4ab80afdcd9e680515f54b93e183218a96450ee1443cb8dcbcfc83cecb"
+      }
+    },
+    {
+      "id": "cutscene-102",
+      "title": "过场图 102",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/102.webp",
+      "alt": "过场图 102",
+      "label": "过场图 102",
+      "badge": "CUT 102",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/102.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_102.png",
+        "sourceSha256": "6d6c0aa53a2206666764b842ea576b2817bb5b4b2a98e73b235feb6eddf620af",
+        "coverSource": "tex_bg_loading_102.png",
+        "coverSha256": "05c66ba02c84b92d525f062cf58d67f79482bf66d8f7261425f4827fc47b3c87"
+      }
+    },
+    {
+      "id": "cutscene-103",
+      "title": "过场图 103",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/103.webp",
+      "alt": "过场图 103",
+      "label": "过场图 103",
+      "badge": "CUT 103",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/103.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_103.png",
+        "sourceSha256": "5d8f6ec5e3b5c921e517b4bcae6588fb28b870a6d565283c47f452455a36232a",
+        "coverSource": "tex_bg_loading_103.png",
+        "coverSha256": "196ac0b45a3a4219a314df7a666d0a2635d2a08659f383f01c0b761ca59f6392"
+      }
+    },
+    {
+      "id": "cutscene-104",
+      "title": "过场图 104",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/104.webp",
+      "alt": "过场图 104",
+      "label": "过场图 104",
+      "badge": "CUT 104",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/104.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_104.png",
+        "sourceSha256": "b775725d084473e88802f03c61c379b869fb130aa0636ba6f248fd5cfcf0034a",
+        "coverSource": "tex_bg_loading_104.png",
+        "coverSha256": "aaeadf4d50f3f67866de999ca927a171cf8481be6600f3ce4395a04ff4a2dff9"
+      }
+    },
+    {
+      "id": "cutscene-105",
+      "title": "过场图 105",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/105.webp",
+      "alt": "过场图 105",
+      "label": "过场图 105",
+      "badge": "CUT 105",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/105.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_105.png",
+        "sourceSha256": "90875ea63587202157ca53982ad10ec8cb273cf391a1524fb0e59fd96b061177",
+        "coverSource": "tex_bg_loading_105.png",
+        "coverSha256": "3f765325019505140f37f326d37e7b393cecd8192da268aff4aadfea52ba2ed6"
+      }
+    },
+    {
+      "id": "cutscene-106",
+      "title": "过场图 106",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/106.webp",
+      "alt": "过场图 106：森林中的精灵与魔女",
+      "label": "过场图 106",
+      "badge": "CUT 106",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/106.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_106.png",
+        "sourceSha256": "be59527683b2e41b4c0a37939511f5212fc46fa6ba3cfb8b4e9cf45e26643e06",
+        "coverSource": "tex_bg_loading_106.png",
+        "coverSha256": "da6d0af294b82b2b64bf155377db65d06351e3a4a77c7a54d7767f77202f8739"
+      }
+    },
+    {
+      "id": "cutscene-107",
+      "title": "过场图 107",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/107.webp",
+      "alt": "过场图 107",
+      "label": "过场图 107",
+      "badge": "CUT 107",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/107.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_107.png",
+        "sourceSha256": "08fb0568fffed0cfdbde58bbde6e0966ca00bf18159e73214fb10c2590ea13f8",
+        "coverSource": "tex_bg_loading_107.png",
+        "coverSha256": "41b2823d37325ec1cc8279f7f4f0672e51b365e093d6d1fc5483d3195e3a8b55"
+      }
+    },
+    {
+      "id": "cutscene-109",
+      "title": "过场图 109",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/109.webp",
+      "alt": "过场图 109",
+      "label": "过场图 109",
+      "badge": "CUT 109",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/109.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_109.png",
+        "sourceSha256": "4b5733d2e9687f50d79f993cb0755685851e92558effce866f88405edfc6daaa",
+        "coverSource": "tex_bg_loading_109.png",
+        "coverSha256": "e6690160b227a7890a4b2670a19d33098e3dd904de9c7b3502614a62989fe7b6"
+      }
+    },
+    {
+      "id": "cutscene-110",
+      "title": "过场图 110",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/110.webp",
+      "alt": "过场图 110",
+      "label": "过场图 110",
+      "badge": "CUT 110",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/110.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_110.png",
+        "sourceSha256": "e5567f1330e9c202a06fcbb75fba8e0bb2e2343ee07aef9cd7de504e8655e709",
+        "coverSource": "tex_bg_loading_110.png",
+        "coverSha256": "49b8fd27e305fb5d8a7d7c924f3c9834a61017be34d9b6972d7d8ec22e9fa5a4"
+      }
+    },
+    {
+      "id": "cutscene-111",
+      "title": "过场图 111",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/111.webp",
+      "alt": "过场图 111：林间的少女与绿色果冻状生物",
+      "label": "过场图 111",
+      "badge": "CUT 111",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/111.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_111.png",
+        "sourceSha256": "a487bff7826783fb52716e942542876ccc24093907da549cab0c5c7397028762",
+        "coverSource": "tex_bg_loading_111.png",
+        "coverSha256": "a3be63d598c650447af2eaadfa4e0f3121988ee9e7bc4e43e7fb3037c60356b6"
+      }
+    },
+    {
+      "id": "cutscene-112",
+      "title": "过场图 112",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/112.webp",
+      "alt": "过场图 112",
+      "label": "过场图 112",
+      "badge": "CUT 112",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/112.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_112.png",
+        "sourceSha256": "634be9a49b69eb0b386c01ac4522e41fa77570aeb35a5774d86b521910a1cf38",
+        "coverSource": "tex_bg_loading_112.png",
+        "coverSha256": "a9a70220e6d0fd3180737bea9a280b0248bd121c06f8b2a0d73909b080f1536e"
+      }
+    },
+    {
+      "id": "cutscene-113",
+      "title": "过场图 113",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/113.webp",
+      "alt": "过场图 113",
+      "label": "过场图 113",
+      "badge": "CUT 113",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/113.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_113.png",
+        "sourceSha256": "2df1169a7a19dd0338a056908ae7756bba58122c21d02c46123975a0d5edb3ae",
+        "coverSource": "tex_bg_loading_113.png",
+        "coverSha256": "ad85151c49965b35e9958ecf62629f3ab6850ea38ff334efee50cbde1c47873d"
+      }
+    },
+    {
+      "id": "cutscene-114",
+      "title": "过场图 114",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/114.webp",
+      "alt": "过场图 114",
+      "label": "过场图 114",
+      "badge": "CUT 114",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/114.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_114.png",
+        "sourceSha256": "fbdda770b2a87f1045ff27ff5ed7f8d655b5b37b797a0bba4f5d25cb0288a24b",
+        "coverSource": "tex_bg_loading_114.png",
+        "coverSha256": "bd95fba675a76ea70939caf1f0ba7b2db5e19477ffc57546b65590e5c99414a2"
+      }
+    },
+    {
+      "id": "cutscene-115",
+      "title": "过场图 115",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/115.webp",
+      "alt": "过场图 115",
+      "label": "过场图 115",
+      "badge": "CUT 115",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/115.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_115.png",
+        "sourceSha256": "ff77395a32150bd590c9a91394cf62761fd4dadb8e34ab9bffe09d57589229c8",
+        "coverSource": "tex_bg_loading_115.png",
+        "coverSha256": "fbebbd5ffe2d1cec96168537596fb6e0d48a83a690667a4bf6534a3cc7575a86"
+      }
+    },
+    {
+      "id": "cutscene-116",
+      "title": "过场图 116",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/116.webp",
+      "alt": "过场图 116",
+      "label": "过场图 116",
+      "badge": "CUT 116",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/116.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_116.png",
+        "sourceSha256": "a085caae9072d12efadd06afff20d0886798037b77d979b022aa827ac9475640",
+        "coverSource": "tex_bg_loading_116.png",
+        "coverSha256": "7da821da62e0a718d87001bd9d5e7282de310c1e2635804d0290aa686e3bd6dd"
+      }
+    },
+    {
+      "id": "cutscene-117",
+      "title": "过场图 117",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/117.webp",
+      "alt": "过场图 117",
+      "label": "过场图 117",
+      "badge": "CUT 117",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/117.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_117.png",
+        "sourceSha256": "977ad7b22940aec51734ff3c7c60df34c274cd8300e39374a7029e4354315540",
+        "coverSource": "tex_bg_loading_117.png",
+        "coverSha256": "34ef4707cb35d776f4b0fb294362ad15613f98ac9f1c1635996c09fdab078e8a"
+      }
+    },
+    {
+      "id": "cutscene-118",
+      "title": "过场图 118",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/118.webp",
+      "alt": "过场图 118",
+      "label": "过场图 118",
+      "badge": "CUT 118",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/118.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_118.png",
+        "sourceSha256": "0254b1f255507f0d6dd42d16f29445b0fb21ce92b3c7ddcbf610980b29d1a3a5",
+        "coverSource": "tex_bg_loading_118.png",
+        "coverSha256": "5edab9998efc26fb0f2ad06e9fe1af943ec56ce9c897e9292f91b84368a844af"
+      }
+    },
+    {
+      "id": "cutscene-119",
+      "title": "过场图 119",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/119.webp",
+      "alt": "过场图 119：夜空下的紫发少女与符纸",
+      "label": "过场图 119",
+      "badge": "CUT 119",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/119.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_119.png",
+        "sourceSha256": "e8a1385d466e0d8b8a3b5550f2b55ec12707543145b68061df04099bc8852b01",
+        "coverSource": "tex_bg_loading_119.png",
+        "coverSha256": "5aca6b8bb8625f2982f39775f8fe78dd05bd27eaf18da9b65bd730767a6660a8"
+      }
+    },
+    {
+      "id": "cutscene-cul101010",
+      "title": "过场图 CUL101010",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/cul101010.webp",
+      "alt": "过场图 CUL101010",
+      "label": "过场图 CUL101010",
+      "badge": "CUT CUL101010",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/cul101010.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_loading_cul101010.png",
+        "sourceSha256": "4a23f8be974240fbaa13454f674d9003cdc01d034140d7e27a12fa9c9c585d69",
+        "coverSource": "tex_bg_loading_cul101010.png",
+        "coverSha256": "5a3e91ba841557052eb491f35d06f73b63bee64a02e1b503c45bacca144e822f"
+      }
+    },
+    {
+      "id": "cutscene-cul104001-01",
+      "title": "过场图 CUL104001 01",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/cutscene/cul104001-01.webp",
+      "alt": "过场图 CUL104001 01",
+      "label": "过场图 CUL104001 01",
+      "badge": "CUT CUL104001 01",
+      "tags": [
+        "cutscene",
+        "official"
+      ],
+      "source": {
+        "src": "media/originals/cutscene/cul104001-01.png",
+        "width": 2048,
+        "height": 736
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "tex_bg_cul104001_loding_bg_01.png",
+        "sourceSha256": "fbb63012902bbd6e1ddaa34d4877691047813630a5b08c2165d9bf541060625f",
+        "coverSource": "tex_bg_cul104001_loding_bg_01.png",
+        "coverSha256": "2c47f35537bd4fd3e4e96a8f2c3eea1089fb49724ed3f49e9a99ded4d1527f2b"
+      }
+    }
+  ]
+}
