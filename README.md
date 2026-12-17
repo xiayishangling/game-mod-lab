@@ -10,8 +10,9 @@
 |---|---|---|---|
 | [`sites/lingzi-card/`](sites/lingzi-card/) | 灵子卡查看器 | 76 张卡的在线浏览页，含 Spine / Cubism 动效与三态版式 | 在线 |
 | [`sites/ap-2d-art/`](sites/ap-2d-art/) | 2D 美术档案 | 20 过场 / 216 定弦 / 6 Q版；图片与 Spine 查看、手机页面模板 | 在线 |
+| [`sites/silver-palace/`](sites/silver-palace/) | Silver Palace 本性查看器 | 21 位角色、126 个本性节点的静态浏览页 | 在线 |
 
-在线：https://lingzi-card.pages.dev · https://ap-2d-art.pages.dev
+在线：https://lingzi-card.pages.dev · https://ap-2d-art.pages.dev · https://silver-palace-persona.pages.dev
 
 ## sites/lingzi-card
 

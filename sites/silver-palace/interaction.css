@@ -1,0 +1,38 @@
+/* 角色选择交互。 */
+.interaction .char-item {
+  cursor: pointer;
+}
+
+.interaction .char-item:focus-visible {
+  outline: 1px solid rgba(255, 220, 182, .72);
+  outline-offset: 4px;
+}
+
+.interaction .char-item.is-current .char-name {
+  color: #ffd3aa;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(255, 211, 170, .72);
+}
+
+.interaction .node {
+  cursor: pointer;
+}
+
+.interaction .node:hover {
+  border-color: rgba(255, 220, 182, .58);
+}
+
+.interaction .node:focus-visible {
+  outline: 1px solid rgba(255, 220, 182, .75);
+  outline-offset: 4px;
+}
+
+.interaction .art {
+  transition: opacity .26s ease;
+}
+
+.interaction .art.is-switching {
+  opacity: 0;
+}

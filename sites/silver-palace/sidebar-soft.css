@@ -1,0 +1,57 @@
+/* 柔边玻璃效果。 */
+.soft-edge .char-panel {
+  top: 80px;
+  padding-top: 32px;
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-left: 0;
+  box-shadow: none;
+  --top-fade: 26px;
+  --bottom-fade: 14px;
+  --left-fade: 52px;
+}
+
+.soft-edge .char-glass {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: linear-gradient(to left,
+    rgba(6, 8, 14, .82) 0%,
+    rgba(6, 8, 14, .74) 55%,
+    rgba(6, 8, 14, .64) calc(100% - var(--pad-left)),
+    rgba(6, 8, 14, 0) 100%);
+  -webkit-backdrop-filter: blur(24px) saturate(125%);
+  backdrop-filter: blur(24px) saturate(125%);
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0, #000 var(--top-fade), #000 calc(100% - var(--bottom-fade)), transparent 100%),
+    linear-gradient(to right, transparent 0, #000 var(--left-fade), #000 100%);
+  mask-image:
+    linear-gradient(to bottom, transparent 0, #000 var(--top-fade), #000 calc(100% - var(--bottom-fade)), transparent 100%),
+    linear-gradient(to right, transparent 0, #000 var(--left-fade), #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.soft-edge .char-panel-head,
+.soft-edge .char-list {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-height: 962px) {
+  .soft-edge .char-panel { padding-top: 28px; }
+}
+
+@media (max-height: 930px) {
+  .soft-edge .char-panel {
+    padding-top: 22px;
+    --top-fade: 20px;
+    --bottom-fade: 10px;
+  }
+}

@@ -1,0 +1,42 @@
+/* 版权句：低对比、无底板、随界面唤醒与隐藏。 */
+#credit {
+  position: fixed;
+  left: 12px;
+  bottom: 6px;
+  z-index: 6;
+  max-width: none;
+  color: rgba(155, 152, 163, .5);
+  font-family: var(--sans);
+  font-size: 10px;
+  line-height: 1.4;
+  text-align: left;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity .38s ease, visibility .38s ease;
+}
+
+body:not(.ui-awake) #credit {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (max-width: 900px) and (orientation: portrait), (orientation: landscape) and (max-height: 500px) {
+  #credit {
+    left: calc(12px + env(safe-area-inset-left));
+    bottom: max(4px, calc(env(safe-area-inset-bottom) * .28));
+    max-width: 48%;
+    font-size: 8px;
+    line-height: 1.3;
+    opacity: .5;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  #credit {
+    max-width: 40%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #credit { transition: none; }
+}
