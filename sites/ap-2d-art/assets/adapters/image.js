@@ -68,7 +68,7 @@ export async function mount(host, item, context = {}) {
 
   return {
     getCapabilities() {
-      return { kind: "image", downloadOriginal: true, layers: false, export: ["png"] };
+      return { kind: "image", downloadOriginal: true, layers: false, export: ["png"], sequence: true, fullscreen: true, zoom: true };
     },
     resize() {},
     resetView() {},

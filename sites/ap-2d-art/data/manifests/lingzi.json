@@ -1,0 +1,3243 @@
+{
+  "schemaVersion": 1,
+  "id": "lingzi",
+  "title": "灵子卡",
+  "kicker": "LINGZI",
+  "description": "灵子卡全量 79 张：42 张动态（Spine 32 / Cubism 10）与 37 张静态。视频与图片分开浏览，搜索覆盖全部 79 张。",
+  "unit": "张",
+  "views": [
+    {
+      "id": "video",
+      "title": "视频",
+      "kind": "video"
+    },
+    {
+      "id": "image",
+      "title": "图片",
+      "kind": "image"
+    }
+  ],
+  "search": {
+    "enabled": true,
+    "placeholder": "搜角色 / 名字 / 编号"
+  },
+  "items": [
+    {
+      "id": "lingzi-10008",
+      "title": "可以吃吗",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10008.webp",
+      "alt": "可以吃吗",
+      "label": "可以吃吗",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "阿比"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10008.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10008_可以吃吗.png",
+        "sourceSha256": "b2fe05a327a324df59b9d3cd9265f089869106d54e7aa72242d0ab3f4fd7ab31",
+        "coverSource": "10008_可以吃吗.png",
+        "coverSha256": "b2fe05a327a324df59b9d3cd9265f089869106d54e7aa72242d0ab3f4fd7ab31",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10008_可以吃吗.mp4",
+        "videoSha256": "d5809aa361bd37d37ace9216c47142a3098b0791fa006dee047b29632bb1947f"
+      },
+      "video": {
+        "src": "media/lingzi/10008.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "d5809aa361bd37d37ace9216c47142a3098b0791fa006dee047b29632bb1947f"
+      }
+    },
+    {
+      "id": "lingzi-10011",
+      "title": "功夫是这样的！",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10011.webp",
+      "alt": "功夫是这样的！",
+      "label": "功夫是这样的！",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "芃芃"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10011.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10011_功夫是这样的！.png",
+        "sourceSha256": "090a5845328066da4348d8220cd389a88a7a6e58260104ade4edf348536159f7",
+        "coverSource": "10011_功夫是这样的！.png",
+        "coverSha256": "090a5845328066da4348d8220cd389a88a7a6e58260104ade4edf348536159f7",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10011_功夫是这样的！.mp4",
+        "videoSha256": "d63aedfe8b93cfa8a2e4a325679d5438cd953ff0b86c318ade4dee9addc42462"
+      },
+      "video": {
+        "src": "media/lingzi/10011.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "d63aedfe8b93cfa8a2e4a325679d5438cd953ff0b86c318ade4dee9addc42462"
+      }
+    },
+    {
+      "id": "lingzi-10014",
+      "title": "怀疑",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10014.webp",
+      "alt": "怀疑",
+      "label": "怀疑",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10014.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10014_怀疑.png",
+        "sourceSha256": "9427d709c597071dc3b8d52858fb568723fcd8863205a83e35c6e84bcc9cd9b1",
+        "coverSource": "10014_怀疑.png",
+        "coverSha256": "9427d709c597071dc3b8d52858fb568723fcd8863205a83e35c6e84bcc9cd9b1",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10015",
+      "title": "黯星花",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10015.webp",
+      "alt": "黯星花",
+      "label": "黯星花",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10015.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10015_黯星花.png",
+        "sourceSha256": "04ff8edd806022b2d265f959e3c1cd85c3fb6412e4dd096ac967addbdf9258bd",
+        "coverSource": "10015_黯星花.png",
+        "coverSha256": "04ff8edd806022b2d265f959e3c1cd85c3fb6412e4dd096ac967addbdf9258bd",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10018",
+      "title": "飞行试验",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10018.webp",
+      "alt": "飞行试验",
+      "label": "飞行试验",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "米蒂"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10018.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10018_飞行试验.png",
+        "sourceSha256": "86ceb0b8d0728cb083c20d1c585edd256339c2b907326353244b9a4ea54576e5",
+        "coverSource": "10018_飞行试验.png",
+        "coverSha256": "86ceb0b8d0728cb083c20d1c585edd256339c2b907326353244b9a4ea54576e5",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10018_飞行试验.mp4",
+        "videoSha256": "285d1ee7297109ae74f4f1172842ef722481ac749b949565af25ff8381567a94"
+      },
+      "video": {
+        "src": "media/lingzi/10018.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "285d1ee7297109ae74f4f1172842ef722481ac749b949565af25ff8381567a94"
+      }
+    },
+    {
+      "id": "lingzi-10021",
+      "title": "修行中",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10021.webp",
+      "alt": "修行中",
+      "label": "修行中",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "佩佩"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10021.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10021_修行中.png",
+        "sourceSha256": "de136af861df39236af396cd1bc168aff3418af98a9e51055fef61566f684c98",
+        "coverSource": "10021_修行中.png",
+        "coverSha256": "de136af861df39236af396cd1bc168aff3418af98a9e51055fef61566f684c98",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10021_修行中.mp4",
+        "videoSha256": "d863c610cff564b764fe8cc749e4898662c797b9b07589d6dcd73eddbcaa319a"
+      },
+      "video": {
+        "src": "media/lingzi/10021.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "d863c610cff564b764fe8cc749e4898662c797b9b07589d6dcd73eddbcaa319a"
+      }
+    },
+    {
+      "id": "lingzi-10032",
+      "title": "唤灵",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10032.webp",
+      "alt": "唤灵",
+      "label": "唤灵",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "璐璐卡"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 7.483,
+      "clip": "Seg1,1",
+      "source": {
+        "src": "media/lingzi/10032.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10032_唤灵.png",
+        "sourceSha256": "fd473bb704581011f81d889cc90b076c20f12c1f5b197532cf873810e75609cd",
+        "coverSource": "10032_唤灵.png",
+        "coverSha256": "fd473bb704581011f81d889cc90b076c20f12c1f5b197532cf873810e75609cd",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10032_唤灵.mp4",
+        "videoSha256": "1441ac955ce329ca77081bcc218828a923505c0606ed0df3801f4db6a58ffae6"
+      },
+      "video": {
+        "src": "media/lingzi/10032.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 7.483,
+        "sha256": "1441ac955ce329ca77081bcc218828a923505c0606ed0df3801f4db6a58ffae6"
+      }
+    },
+    {
+      "id": "lingzi-10034",
+      "title": "五谷丰登",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10034.webp",
+      "alt": "五谷丰登",
+      "label": "五谷丰登",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10034.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10034_五谷丰登.png",
+        "sourceSha256": "956c5ecd24afa230053b0d06570c947566edc1604a3de3b2a2ee2e06336f8267",
+        "coverSource": "10034_五谷丰登.png",
+        "coverSha256": "956c5ecd24afa230053b0d06570c947566edc1604a3de3b2a2ee2e06336f8267",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10037",
+      "title": "厨房的秘密",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10037.webp",
+      "alt": "厨房的秘密",
+      "label": "厨房的秘密",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "末音"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.5,
+      "clip": "Seg1,14",
+      "source": {
+        "src": "media/lingzi/10037.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10037_厨房的秘密.png",
+        "sourceSha256": "a7c1fd03233183a5831b747156e92d8224588f40ea82c2dbf204fcb79569e154",
+        "coverSource": "10037_厨房的秘密.png",
+        "coverSha256": "a7c1fd03233183a5831b747156e92d8224588f40ea82c2dbf204fcb79569e154",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10037_厨房的秘密.mp4",
+        "videoSha256": "05df30d94c0b6842813b8e172f95a03c247fa4ce7859cabd27b3033f1a3562d7"
+      },
+      "video": {
+        "src": "media/lingzi/10037.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.5,
+        "sha256": "05df30d94c0b6842813b8e172f95a03c247fa4ce7859cabd27b3033f1a3562d7"
+      }
+    },
+    {
+      "id": "lingzi-10044",
+      "title": "狩猎姿态",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10044.webp",
+      "alt": "狩猎姿态",
+      "label": "狩猎姿态",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "忒拉拉"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10044.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10044_狩猎姿态.png",
+        "sourceSha256": "81164b758ace7231dcba72d84bcce9399eb4b3e826789861cbf8889f01b7fb8b",
+        "coverSource": "10044_狩猎姿态.png",
+        "coverSha256": "81164b758ace7231dcba72d84bcce9399eb4b3e826789861cbf8889f01b7fb8b",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10044_狩猎姿态.mp4",
+        "videoSha256": "63cfe41198c76921b88a52d585f8b0fde375bf7ac08d29ecc039960e735c7d28"
+      },
+      "video": {
+        "src": "media/lingzi/10044.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "63cfe41198c76921b88a52d585f8b0fde375bf7ac08d29ecc039960e735c7d28"
+      }
+    },
+    {
+      "id": "lingzi-10047",
+      "title": "传承",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10047.webp",
+      "alt": "传承",
+      "label": "传承",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10047.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10047_传承.png",
+        "sourceSha256": "759737206ba083c43a7001343e48d96f24741f8b13c62db18a22a8ad8f6cb423",
+        "coverSource": "10047_传承.png",
+        "coverSha256": "759737206ba083c43a7001343e48d96f24741f8b13c62db18a22a8ad8f6cb423",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10048",
+      "title": "璇枢",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10048.webp",
+      "alt": "璇枢",
+      "label": "璇枢",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10048.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10048_璇枢.png",
+        "sourceSha256": "8d59700dda6c05f5e9bfea1b296fb6196a842ca192bf017bd494b9530ee86a07",
+        "coverSource": "10048_璇枢.png",
+        "coverSha256": "8d59700dda6c05f5e9bfea1b296fb6196a842ca192bf017bd494b9530ee86a07",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10050",
+      "title": "魂引",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10050.webp",
+      "alt": "魂引",
+      "label": "魂引",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10050.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10050_魂引.png",
+        "sourceSha256": "a5146514237e432cd74fec20cf095d2d7f809b1a0a601622e74f1696d4984f5d",
+        "coverSource": "10050_魂引.png",
+        "coverSha256": "a5146514237e432cd74fec20cf095d2d7f809b1a0a601622e74f1696d4984f5d",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10052",
+      "title": "小小木雕",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10052.webp",
+      "alt": "小小木雕",
+      "label": "小小木雕",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10052.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10052_小小木雕.png",
+        "sourceSha256": "03f50ff120c36b71ce7690da09d5540bf1900f52277ee16dad99efdf44b60fea",
+        "coverSource": "10052_小小木雕.png",
+        "coverSha256": "03f50ff120c36b71ce7690da09d5540bf1900f52277ee16dad99efdf44b60fea",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10055",
+      "title": "远古秘钥",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10055.webp",
+      "alt": "远古秘钥",
+      "label": "远古秘钥",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10055.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10055_远古秘钥.png",
+        "sourceSha256": "7fba4b3facabf43f45076fb33208dd9d5e79c4ca8f49bd8c704d9f68a4c16e01",
+        "coverSource": "10055_远古秘钥.png",
+        "coverSha256": "7fba4b3facabf43f45076fb33208dd9d5e79c4ca8f49bd8c704d9f68a4c16e01",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10056",
+      "title": "淳朴之音",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10056.webp",
+      "alt": "淳朴之音",
+      "label": "淳朴之音",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10056.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10056_淳朴之音.png",
+        "sourceSha256": "dae1c1e5cd81a5335341224ae5495b650c71a8f0839175f06ae36a3342b1b951",
+        "coverSource": "10056_淳朴之音.png",
+        "coverSha256": "dae1c1e5cd81a5335341224ae5495b650c71a8f0839175f06ae36a3342b1b951",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10057",
+      "title": "命土",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10057.webp",
+      "alt": "命土",
+      "label": "命土",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10057.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10057_命土.png",
+        "sourceSha256": "622d662b51d88c188fe003a621a343a44c7a59286e6250a8eb93ad1f13815483",
+        "coverSource": "10057_命土.png",
+        "coverSha256": "622d662b51d88c188fe003a621a343a44c7a59286e6250a8eb93ad1f13815483",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10058",
+      "title": "往事",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10058.webp",
+      "alt": "往事",
+      "label": "往事",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10058.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10058_往事.png",
+        "sourceSha256": "581a5caeed450c75b6a11f8aec0f1e384d4e428cf46718d8f96152076098aa7b",
+        "coverSource": "10058_往事.png",
+        "coverSha256": "581a5caeed450c75b6a11f8aec0f1e384d4e428cf46718d8f96152076098aa7b",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10059",
+      "title": "禁呪",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10059.webp",
+      "alt": "禁呪",
+      "label": "禁呪",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10059.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10059_禁呪.png",
+        "sourceSha256": "6f19a4454560588610ab4da09c14835ee98636420085b525a012d6a681ec0ca5",
+        "coverSource": "10059_禁呪.png",
+        "coverSha256": "6f19a4454560588610ab4da09c14835ee98636420085b525a012d6a681ec0ca5",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10060",
+      "title": "宵祝",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10060.webp",
+      "alt": "宵祝",
+      "label": "宵祝",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10060.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10060_宵祝.png",
+        "sourceSha256": "4fbe1fc2d4305f682c24d85c5016557d5bd8fa19a8e3b4b970111b3d3ddb4afb",
+        "coverSource": "10060_宵祝.png",
+        "coverSha256": "4fbe1fc2d4305f682c24d85c5016557d5bd8fa19a8e3b4b970111b3d3ddb4afb",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10061",
+      "title": "残局",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10061.webp",
+      "alt": "残局",
+      "label": "残局",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10061.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10061_残局.png",
+        "sourceSha256": "15c27e36b0503060b83da1b614f8f7517d78008bd5808d7f50519c477c5600a1",
+        "coverSource": "10061_残局.png",
+        "coverSha256": "15c27e36b0503060b83da1b614f8f7517d78008bd5808d7f50519c477c5600a1",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10062",
+      "title": "分道扬镳",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10062.webp",
+      "alt": "分道扬镳",
+      "label": "分道扬镳",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10062.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10062_分道扬镳.png",
+        "sourceSha256": "e64983337f901db0c6b8a1790eb22c1328720deaa072d546d949152a81eb0f1d",
+        "coverSource": "10062_分道扬镳.png",
+        "coverSha256": "e64983337f901db0c6b8a1790eb22c1328720deaa072d546d949152a81eb0f1d",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10063",
+      "title": "屋嘟娃娃",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10063.webp",
+      "alt": "屋嘟娃娃",
+      "label": "屋嘟娃娃",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "璐璐卡"
+      ],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10063.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10063_屋嘟娃娃.png",
+        "sourceSha256": "6e74b96c7dcb966f9def9c7fa4179ccfd0346cc3d6517d95f9d855821616d4a6",
+        "coverSource": "10063_屋嘟娃娃.png",
+        "coverSha256": "6e74b96c7dcb966f9def9c7fa4179ccfd0346cc3d6517d95f9d855821616d4a6",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10066",
+      "title": "森境之灵",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10066.webp",
+      "alt": "森境之灵",
+      "label": "森境之灵",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10066.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10066_森境之灵.png",
+        "sourceSha256": "c233362d1553e463f5ae733e4d760de830f2313bbf71e42b827b1e4f2db3a042",
+        "coverSource": "10066_森境之灵.png",
+        "coverSha256": "c233362d1553e463f5ae733e4d760de830f2313bbf71e42b827b1e4f2db3a042",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10067",
+      "title": "水境之灵",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10067.webp",
+      "alt": "水境之灵",
+      "label": "水境之灵",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10067.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10067_水境之灵.png",
+        "sourceSha256": "9b6985280ee4e3a8f5133d75f6f21974420d7a08054efaf5a0d69f523809c5c5",
+        "coverSource": "10067_水境之灵.png",
+        "coverSha256": "9b6985280ee4e3a8f5133d75f6f21974420d7a08054efaf5a0d69f523809c5c5",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10068",
+      "title": "苍鹰图腾",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10068.webp",
+      "alt": "苍鹰图腾",
+      "label": "苍鹰图腾",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10068.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10068_苍鹰图腾.png",
+        "sourceSha256": "d4c834dc42543e118f584038b6cc650c2a76a718ca19a2ff1b679c8d8c769018",
+        "coverSource": "10068_苍鹰图腾.png",
+        "coverSha256": "d4c834dc42543e118f584038b6cc650c2a76a718ca19a2ff1b679c8d8c769018",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10069",
+      "title": "狼魂图腾",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10069.webp",
+      "alt": "狼魂图腾",
+      "label": "狼魂图腾",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10069.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10069_狼魂图腾.png",
+        "sourceSha256": "3f1e05c15b9104888a7cf4992c8d46dd4ea62601a5b343c1b46078c83dd684c7",
+        "coverSource": "10069_狼魂图腾.png",
+        "coverSha256": "3f1e05c15b9104888a7cf4992c8d46dd4ea62601a5b343c1b46078c83dd684c7",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10070",
+      "title": "夜鸮图腾",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10070.webp",
+      "alt": "夜鸮图腾",
+      "label": "夜鸮图腾",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10070.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10070_夜鸮图腾.png",
+        "sourceSha256": "d7e4e04b64efb832b915ba7814a9b07724ae59ec47bae8ad4e4aeb0045e53636",
+        "coverSource": "10070_夜鸮图腾.png",
+        "coverSha256": "d7e4e04b64efb832b915ba7814a9b07724ae59ec47bae8ad4e4aeb0045e53636",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10071",
+      "title": "羽夜的思念",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10071.webp",
+      "alt": "羽夜的思念",
+      "label": "羽夜的思念",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "夏儿"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.5,
+      "clip": "Seg2,2",
+      "source": {
+        "src": "media/lingzi/10071.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10071_羽夜的思念.png",
+        "sourceSha256": "8b3fa3af6fd721c4ea11b80e4892dda7314663ae48126c66839ed53d6b0aa96b",
+        "coverSource": "10071_羽夜的思念.png",
+        "coverSha256": "8b3fa3af6fd721c4ea11b80e4892dda7314663ae48126c66839ed53d6b0aa96b",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10071_羽夜的思念.mp4",
+        "videoSha256": "b4231e6b7c40e2f7b6d158542a7fc3b3f5dfb7d890127314333593a25865e9ed"
+      },
+      "video": {
+        "src": "media/lingzi/10071.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.5,
+        "sha256": "b4231e6b7c40e2f7b6d158542a7fc3b3f5dfb7d890127314333593a25865e9ed"
+      }
+    },
+    {
+      "id": "lingzi-10073",
+      "title": "岚境之灵",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10073.webp",
+      "alt": "岚境之灵",
+      "label": "岚境之灵",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10073.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10073_岚境之灵.png",
+        "sourceSha256": "e1d4dd613f35db91ab6f686346746ac4e9ef767ea293c56323060d1f3d0ccb27",
+        "coverSource": "10073_岚境之灵.png",
+        "coverSha256": "e1d4dd613f35db91ab6f686346746ac4e9ef767ea293c56323060d1f3d0ccb27",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10074",
+      "title": "焰境之灵",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10074.webp",
+      "alt": "焰境之灵",
+      "label": "焰境之灵",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 2,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10074.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10074_焰境之灵.png",
+        "sourceSha256": "dfb71fc137774dcd82964b51a44f4d9677b9786a58e763c523cdc0dee7e0a107",
+        "coverSource": "10074_焰境之灵.png",
+        "coverSha256": "dfb71fc137774dcd82964b51a44f4d9677b9786a58e763c523cdc0dee7e0a107",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10076",
+      "title": "碧空之下",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10076.webp",
+      "alt": "碧空之下",
+      "label": "碧空之下",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "法兰塔"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.483,
+      "clip": "Seg1,2",
+      "source": {
+        "src": "media/lingzi/10076.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10076_碧空之下.png",
+        "sourceSha256": "53fe3bd808204c73af7413fc9cc1be6340e1561f4253cc9702174c0e32531796",
+        "coverSource": "10076_碧空之下.png",
+        "coverSha256": "53fe3bd808204c73af7413fc9cc1be6340e1561f4253cc9702174c0e32531796",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10076_碧空之下.mp4",
+        "videoSha256": "4adea8716c94c328a4059eb729986f0ca9bdf57142a89a9deda6066c86308f1d"
+      },
+      "video": {
+        "src": "media/lingzi/10076.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.483,
+        "sha256": "4adea8716c94c328a4059eb729986f0ca9bdf57142a89a9deda6066c86308f1d"
+      }
+    },
+    {
+      "id": "lingzi-10078",
+      "title": "星晚的追忆",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10078.webp",
+      "alt": "星晚的追忆",
+      "label": "星晚的追忆",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "末音"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10078.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10078_星晚的追忆.png",
+        "sourceSha256": "e14ed862182a4edd28322441c4d6bbabb9b7dd43aa470eb4dc744d005ba7478d",
+        "coverSource": "10078_星晚的追忆.png",
+        "coverSha256": "e14ed862182a4edd28322441c4d6bbabb9b7dd43aa470eb4dc744d005ba7478d",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10078_星晚的追忆.mp4",
+        "videoSha256": "d6c02ce4664e59a41e8350d35efc6856918c486308fea11ceeb9df8f8ba1d5e9"
+      },
+      "video": {
+        "src": "media/lingzi/10078.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "d6c02ce4664e59a41e8350d35efc6856918c486308fea11ceeb9df8f8ba1d5e9"
+      }
+    },
+    {
+      "id": "lingzi-10083",
+      "title": "一梦千约",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10083.webp",
+      "alt": "一梦千约",
+      "label": "一梦千约",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "兰香子"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.5,
+      "clip": "Seg2,6",
+      "source": {
+        "src": "media/lingzi/10083.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10083_一梦千约.png",
+        "sourceSha256": "8b7d6175ee2166aac158c2e5f346bfeee9bbca936043574c94a8c24193f7d842",
+        "coverSource": "10083_一梦千约.png",
+        "coverSha256": "8b7d6175ee2166aac158c2e5f346bfeee9bbca936043574c94a8c24193f7d842",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10083_一梦千约.mp4",
+        "videoSha256": "8b40284e10be82dc73a97e9cb8b195293402e74242451e631b7678e48c66b4fc"
+      },
+      "video": {
+        "src": "media/lingzi/10083.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.5,
+        "sha256": "8b40284e10be82dc73a97e9cb8b195293402e74242451e631b7678e48c66b4fc"
+      }
+    },
+    {
+      "id": "lingzi-10084",
+      "title": "风语之愿",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10084.webp",
+      "alt": "风语之愿",
+      "label": "风语之愿",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "西芙莉雅"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10084.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10084_风语之愿.png",
+        "sourceSha256": "478dd4826700c21b1747d735714f2c8184ffabbebb63e5a197a2a7a3a9c84858",
+        "coverSource": "10084_风语之愿.png",
+        "coverSha256": "478dd4826700c21b1747d735714f2c8184ffabbebb63e5a197a2a7a3a9c84858",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10084_风语之愿.mp4",
+        "videoSha256": "f187d2def15f8ee3a0de56ef349a1f59b160eebcf6fd4cb2758668285409d375"
+      },
+      "video": {
+        "src": "media/lingzi/10084.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "f187d2def15f8ee3a0de56ef349a1f59b160eebcf6fd4cb2758668285409d375"
+      }
+    },
+    {
+      "id": "lingzi-10086",
+      "title": "庭有时雨",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10086.webp",
+      "alt": "庭有时雨",
+      "label": "庭有时雨",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "源千代"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10086.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10086_庭有时雨.png",
+        "sourceSha256": "fee21cc44fa4d8c16a8924ab5768de12267d2a52e7966d0f7477fb6d35c7f858",
+        "coverSource": "10086_庭有时雨.png",
+        "coverSha256": "fee21cc44fa4d8c16a8924ab5768de12267d2a52e7966d0f7477fb6d35c7f858",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10086_庭有时雨.mp4",
+        "videoSha256": "35539ab4c7a10f80ca9f5942d3aa9c3a54b007524b412d83a29ce9b5a5bc731a"
+      },
+      "video": {
+        "src": "media/lingzi/10086.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "35539ab4c7a10f80ca9f5942d3aa9c3a54b007524b412d83a29ce9b5a5bc731a"
+      }
+    },
+    {
+      "id": "lingzi-10094",
+      "title": "陪伴",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10094.webp",
+      "alt": "陪伴",
+      "label": "陪伴",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "夏儿"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10094.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10094_陪伴.png",
+        "sourceSha256": "5d12fe0d7b4781d708525e1ad687c9b67fa1cfd15419b1260940f2a2ddf94449",
+        "coverSource": "10094_陪伴.png",
+        "coverSha256": "5d12fe0d7b4781d708525e1ad687c9b67fa1cfd15419b1260940f2a2ddf94449",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10094_陪伴.mp4",
+        "videoSha256": "3bd310fb94a82c893a6b3825e03049a3c7f6eb7ed6f906e311e8f8f02aade44e"
+      },
+      "video": {
+        "src": "media/lingzi/10094.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "3bd310fb94a82c893a6b3825e03049a3c7f6eb7ed6f906e311e8f8f02aade44e"
+      }
+    },
+    {
+      "id": "lingzi-10095",
+      "title": "甜点时光",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10095.webp",
+      "alt": "甜点时光",
+      "label": "甜点时光",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "莉莉"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 9.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10095.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10095_甜点时光.png",
+        "sourceSha256": "e59b7730f38b6fb5c333b8cd0ad8fec69b1441b806dfec8f59d62059fbe32c11",
+        "coverSource": "10095_甜点时光.png",
+        "coverSha256": "e59b7730f38b6fb5c333b8cd0ad8fec69b1441b806dfec8f59d62059fbe32c11",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10095_甜点时光.mp4",
+        "videoSha256": "34da9056966ec30e15dee3f5aaeedab751280f834d7bd2944527501d2bb19dc4"
+      },
+      "video": {
+        "src": "media/lingzi/10095.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 9.0,
+        "sha256": "34da9056966ec30e15dee3f5aaeedab751280f834d7bd2944527501d2bb19dc4"
+      }
+    },
+    {
+      "id": "lingzi-10098",
+      "title": "此身为枪",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10098.webp",
+      "alt": "此身为枪",
+      "label": "此身为枪",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "夏儿"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10098.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10098_此身为枪.png",
+        "sourceSha256": "c00b7fac7154c1f1657afc500c1932372d3985d9a698205f5265d163b7a26a0e",
+        "coverSource": "10098_此身为枪.png",
+        "coverSha256": "c00b7fac7154c1f1657afc500c1932372d3985d9a698205f5265d163b7a26a0e",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10098_此身为枪.mp4",
+        "videoSha256": "6a2dcf680cb1deb30b1e77d163de7e70c4dfa84ee0fab811b2aa756c20b2f6b6"
+      },
+      "video": {
+        "src": "media/lingzi/10098.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "6a2dcf680cb1deb30b1e77d163de7e70c4dfa84ee0fab811b2aa756c20b2f6b6"
+      }
+    },
+    {
+      "id": "lingzi-10101",
+      "title": "归来",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10101.webp",
+      "alt": "归来",
+      "label": "归来",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "法兰塔"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10101.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10101_归来.png",
+        "sourceSha256": "ee34b743f049c82fedbe7471e6ef19239352123ebcc14b5ed78407ee02a0be65",
+        "coverSource": "10101_归来.png",
+        "coverSha256": "ee34b743f049c82fedbe7471e6ef19239352123ebcc14b5ed78407ee02a0be65",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10101_归来.mp4",
+        "videoSha256": "03e9213391a1f929fe1e7f12096ddb1147cc58f515edbd995e8b4082b38f654b"
+      },
+      "video": {
+        "src": "media/lingzi/10101.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "03e9213391a1f929fe1e7f12096ddb1147cc58f515edbd995e8b4082b38f654b"
+      }
+    },
+    {
+      "id": "lingzi-10107",
+      "title": "药草大丰收",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10107.webp",
+      "alt": "药草大丰收",
+      "label": "药草大丰收",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "璐璐卡"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10107.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10107_药草大丰收.png",
+        "sourceSha256": "336f126b4eb5e8172804d53a902be0457e39c8042a2f987fe552a7f45729c975",
+        "coverSource": "10107_药草大丰收.png",
+        "coverSha256": "336f126b4eb5e8172804d53a902be0457e39c8042a2f987fe552a7f45729c975",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10107_药草大丰收.mp4",
+        "videoSha256": "dbe150803d0d8e7d95d2e5b66d2307d3314d84a098b80780c92f7371d7725044"
+      },
+      "video": {
+        "src": "media/lingzi/10107.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "dbe150803d0d8e7d95d2e5b66d2307d3314d84a098b80780c92f7371d7725044"
+      }
+    },
+    {
+      "id": "lingzi-10120",
+      "title": "来者何人",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10120.webp",
+      "alt": "来者何人",
+      "label": "来者何人",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "兰香子"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10120.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10120_来者何人.png",
+        "sourceSha256": "617de4aaa96b484165bfa3e3d1f186346209df9ce396e0165fcf4bc25629cafe",
+        "coverSource": "10120_来者何人.png",
+        "coverSha256": "617de4aaa96b484165bfa3e3d1f186346209df9ce396e0165fcf4bc25629cafe",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10120_来者何人.mp4",
+        "videoSha256": "88dc2657982b919ea9b112ef4db2cfb909e379b0a1b5d76bf762a48dfcf2c7c0"
+      },
+      "video": {
+        "src": "media/lingzi/10120.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "88dc2657982b919ea9b112ef4db2cfb909e379b0a1b5d76bf762a48dfcf2c7c0"
+      }
+    },
+    {
+      "id": "lingzi-10121",
+      "title": "折纸寄情",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10121.webp",
+      "alt": "折纸寄情",
+      "label": "折纸寄情",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "涂山小玉"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10121.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10121_折纸寄情.png",
+        "sourceSha256": "031bc74bb9e724fbe3640c88168d6c9d8d0c32a493d54a1205ef1e41d6a1bd15",
+        "coverSource": "10121_折纸寄情.png",
+        "coverSha256": "031bc74bb9e724fbe3640c88168d6c9d8d0c32a493d54a1205ef1e41d6a1bd15",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10121_折纸寄情.mp4",
+        "videoSha256": "72dd5146d6174c9961464d04ca1324cd8a0ec051788621fe4aa700c08a778064"
+      },
+      "video": {
+        "src": "media/lingzi/10121.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "72dd5146d6174c9961464d04ca1324cd8a0ec051788621fe4aa700c08a778064"
+      }
+    },
+    {
+      "id": "lingzi-10122",
+      "title": "花之舞",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10122.webp",
+      "alt": "花之舞",
+      "label": "花之舞",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "涂山小玉"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.483,
+      "clip": "Seg1,4",
+      "source": {
+        "src": "media/lingzi/10122.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10122_花之舞.png",
+        "sourceSha256": "e488e17cfafadcc1f744dfd680a6a768a75bc436890df9fc8a9e56774ba07497",
+        "coverSource": "10122_花之舞.png",
+        "coverSha256": "e488e17cfafadcc1f744dfd680a6a768a75bc436890df9fc8a9e56774ba07497",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10122_花之舞.mp4",
+        "videoSha256": "e937c5fd5dd425c4f885a1aac178c193ba3c42217a4f7ea3f1e4af95ec7bf4b4"
+      },
+      "video": {
+        "src": "media/lingzi/10122.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.483,
+        "sha256": "e937c5fd5dd425c4f885a1aac178c193ba3c42217a4f7ea3f1e4af95ec7bf4b4"
+      }
+    },
+    {
+      "id": "lingzi-10123",
+      "title": "桃芳春笺",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10123.webp",
+      "alt": "桃芳春笺",
+      "label": "桃芳春笺",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "涂山小玉"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10123.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10123_桃芳春笺.png",
+        "sourceSha256": "a541d3cbc0e2b9be3b2e1ca3037014cae878ec0e435ca7d316e54f43a490ebff",
+        "coverSource": "10123_桃芳春笺.png",
+        "coverSha256": "a541d3cbc0e2b9be3b2e1ca3037014cae878ec0e435ca7d316e54f43a490ebff",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10123_桃芳春笺.mp4",
+        "videoSha256": "b5b7b4f038a3d8ae08a0545ec1a7449ffbc9edd75682b5593dbb52cc67e4a67e"
+      },
+      "video": {
+        "src": "media/lingzi/10123.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "b5b7b4f038a3d8ae08a0545ec1a7449ffbc9edd75682b5593dbb52cc67e4a67e"
+      }
+    },
+    {
+      "id": "lingzi-10130",
+      "title": "女仆的疗养日",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10130.webp",
+      "alt": "女仆的疗养日",
+      "label": "女仆的疗养日",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "姬瑟贝露"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10130.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10130_女仆的疗养日.png",
+        "sourceSha256": "d76493b81f2a272c458c8a7aff8bc4382e427f8fe4cf7ddd42d39a3963703f6c",
+        "coverSource": "10130_女仆的疗养日.png",
+        "coverSha256": "d76493b81f2a272c458c8a7aff8bc4382e427f8fe4cf7ddd42d39a3963703f6c",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10130_女仆的疗养日.mp4",
+        "videoSha256": "47eef501db97d7ac022db68a31c615bd21a90966a98d176508049a5b263c8935"
+      },
+      "video": {
+        "src": "media/lingzi/10130.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "47eef501db97d7ac022db68a31c615bd21a90966a98d176508049a5b263c8935"
+      }
+    },
+    {
+      "id": "lingzi-10132",
+      "title": "暗中观察",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10132.webp",
+      "alt": "暗中观察",
+      "label": "暗中观察",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "米砂"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10132.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10132_暗中观察.png",
+        "sourceSha256": "140a3c44b754eb529adaf1a46076a10568fff83803133f0822598e16e82b4ac8",
+        "coverSource": "10132_暗中观察.png",
+        "coverSha256": "140a3c44b754eb529adaf1a46076a10568fff83803133f0822598e16e82b4ac8",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10132_暗中观察.mp4",
+        "videoSha256": "a2c3e215f662e581da14696879b6ff475baf64b685b98efb669bf5398fb57ce5"
+      },
+      "video": {
+        "src": "media/lingzi/10132.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "a2c3e215f662e581da14696879b6ff475baf64b685b98efb669bf5398fb57ce5"
+      }
+    },
+    {
+      "id": "lingzi-10146",
+      "title": "新生",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10146.webp",
+      "alt": "新生",
+      "label": "新生",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "米砂"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.483,
+      "clip": "Seg1,0",
+      "source": {
+        "src": "media/lingzi/10146.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10146_新生.png",
+        "sourceSha256": "cf8810afe0a20d9a8166946aa93f1aaa67771d2615e3f0a513f97d2655d77b1a",
+        "coverSource": "10146_新生.png",
+        "coverSha256": "cf8810afe0a20d9a8166946aa93f1aaa67771d2615e3f0a513f97d2655d77b1a",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10146_新生.mp4",
+        "videoSha256": "10c9ababcd623f87aeec5384ecaf923de98d645f47006f17cbacd2a5a823c920"
+      },
+      "video": {
+        "src": "media/lingzi/10146.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.483,
+        "sha256": "10c9ababcd623f87aeec5384ecaf923de98d645f47006f17cbacd2a5a823c920"
+      }
+    },
+    {
+      "id": "lingzi-10147",
+      "title": "充能时间",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10147.webp",
+      "alt": "充能时间",
+      "label": "充能时间",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "阿比"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.483,
+      "clip": "Seg1,6",
+      "source": {
+        "src": "media/lingzi/10147.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10147_充能时间.png",
+        "sourceSha256": "afdec22eb9eb7a3fc583644dfe3165a0a6ec3335b2f34faa12005c644578eef4",
+        "coverSource": "10147_充能时间.png",
+        "coverSha256": "afdec22eb9eb7a3fc583644dfe3165a0a6ec3335b2f34faa12005c644578eef4",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10147_充能时间.mp4",
+        "videoSha256": "11a77f08a202ea582a8e7b8934bff3dd7ac5080bedcee943d4ab0442d53a6de0"
+      },
+      "video": {
+        "src": "media/lingzi/10147.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.483,
+        "sha256": "11a77f08a202ea582a8e7b8934bff3dd7ac5080bedcee943d4ab0442d53a6de0"
+      }
+    },
+    {
+      "id": "lingzi-10148",
+      "title": "不思议集市",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10148.webp",
+      "alt": "不思议集市",
+      "label": "不思议集市",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "源千代"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10148.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10148_不思议集市.png",
+        "sourceSha256": "35ab6359aa995dba552a60a292505e30a5b689cdc83f25ad342adb7a0c15d8bf",
+        "coverSource": "10148_不思议集市.png",
+        "coverSha256": "35ab6359aa995dba552a60a292505e30a5b689cdc83f25ad342adb7a0c15d8bf",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10148_不思议集市.mp4",
+        "videoSha256": "b39abf25063a510c926a7f3bb6b03e4a96c0aa1867be51f8c1be7ac10bf0984a"
+      },
+      "video": {
+        "src": "media/lingzi/10148.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "b39abf25063a510c926a7f3bb6b03e4a96c0aa1867be51f8c1be7ac10bf0984a"
+      }
+    },
+    {
+      "id": "lingzi-10149",
+      "title": "失控飞行",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10149.webp",
+      "alt": "失控飞行",
+      "label": "失控飞行",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "寒悠悠"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10149.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10149_失控飞行.png",
+        "sourceSha256": "dd6414c568932cd7831f797db0483e800e6d289d9542837820446b4cf239dec6",
+        "coverSource": "10149_失控飞行.png",
+        "coverSha256": "dd6414c568932cd7831f797db0483e800e6d289d9542837820446b4cf239dec6",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10149_失控飞行.mp4",
+        "videoSha256": "82541e3f5b17eaea0b3dbf4d620dea98f71d14a9c3d9eccb6cfb675afb303fc9"
+      },
+      "video": {
+        "src": "media/lingzi/10149.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "82541e3f5b17eaea0b3dbf4d620dea98f71d14a9c3d9eccb6cfb675afb303fc9"
+      }
+    },
+    {
+      "id": "lingzi-10154",
+      "title": "月下秘仪",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10154.webp",
+      "alt": "月下秘仪",
+      "label": "月下秘仪",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "红宝石"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.5,
+      "clip": "Seg1,5",
+      "source": {
+        "src": "media/lingzi/10154.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10154_月下秘仪.png",
+        "sourceSha256": "35175c4b62451fc796f3928f172b0f371ba13fcd376e1c8f68bff6c0cd681539",
+        "coverSource": "10154_月下秘仪.png",
+        "coverSha256": "35175c4b62451fc796f3928f172b0f371ba13fcd376e1c8f68bff6c0cd681539",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10154_月下秘仪.mp4",
+        "videoSha256": "83e5bc5cb21d4dc1130c7d7a4bb33d6a1a074c383b0b0e7905725dd374165183"
+      },
+      "video": {
+        "src": "media/lingzi/10154.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.5,
+        "sha256": "83e5bc5cb21d4dc1130c7d7a4bb33d6a1a074c383b0b0e7905725dd374165183"
+      }
+    },
+    {
+      "id": "lingzi-10155",
+      "title": "恶作剧前奏",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10155.webp",
+      "alt": "恶作剧前奏",
+      "label": "恶作剧前奏",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "红宝石"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10155.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10155_恶作剧前奏.png",
+        "sourceSha256": "f6a315412b97c2f000ab3d72b704e7a12308f625720a9ea174ed733386101cab",
+        "coverSource": "10155_恶作剧前奏.png",
+        "coverSha256": "f6a315412b97c2f000ab3d72b704e7a12308f625720a9ea174ed733386101cab",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10155_恶作剧前奏.mp4",
+        "videoSha256": "e714f1f07b6239c06104a2fda52e02a4f91eaca2a316b7a149199f6f12c863d3"
+      },
+      "video": {
+        "src": "media/lingzi/10155.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "e714f1f07b6239c06104a2fda52e02a4f91eaca2a316b7a149199f6f12c863d3"
+      }
+    },
+    {
+      "id": "lingzi-10164",
+      "title": "斩尽妖影",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10164.webp",
+      "alt": "斩尽妖影",
+      "label": "斩尽妖影",
+      "badge": "CUBISM",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "cubism"
+      ],
+      "characters": [
+        "源千代"
+      ],
+      "stars": 4,
+      "engine": "cubism",
+      "duration": 5.5,
+      "clip": "Seg2,5",
+      "source": {
+        "src": "media/lingzi/10164.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10164_斩尽妖影.png",
+        "sourceSha256": "45c380ab3ba0e29440fb947e9756f116a70f8badb1930ae9ae458e7fd7e46e56",
+        "coverSource": "10164_斩尽妖影.png",
+        "coverSha256": "45c380ab3ba0e29440fb947e9756f116a70f8badb1930ae9ae458e7fd7e46e56",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10164_斩尽妖影.mp4",
+        "videoSha256": "653469d583a1ae87fca5817e8e6ed8cc0dda8ba969b20e68b1362f6cc4954aaa"
+      },
+      "video": {
+        "src": "media/lingzi/10164.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.5,
+        "sha256": "653469d583a1ae87fca5817e8e6ed8cc0dda8ba969b20e68b1362f6cc4954aaa"
+      }
+    },
+    {
+      "id": "lingzi-10170",
+      "title": "攀高的幼崽",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10170.webp",
+      "alt": "攀高的幼崽",
+      "label": "攀高的幼崽",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "卡塔露"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10170.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10170_攀高的幼崽.png",
+        "sourceSha256": "2b043272c0762fae1e03a259ae3cd33a1745cad54f7b72ca78b896c79194b579",
+        "coverSource": "10170_攀高的幼崽.png",
+        "coverSha256": "2b043272c0762fae1e03a259ae3cd33a1745cad54f7b72ca78b896c79194b579",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10170_攀高的幼崽.mp4",
+        "videoSha256": "bd9e2c18e319901ea84de590103872cd8740c7130bc5488f52921ff7d4d12bc3"
+      },
+      "video": {
+        "src": "media/lingzi/10170.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "bd9e2c18e319901ea84de590103872cd8740c7130bc5488f52921ff7d4d12bc3"
+      }
+    },
+    {
+      "id": "lingzi-10175",
+      "title": "一点都不痛",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10175.webp",
+      "alt": "一点都不痛",
+      "label": "一点都不痛",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "艾妮丝"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10175.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10175_一点都不痛.png",
+        "sourceSha256": "eb102db3155a7d14d629c07842401c82f76450d73529bf1e24f700549d162e38",
+        "coverSource": "10175_一点都不痛.png",
+        "coverSha256": "eb102db3155a7d14d629c07842401c82f76450d73529bf1e24f700549d162e38",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10175_一点都不痛.mp4",
+        "videoSha256": "d41fffed50a74f870b07e6559112d9c70f5067c01bd5692e78f8874b7b3dabb2"
+      },
+      "video": {
+        "src": "media/lingzi/10175.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "d41fffed50a74f870b07e6559112d9c70f5067c01bd5692e78f8874b7b3dabb2"
+      }
+    },
+    {
+      "id": "lingzi-10196",
+      "title": "热火朝天",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10196.webp",
+      "alt": "热火朝天",
+      "label": "热火朝天",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "忒拉拉"
+      ],
+      "stars": 4,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10196.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10196_热火朝天.png",
+        "sourceSha256": "30cb12823f11362c4c76b5902b85fe3ba4146ca2ff0491845041f9043048d530",
+        "coverSource": "10196_热火朝天.png",
+        "coverSha256": "30cb12823f11362c4c76b5902b85fe3ba4146ca2ff0491845041f9043048d530",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10197",
+      "title": "安睡吧，宝贝",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10197.webp",
+      "alt": "安睡吧，宝贝",
+      "label": "安睡吧，宝贝",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10197.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10197_安睡吧，宝贝.png",
+        "sourceSha256": "3756198b93c236fa12ffbf2a8f00cd77fe1df0400cce3792e319c5d91ca76629",
+        "coverSource": "10197_安睡吧，宝贝.png",
+        "coverSha256": "3756198b93c236fa12ffbf2a8f00cd77fe1df0400cce3792e319c5d91ca76629",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10198",
+      "title": "星之种",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10198.webp",
+      "alt": "星之种",
+      "label": "星之种",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10198.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10198_星之种.png",
+        "sourceSha256": "da332cd74d470f043eb3837645ff101c5e14d53ac1fdef39125a7756e14e2e57",
+        "coverSource": "10198_星之种.png",
+        "coverSha256": "da332cd74d470f043eb3837645ff101c5e14d53ac1fdef39125a7756e14e2e57",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10200",
+      "title": "未来之星",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10200.webp",
+      "alt": "未来之星",
+      "label": "未来之星",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "枫糖"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.667,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10200.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10200_未来之星.png",
+        "sourceSha256": "d70e42208d266e6630e995c7c16cd93c36c5fb476df324ad3d6c9f3030131937",
+        "coverSource": "10200_未来之星.png",
+        "coverSha256": "d70e42208d266e6630e995c7c16cd93c36c5fb476df324ad3d6c9f3030131937",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10200_未来之星.mp4",
+        "videoSha256": "20adb65ae32f9b8d5e7c461c8017f1c2f9ed741a9fa8040424cb4b57445af5e3"
+      },
+      "video": {
+        "src": "media/lingzi/10200.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.667,
+        "sha256": "20adb65ae32f9b8d5e7c461c8017f1c2f9ed741a9fa8040424cb4b57445af5e3"
+      }
+    },
+    {
+      "id": "lingzi-10216",
+      "title": "耕种之时",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10216.webp",
+      "alt": "耕种之时",
+      "label": "耕种之时",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10216.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10216_耕种之时.png",
+        "sourceSha256": "fc731f16403dd8531896fdb95a1fb7e6201279c4572d7ee10ba6cfd068720431",
+        "coverSource": "10216_耕种之时.png",
+        "coverSha256": "fc731f16403dd8531896fdb95a1fb7e6201279c4572d7ee10ba6cfd068720431",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10217",
+      "title": "编织温暖",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10217.webp",
+      "alt": "编织温暖",
+      "label": "编织温暖",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "姬瑟贝露"
+      ],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10217.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10217_编织温暖.png",
+        "sourceSha256": "1bafa86030d49d807024daebd7822a2a39ac5aa0bfbcddb14db04b22cda01d29",
+        "coverSource": "10217_编织温暖.png",
+        "coverSha256": "1bafa86030d49d807024daebd7822a2a39ac5aa0bfbcddb14db04b22cda01d29",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10218",
+      "title": "点滴积累",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10218.webp",
+      "alt": "点滴积累",
+      "label": "点滴积累",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "璐璐卡"
+      ],
+      "stars": 4,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10218.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10218_点滴积累.png",
+        "sourceSha256": "23a6d930197ac570474f128b65ce2beed2f227b2d01fe1ff337a0e29ff907704",
+        "coverSource": "10218_点滴积累.png",
+        "coverSha256": "23a6d930197ac570474f128b65ce2beed2f227b2d01fe1ff337a0e29ff907704",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10219",
+      "title": "迫不及待",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10219.webp",
+      "alt": "迫不及待",
+      "label": "迫不及待",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "米砂"
+      ],
+      "stars": 4,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10219.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10219_迫不及待.png",
+        "sourceSha256": "9159dbe8aa5351cfb05b7e109e4edbc485753bd02cbf5304d2d2a165e76313e8",
+        "coverSource": "10219_迫不及待.png",
+        "coverSha256": "9159dbe8aa5351cfb05b7e109e4edbc485753bd02cbf5304d2d2a165e76313e8",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10220",
+      "title": "捕捉「闪亮」",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10220.webp",
+      "alt": "捕捉「闪亮」",
+      "label": "捕捉「闪亮」",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "诺诺"
+      ],
+      "stars": 4,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10220.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10220_捕捉「闪亮」.png",
+        "sourceSha256": "ce44edd5db86b957077fa7a46c97d2ea09cf147ff1bdd349a20c7d3b995a393c",
+        "coverSource": "10220_捕捉「闪亮」.png",
+        "coverSha256": "ce44edd5db86b957077fa7a46c97d2ea09cf147ff1bdd349a20c7d3b995a393c",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10221",
+      "title": "利箭锋芒",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10221.webp",
+      "alt": "利箭锋芒",
+      "label": "利箭锋芒",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "米蒂"
+      ],
+      "stars": 4,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10221.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10221_利箭锋芒.png",
+        "sourceSha256": "2df8565b8c325d3bd5881b09efc0eaf34861a3c30ab3d63ac8aaa05fdcffc14f",
+        "coverSource": "10221_利箭锋芒.png",
+        "coverSha256": "2df8565b8c325d3bd5881b09efc0eaf34861a3c30ab3d63ac8aaa05fdcffc14f",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10222",
+      "title": "拉锯！战！",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10222.webp",
+      "alt": "拉锯！战！",
+      "label": "拉锯！战！",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "枫糖"
+      ],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10222.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10222_拉锯！战！.png",
+        "sourceSha256": "22ad219d5063c18ac79738eeacff6b6eeaef81e32cb7156d0feea99a5f0e512e",
+        "coverSource": "10222_拉锯！战！.png",
+        "coverSha256": "22ad219d5063c18ac79738eeacff6b6eeaef81e32cb7156d0feea99a5f0e512e",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10223",
+      "title": "嘟噜的自我修养",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10223.webp",
+      "alt": "嘟噜的自我修养",
+      "label": "嘟噜的自我修养",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "诺诺"
+      ],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10223.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10223_嘟噜的自我修养.png",
+        "sourceSha256": "7bd6d67b420c819026d8723ee3886417c4cc523dbd8f900bfee48645b8478233",
+        "coverSource": "10223_嘟噜的自我修养.png",
+        "coverSha256": "7bd6d67b420c819026d8723ee3886417c4cc523dbd8f900bfee48645b8478233",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10224",
+      "title": "加大火力",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10224.webp",
+      "alt": "加大火力",
+      "label": "加大火力",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "卡塔露"
+      ],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10224.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10224_加大火力.png",
+        "sourceSha256": "d6a38cf0c958d25208544ff2cd1ef00911f9b90bd191647dbd04e82e7717b0c3",
+        "coverSource": "10224_加大火力.png",
+        "coverSha256": "d6a38cf0c958d25208544ff2cd1ef00911f9b90bd191647dbd04e82e7717b0c3",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10225",
+      "title": "美味稍等片刻",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10225.webp",
+      "alt": "美味稍等片刻",
+      "label": "美味稍等片刻",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "阿比",
+        "艾妮丝"
+      ],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10225.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10225_美味稍等片刻.png",
+        "sourceSha256": "6111480e7b08946d60b3a71a0ff5d84c54ba7b1283dac40b218973100d425764",
+        "coverSource": "10225_美味稍等片刻.png",
+        "coverSha256": "6111480e7b08946d60b3a71a0ff5d84c54ba7b1283dac40b218973100d425764",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10237",
+      "title": "碧水激浪",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10237.webp",
+      "alt": "碧水激浪",
+      "label": "碧水激浪",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "夏儿"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle",
+      "source": {
+        "src": "media/lingzi/10237.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10237_碧水激浪.png",
+        "sourceSha256": "2db82ceb77a79688dd9726cee69170ad9b8b6b25bce7157997ea2fe3dd8488ef",
+        "coverSource": "10237_碧水激浪.png",
+        "coverSha256": "2db82ceb77a79688dd9726cee69170ad9b8b6b25bce7157997ea2fe3dd8488ef",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10237_碧水激浪.mp4",
+        "videoSha256": "38feacb2bc7bbee0b4b546548892b2ba5a55dc23c2ac87ab82d876898502bb27"
+      },
+      "video": {
+        "src": "media/lingzi/10237.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "38feacb2bc7bbee0b4b546548892b2ba5a55dc23c2ac87ab82d876898502bb27"
+      }
+    },
+    {
+      "id": "lingzi-10238",
+      "title": "破坏大王",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10238.webp",
+      "alt": "破坏大王",
+      "label": "破坏大王",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "阿比"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 3.333,
+      "clip": "idle",
+      "source": {
+        "src": "media/lingzi/10238.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10238_破坏大王.png",
+        "sourceSha256": "08c06cbc0b44e623080494305aa9a6984cdcf4a6eaeeea596a00e5c3307f0253",
+        "coverSource": "10238_破坏大王.png",
+        "coverSha256": "08c06cbc0b44e623080494305aa9a6984cdcf4a6eaeeea596a00e5c3307f0253",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10238_破坏大王.mp4",
+        "videoSha256": "b5f8b074eb426a89035d7cedc73741115da4534bcaebb8828bd17d5f47a31562"
+      },
+      "video": {
+        "src": "media/lingzi/10238.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 3.333,
+        "sha256": "b5f8b074eb426a89035d7cedc73741115da4534bcaebb8828bd17d5f47a31562"
+      }
+    },
+    {
+      "id": "lingzi-10239",
+      "title": "猛攻对决",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10239.webp",
+      "alt": "猛攻对决",
+      "label": "猛攻对决",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "红宝石"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "z4",
+      "source": {
+        "src": "media/lingzi/10239.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10239_猛攻对决.png",
+        "sourceSha256": "b0119812a02f7ee1a5daa82e39827babee97d5e05c04fdb309ebd165638efd66",
+        "coverSource": "10239_猛攻对决.png",
+        "coverSha256": "b0119812a02f7ee1a5daa82e39827babee97d5e05c04fdb309ebd165638efd66",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10239_猛攻对决.mp4",
+        "videoSha256": "bc88daaebef8a0f84275930342219c6882fdd0ecd1eebb2bd6a8f3bf41be876e"
+      },
+      "video": {
+        "src": "media/lingzi/10239.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "bc88daaebef8a0f84275930342219c6882fdd0ecd1eebb2bd6a8f3bf41be876e"
+      }
+    },
+    {
+      "id": "lingzi-10240",
+      "title": "林间舞会",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10240.webp",
+      "alt": "林间舞会",
+      "label": "林间舞会",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "米砂"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 9.0,
+      "clip": "idie",
+      "source": {
+        "src": "media/lingzi/10240.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10240_林间舞会.png",
+        "sourceSha256": "8e04c437a7c5a6ca660ef28d4d14400dc9a8ec9449ae7648cf71cb1c9f05888d",
+        "coverSource": "10240_林间舞会.png",
+        "coverSha256": "8e04c437a7c5a6ca660ef28d4d14400dc9a8ec9449ae7648cf71cb1c9f05888d",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10240_林间舞会.mp4",
+        "videoSha256": "a6a92e9b365721de348e4d7a411fd3f730bbfbd9020ff382132d60f36c0bfc1f"
+      },
+      "video": {
+        "src": "media/lingzi/10240.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 9.0,
+        "sha256": "a6a92e9b365721de348e4d7a411fd3f730bbfbd9020ff382132d60f36c0bfc1f"
+      }
+    },
+    {
+      "id": "lingzi-10241",
+      "title": "夜栖鸮语",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10241.webp",
+      "alt": "夜栖鸮语",
+      "label": "夜栖鸮语",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "莉莉"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 3.0,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10241.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10241_夜栖鸮语.png",
+        "sourceSha256": "5835a694b8b3daed43ff964e4500dfd04f8fa0223e093cca53875c464d0dfd77",
+        "coverSource": "10241_夜栖鸮语.png",
+        "coverSha256": "5835a694b8b3daed43ff964e4500dfd04f8fa0223e093cca53875c464d0dfd77",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10241_夜栖鸮语.mp4",
+        "videoSha256": "781a0da03ee24cf929fc3bb5ef03b78c6aee1466a4b2dbd783ec6dce223c86a4"
+      },
+      "video": {
+        "src": "media/lingzi/10241.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 3.0,
+        "sha256": "781a0da03ee24cf929fc3bb5ef03b78c6aee1466a4b2dbd783ec6dce223c86a4"
+      }
+    },
+    {
+      "id": "lingzi-10248",
+      "title": "精打细算",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10248.webp",
+      "alt": "精打细算",
+      "label": "精打细算",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "佩佩"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 5.333,
+      "clip": "idle_normal",
+      "source": {
+        "src": "media/lingzi/10248.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10248_精打细算.png",
+        "sourceSha256": "c952861209714537fd132c578b1f3e4171954dfcd2fc5eeef58cd067098a9092",
+        "coverSource": "10248_精打细算.png",
+        "coverSha256": "c952861209714537fd132c578b1f3e4171954dfcd2fc5eeef58cd067098a9092",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10248_精打细算.mp4",
+        "videoSha256": "ed82126733711c0b48dca4de8d2f1d5c36a95381b25ab5b5fcb25fecd0724569"
+      },
+      "video": {
+        "src": "media/lingzi/10248.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 5.333,
+        "sha256": "ed82126733711c0b48dca4de8d2f1d5c36a95381b25ab5b5fcb25fecd0724569"
+      }
+    },
+    {
+      "id": "lingzi-10252",
+      "title": "今日风平浪静",
+      "kind": "image",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10252.webp",
+      "alt": "今日风平浪静",
+      "label": "今日风平浪静",
+      "badge": "STATIC",
+      "tags": [
+        "lingzi",
+        "official",
+        "image",
+        "static"
+      ],
+      "characters": [
+        "源千代",
+        "涂山小玉"
+      ],
+      "stars": 3,
+      "engine": "static",
+      "duration": null,
+      "clip": "",
+      "source": {
+        "src": "media/lingzi/10252.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10252_今日风平浪静.png",
+        "sourceSha256": "219692ba77d1005630cf29a0dd2901fb4310b33f88039a37daef54e0b75a9b59",
+        "coverSource": "10252_今日风平浪静.png",
+        "coverSha256": "219692ba77d1005630cf29a0dd2901fb4310b33f88039a37daef54e0b75a9b59",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306"
+      }
+    },
+    {
+      "id": "lingzi-10253",
+      "title": "星之意志",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10253.webp",
+      "alt": "星之意志",
+      "label": "星之意志",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "星临者",
+        "星临者β"
+      ],
+      "stars": 3,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "idle",
+      "source": {
+        "src": "media/lingzi/10253.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10253_星之意志.png",
+        "sourceSha256": "e8efad69ba926112249f053fc14a579fb2d74ad5a1ef1fee6bf30c76089c93bc",
+        "coverSource": "10253_星之意志.png",
+        "coverSha256": "e8efad69ba926112249f053fc14a579fb2d74ad5a1ef1fee6bf30c76089c93bc",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10253_星之意志.mp4",
+        "videoSha256": "da2ce14d47377d054f4038347246edd99c897defb663ee22720095e859343f91"
+      },
+      "video": {
+        "src": "media/lingzi/10253.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "da2ce14d47377d054f4038347246edd99c897defb663ee22720095e859343f91"
+      }
+    },
+    {
+      "id": "lingzi-10255",
+      "title": "彻底清理！",
+      "kind": "video",
+      "kindVersion": 1,
+      "cover": "media/covers/lingzi/10255.webp",
+      "alt": "彻底清理！",
+      "label": "彻底清理！",
+      "badge": "SPINE",
+      "tags": [
+        "lingzi",
+        "official",
+        "video",
+        "spine"
+      ],
+      "characters": [
+        "姬瑟贝露"
+      ],
+      "stars": 4,
+      "engine": "spine",
+      "duration": 6.0,
+      "clip": "loop_normal",
+      "source": {
+        "src": "media/lingzi/10255.png",
+        "width": 1600,
+        "height": 902
+      },
+      "provenance": {
+        "sourceProject": "Azur Promilia 官方资源",
+        "sourceFile": "10255_彻底清理！.png",
+        "sourceSha256": "ea7845cafd1c2e738f9f0066573c5c7aa97ff8b03a2dd88287f7bf4fdbe4c2eb",
+        "coverSource": "10255_彻底清理！.png",
+        "coverSha256": "ea7845cafd1c2e738f9f0066573c5c7aa97ff8b03a2dd88287f7bf4fdbe4c2eb",
+        "batch": "视频_灵子图_202612132339/_全量_源千代_20261219-0306",
+        "videoFile": "10255_彻底清理！.mp4",
+        "videoSha256": "9b1e311c49a26ebbb08d28882f8d8048e38f03544662e9b6d3c45ace4a7e5679"
+      },
+      "video": {
+        "src": "media/lingzi/10255.mp4",
+        "width": 1600,
+        "height": 902,
+        "fps": 60,
+        "duration": 6.0,
+        "sha256": "9b1e311c49a26ebbb08d28882f8d8048e38f03544662e9b6d3c45ace4a7e5679"
+      }
+    }
+  ]
+}

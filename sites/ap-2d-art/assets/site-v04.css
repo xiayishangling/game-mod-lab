@@ -1,4 +1,4 @@
-/* v0.4 candidate: full official image content.
+/* v0.4: full official image content.
    Home grouped sections use a teaser: no full role rail. The full role index
    remains on the category page. */
 .role-layout--preview{grid-template-columns:minmax(0,1fr)}

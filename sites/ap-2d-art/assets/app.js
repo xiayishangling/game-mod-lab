@@ -238,6 +238,11 @@ function sectionMeta(manifest) {
     return count + " " + unit + " · " + manifest.collections.length + " " + (manifest.groupUnit || "组") + " · 按角色分组";
   }
 
+  if (Array.isArray(manifest.views) && manifest.views.length > 0) {
+    const counts = manifest.views.map((view) => view.title + " " + (manifest.items || []).filter((item) => item.kind === view.kind).length);
+    return count + " " + unit + " · " + counts.join(" / ");
+  }
+
   const first = manifest.items?.[0];
   if (manifest.items?.length && manifest.items.every((item) => item.kind === "spine")) {
     return count + " " + unit + " · Spine " + (first?.source?.version || "4.2");
@@ -250,7 +255,7 @@ function buildFooter() {
   const footer = document.createElement("footer");
   footer.className = "site-footer";
   footer.innerHTML = '<span>AZUR PROMILIA / 2D ART ARCHIVE</span>' +
-    '<span>V0.7-D ACCEPTED · <a href="assets/vendor/THIRD_PARTY_NOTICES.md">THIRD-PARTY NOTICES</a></span>' +
+    '<span>V0.8 ACCEPTED · <a href="assets/vendor/THIRD_PARTY_NOTICES.md">THIRD-PARTY NOTICES</a></span>' +
     '<span class="site-credit site-footer-credit">素材版权归原作者 / 官方所有 · 本页仅整理展示，不作商用</span>';
   return footer;
 }
@@ -275,24 +280,25 @@ function itemHref(categoryId, itemId) {
   return "#/i/" + encodeURIComponent(categoryId) + "/" + encodeURIComponent(itemId);
 }
 
-function imageSequence(manifest, item) {
-  if (item.kind !== "image") return null;
+function mediaSequence(manifest, item) {
+  if (item.kind !== "image" && item.kind !== "video") return null;
   const entries = (manifest.items || []).filter((entry) =>
-    entry.kind === "image" && (!item.collection || entry.collection === item.collection)
+    entry.kind === item.kind && (!item.collection || entry.collection === item.collection)
   );
   const index = entries.findIndex((entry) => entry.id === item.id);
   return index >= 0 ? { entries, index } : null;
 }
 
-let activeImageFullscreen = null;
+let activeMediaFullscreen = null;
 
-function openImageFullscreen(sequence, options = {}) {
+function openMediaFullscreen(sequence, options = {}) {
   if (!sequence || !Array.isArray(sequence.entries) || !sequence.entries.length) return;
-  if (activeImageFullscreen) activeImageFullscreen.close({ sync: false, focus: false });
+  if (activeMediaFullscreen) activeMediaFullscreen.close({ sync: false, focus: false });
   const entries = sequence.entries;
   const categoryId = options.categoryId;
   const opener = options.opener || document.activeElement;
   const startIndex = Math.max(0, Math.min(entries.length - 1, Number(sequence.index) || 0));
+  const isVideo = entries[0] && entries[0].kind === "video";
   const startScroll = window.scrollY || 0;
   const previousOverflow = document.body.style.overflow;
   const controller = new AbortController();
@@ -301,16 +307,17 @@ function openImageFullscreen(sequence, options = {}) {
   let scale = 1;
   let tx = 0;
   let ty = 0;
+  let videoPlaying = Boolean(options.videoPlaying) && isVideo;
   let closed = false;
   const pointers = new Map();
   let drag = null;
   let pinch = null;
 
   const overlay = document.createElement("div");
-  overlay.className = "image-lightbox";
+  overlay.className = isVideo ? "image-lightbox is-video" : "image-lightbox";
   overlay.setAttribute("role", "dialog");
   overlay.setAttribute("aria-modal", "true");
-  overlay.setAttribute("aria-label", "图片全屏查看");
+  overlay.setAttribute("aria-label", isVideo ? "视频全屏查看" : "图片全屏查看");
   overlay.tabIndex = -1;
   overlay.innerHTML = [
     '<div class="image-lightbox-top">',
@@ -319,6 +326,7 @@ function openImageFullscreen(sequence, options = {}) {
     '</div>',
     '<div class="image-lightbox-stage" data-lightbox-stage>',
     '<img class="image-lightbox-image" data-lightbox-image alt="" draggable="false" decoding="async">',
+    '<video class="image-lightbox-video" data-lightbox-video controls muted loop playsinline preload="metadata" hidden></video>',
     '</div>',
     '<div class="image-lightbox-bottom">',
     '<button type="button" class="image-lightbox-nav" data-lightbox-nav="prev" aria-label="上一张"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg><span>上一张</span></button>',
@@ -329,6 +337,13 @@ function openImageFullscreen(sequence, options = {}) {
 
   const stage = overlay.querySelector("[data-lightbox-stage]");
   const image = overlay.querySelector("[data-lightbox-image]");
+  const video = overlay.querySelector("[data-lightbox-video]");
+  const kicker = overlay.querySelector(".image-lightbox-kicker");
+  if (isVideo) {
+    image.hidden = true;
+    video.hidden = false;
+    if (kicker) kicker.textContent = "FULLSCREEN VIDEO";
+  }
   const title = overlay.querySelector("[data-lightbox-title]");
   const count = overlay.querySelector("[data-lightbox-count]");
   const zoomLabel = overlay.querySelector("[data-lightbox-zoom]");
@@ -337,11 +352,21 @@ function openImageFullscreen(sequence, options = {}) {
   const nextButton = overlay.querySelector('[data-lightbox-nav="next"]');
   const resetButton = overlay.querySelector("[data-lightbox-reset]");
   const MAX_SCALE = 4;
+  if (isVideo) {
+    const prevSpan = prevButton.querySelector("span");
+    const nextSpan = nextButton.querySelector("span");
+    if (prevSpan) prevSpan.textContent = "上一个";
+    if (nextSpan) nextSpan.textContent = "下一个";
+    prevButton.setAttribute("aria-label", "上一个");
+    nextButton.setAttribute("aria-label", "下一个");
+  }
 
   document.body.append(overlay);
   document.body.style.overflow = "hidden";
 
-  const sourceOf = (entry) => (entry.source && entry.source.src ? entry.source.src : entry.cover);
+  const sourceOf = (entry) => isVideo
+    ? (entry.video && entry.video.src ? entry.video.src : "")
+    : (entry.source && entry.source.src ? entry.source.src : entry.cover);
 
   function applyView() {
     image.style.transform = "translate3d(" + tx + "px," + ty + "px,0) scale(" + scale + ")";
@@ -364,6 +389,7 @@ function openImageFullscreen(sequence, options = {}) {
   }
 
   function resetView() {
+    if (isVideo) return;
     scale = 1;
     tx = 0;
     ty = 0;
@@ -390,13 +416,25 @@ function openImageFullscreen(sequence, options = {}) {
     index = Math.max(0, Math.min(entries.length - 1, nextIndex));
     const entry = entries[index];
     if (!entry) return;
-    image.src = sourceOf(entry);
-    image.alt = entry.alt || entry.title || "";
+    if (isVideo) {
+      const shouldPlay = index === startIndex
+        ? videoPlaying
+        : Boolean(video && !video.paused && !video.ended);
+      video.pause();
+      video.src = sourceOf(entry);
+      video.poster = entry.cover || "";
+      video.setAttribute("aria-label", "播放：" + (entry.alt || entry.title || ""));
+      video.load();
+      if (shouldPlay) video.play().catch(() => {});
+    } else {
+      image.src = sourceOf(entry);
+      image.alt = entry.alt || entry.title || "";
+      resetView();
+    }
     title.textContent = entry.title || "";
     count.textContent = String(index + 1).padStart(2, "0") + " / " + String(entries.length).padStart(2, "0");
     prevButton.disabled = index === 0;
     nextButton.disabled = index === entries.length - 1;
-    resetView();
     if (updateHistory) history.replaceState(history.state, "", itemHref(categoryId, entry.id));
     if (document.activeElement instanceof HTMLButtonElement && document.activeElement.disabled) {
       (index === 0 ? nextButton : prevButton).focus();
@@ -415,7 +453,7 @@ function openImageFullscreen(sequence, options = {}) {
     controller.abort();
     overlay.remove();
     document.body.style.overflow = previousOverflow;
-    if (activeImageFullscreen && activeImageFullscreen.close === close) activeImageFullscreen = null;
+    if (activeMediaFullscreen && activeMediaFullscreen.close === close) activeMediaFullscreen = null;
     const changed = index !== startIndex;
     const shouldSync = closeOptions.sync !== false && changed;
     if (closeOptions.focus === false) return;
@@ -431,6 +469,7 @@ function openImageFullscreen(sequence, options = {}) {
   }
 
   const zoomWheel = (event) => {
+    if (isVideo) return;
     event.preventDefault();
     zoomAt(event.clientX, event.clientY, Math.exp(-event.deltaY * 0.0015));
   };
@@ -539,14 +578,14 @@ function openImageFullscreen(sequence, options = {}) {
       go(event.key === "ArrowLeft" ? -1 : 1);
       return;
     }
-    if (event.key === "0") {
+    if (event.key === "0" && !isVideo) {
       event.preventDefault();
       event.stopPropagation();
       resetView();
       return;
     }
     if (event.key === "Tab") {
-      const focusable = Array.from(overlay.querySelectorAll("button:not([disabled])"));
+      const focusable = Array.from(overlay.querySelectorAll("button:not([disabled]), video[controls]:not([hidden])"));
       if (!focusable.length) return;
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
@@ -562,14 +601,16 @@ function openImageFullscreen(sequence, options = {}) {
 
   window.addEventListener("hashchange", () => close({ sync: false, focus: false }), { signal });
   window.addEventListener("resize", resetView, { signal });
-  activeImageFullscreen = { close };
+  activeMediaFullscreen = { close };
   setEntry(index, false);
   requestAnimationFrame(() => closeButton.focus({ preventScroll: true }));
 }
 
-function imageNavMarkup(sequence, categoryId) {
+function mediaNavMarkup(sequence, categoryId) {
   if (!sequence || sequence.entries.length < 2) return "";
   const { entries, index } = sequence;
+  const mediaKind = entries[0] ? entries[0].kind : "image";
+  const itemWord = mediaKind === "video" ? "个" : "张";
   const prev = entries[index - 1] || null;
   const next = entries[index + 1] || null;
   const arrow = (direction) =>
@@ -577,7 +618,7 @@ function imageNavMarkup(sequence, categoryId) {
     (direction === "prev" ? "M14.5 5.5 8 12l6.5 6.5" : "M9.5 5.5 16 12l-6.5 6.5") +
     '"/></svg>';
   const control = (entry, direction) => {
-    const label = direction === "prev" ? "上一张" : "下一张";
+    const label = direction === "prev" ? "上一" + itemWord : "下一" + itemWord;
     const inner = direction === "prev"
       ? arrow(direction) + "<span>" + label + "</span>"
       : "<span>" + label + "</span>" + arrow(direction);
@@ -588,7 +629,7 @@ function imageNavMarkup(sequence, categoryId) {
       esc(itemHref(categoryId, entry.id)) + '" aria-label="' + label + "：" + esc(entry.title) + '">' + inner + "</a>";
   };
   const position = String(index + 1).padStart(2, "0") + " / " + String(entries.length).padStart(2, "0");
-  return '<nav class="image-nav" id="image-nav" aria-label="图片序列">' +
+  return '<nav class="image-nav" id="media-nav" aria-label="' + (mediaKind === "video" ? "视频序列" : "图片序列") + '">' +
     control(prev, "prev") +
     '<span class="image-nav-count">' + position + "</span>" +
     control(next, "next") +
@@ -600,10 +641,11 @@ function buildCard(item, categoryId, mode) {
   const stageClass = mode === "chibi" ? "chibi-stage" : "art-frame";
   const wrapper = document.createElement("div");
   wrapper.innerHTML = `
-    <a class="card-link" href="${itemHref(categoryId, item.id)}" data-item-id="${esc(item.id)}" data-collection="${esc(item.collection || "")}">
+    <a class="card-link" href="${itemHref(categoryId, item.id)}" data-item-id="${esc(item.id)}" data-kind="${esc(item.kind)}" data-collection="${esc(item.collection || "")}" data-label="${esc(item.label || "")}">
       <article class="${cardClass}">
         <div class="${stageClass}">
           <img src="${esc(item.cover)}" alt="${esc(item.alt || item.title)}" loading="lazy" decoding="async">
+          ${item.kind === "video" ? '<span class="video-mark" aria-hidden="true"></span>' : ""}
         </div>
         <div class="card-meta">
           <span>${esc(item.label || item.title)}</span>
@@ -632,6 +674,185 @@ function buildFlat(manifest, categoryId, limit) {
   }
   const mode = shown.every((item) => item.kind === "spine") ? "chibi" : "scene";
   return buildGrid(shown, categoryId, mode);
+}
+
+function buildLingziPreview(manifest, categoryId, limit) {
+  const views = Array.isArray(manifest.views) ? manifest.views : [];
+  const view = views[0];
+  const source = (manifest.items || []).filter((item) => !view || item.kind === view.kind);
+  const shown = Number.isInteger(limit) && limit > 0 ? source.slice(0, limit) : source;
+  if (shown.length === 0) {
+    const empty = document.createElement("div");
+    empty.className = "route-status";
+    empty.textContent = "该分类暂无条目";
+    return empty;
+  }
+  return buildGrid(shown, categoryId, "scene");
+}
+
+function buildLingzi(manifest, categoryId, options = {}) {
+  const items = Array.isArray(manifest.items) ? manifest.items : [];
+  const views = Array.isArray(manifest.views) ? manifest.views : [];
+  if (views.length === 0) return buildFlat(manifest, categoryId, null);
+  const searchEnabled = Boolean(manifest.search && manifest.search.enabled);
+  const placeholder = (manifest.search && manifest.search.placeholder) || "搜角色 / 名字 / 编号";
+  const initial = views.find((view) => view.id === options.initialView || view.kind === options.initialView) || views[0];
+  let activeViewId = initial ? initial.id : "";
+  let query = "";
+
+  const browser = document.createElement("div");
+  browser.className = "lingzi-browser";
+
+  const toolbar = document.createElement("div");
+  toolbar.className = "lingzi-toolbar";
+
+  const tablist = document.createElement("div");
+  tablist.className = "lingzi-tabs";
+  tablist.setAttribute("role", "tablist");
+  tablist.setAttribute("aria-label", "灵子卡类型");
+  const tabButtons = new Map();
+  const countNodes = new Map();
+  for (const view of views) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "lingzi-tab";
+    button.dataset.lingziView = view.id;
+    button.setAttribute("role", "tab");
+    const label = document.createElement("span");
+    label.textContent = view.title;
+    const count = document.createElement("b");
+    count.dataset.lingziCount = view.id;
+    count.textContent = "0";
+    button.append(label, count);
+    tablist.append(button);
+    tabButtons.set(view.id, button);
+    countNodes.set(view.id, count);
+  }
+  toolbar.append(tablist);
+
+  let searchInput = null;
+  if (searchEnabled) {
+    const searchLabel = document.createElement("label");
+    searchLabel.className = "lingzi-search";
+    searchLabel.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>';
+    searchInput = document.createElement("input");
+    searchInput.type = "search";
+    searchInput.dataset.lingziSearch = "true";
+    searchInput.placeholder = placeholder;
+    searchInput.setAttribute("aria-label", placeholder);
+    searchInput.autocomplete = "off";
+    searchInput.spellcheck = false;
+    searchLabel.append(searchInput);
+    toolbar.append(searchLabel);
+  }
+
+  const summary = document.createElement("div");
+  summary.className = "lingzi-summary";
+  summary.dataset.lingziSummary = "true";
+  summary.setAttribute("aria-live", "polite");
+  const results = document.createElement("div");
+  results.className = "lingzi-results";
+  results.dataset.lingziResults = "true";
+  browser.append(toolbar, summary, results);
+
+  const searchIndex = new Map(items.map((item) => {
+    const terms = [
+      item.id,
+      String(item.id || "").replace(/^lingzi-/, ""),
+      item.title,
+      item.label,
+      item.engine,
+      item.badge,
+      ...(Array.isArray(item.characters) ? item.characters : []),
+      ...(Array.isArray(item.tags) ? item.tags : []),
+      item.stars === null || item.stars === undefined ? "" : String(item.stars) + "星"
+    ].filter(Boolean);
+    return [item.id, terms.join(" ").toLowerCase()];
+  }));
+
+  function getMatches() {
+    const needle = query.trim().toLowerCase();
+    if (!needle) return items;
+    return items.filter((item) => (searchIndex.get(item.id) || "").includes(needle));
+  }
+
+  function draw() {
+    const matches = getMatches();
+    const counts = {};
+    for (const view of views) {
+      counts[view.id] = matches.filter((item) => item.kind === view.kind).length;
+    }
+    for (const [id, button] of tabButtons) {
+      button.setAttribute("aria-selected", String(id === activeViewId));
+    }
+    for (const [id, node] of countNodes) {
+      node.textContent = String(counts[id] || 0);
+    }
+    const view = views.find((entry) => entry.id === activeViewId) || views[0];
+    const shown = matches.filter((item) => item.kind === view.kind);
+    summary.textContent = query.trim()
+      ? "全量命中 " + matches.length + " 张 · " + views.map((entry) => entry.title + " " + (counts[entry.id] || 0)).join(" / ")
+      : items.length + " 张 · " + views.map((entry) => entry.title + " " + (counts[entry.id] || 0)).join(" / ");
+    results.replaceChildren();
+    if (shown.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "lingzi-empty";
+      empty.textContent = query.trim() ? "没有匹配“" + query.trim() + "”的灵子卡" : "该类型暂无条目";
+      results.append(empty);
+      return;
+    }
+    results.append(buildGrid(shown, categoryId, "scene"));
+  }
+
+  tablist.addEventListener("click", (event) => {
+    const button = event.target instanceof Element ? event.target.closest("button[data-lingzi-view]") : null;
+    if (!button) return;
+    activeViewId = button.dataset.lingziView || activeViewId;
+    draw();
+  });
+
+  if (searchInput) {
+    let timer = 0;
+    let composing = false;
+    function applyQuery() {
+      query = searchInput.value;
+      const matches = getMatches();
+      if (query.trim()) {
+        const activeView = views.find((entry) => entry.id === activeViewId) || views[0];
+        const activeMatches = matches.filter((item) => activeView && item.kind === activeView.kind);
+        if (activeMatches.length === 0) {
+          const fallback = views.find((entry) => matches.some((item) => item.kind === entry.kind));
+          if (fallback) activeViewId = fallback.id;
+        }
+      }
+      draw();
+    }
+    searchInput.addEventListener("compositionstart", () => { composing = true; });
+    searchInput.addEventListener("compositionend", () => {
+      composing = false;
+      clearTimeout(timer);
+      timer = setTimeout(applyQuery, 0);
+    });
+    searchInput.addEventListener("input", () => {
+      if (composing) return;
+      clearTimeout(timer);
+      timer = setTimeout(applyQuery, 200);
+    });
+    searchInput.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        searchInput.value = "";
+        query = "";
+        draw();
+        searchInput.blur();
+        return;
+      }
+      event.stopPropagation();
+    });
+  }
+
+  draw();
+  return browser;
 }
 
 function buildGrouped(manifest, categoryId, limit, options = {}) {
@@ -736,7 +957,7 @@ function buildGrouped(manifest, categoryId, limit, options = {}) {
 
 function buildSection(manifest, categoryId, index, limit) {
   const section = document.createElement("section");
-  section.className = "archive-section";
+  section.className = "archive-section" + (Array.isArray(manifest.views) && manifest.views.length > 0 ? " archive-section--lingzi" : "");
   const titleId = "section-title-" + index;
   section.setAttribute("aria-labelledby", titleId);
 
@@ -752,9 +973,11 @@ function buildSection(manifest, categoryId, index, limit) {
       <a class="section-more quiet-link" href="#/c/${encodeURIComponent(categoryId)}"><span class="quiet-link-label">查看全部</span><svg class="quiet-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></a>
     </div>`;
 
-  const content = Array.isArray(manifest.collections) && manifest.collections.length > 0
-    ? buildGrouped(manifest, categoryId, limit, { preview: Number.isInteger(limit) && limit > 0 })
-    : buildFlat(manifest, categoryId, limit);
+  const content = Array.isArray(manifest.views) && manifest.views.length > 0
+    ? buildLingziPreview(manifest, categoryId, limit)
+    : Array.isArray(manifest.collections) && manifest.collections.length > 0
+      ? buildGrouped(manifest, categoryId, limit, { preview: Number.isInteger(limit) && limit > 0 })
+      : buildFlat(manifest, categoryId, limit);
 
   section.append(header, content);
   return section;
@@ -839,7 +1062,7 @@ async function renderHome(token) {
       <span class="display-en">2D</span>
       <span class="display-cn">美术档案</span>
     </h1>
-    <p class="hero-copy-text">充值Q版、过场图与定弦图的原始档案。<br><span>先看作品，再看信息。</span></p>
+    <p class="hero-copy-text">充值Q版、过场图、定弦图与灵子卡的原始档案。<br><span>先看作品，再看信息。</span></p>
     <div class="hero-stats">${statsHtml}</div>
     <div class="hero-cue"><i></i><span>SCROLL TO BROWSE</span></div>`;
 
@@ -918,7 +1141,9 @@ async function renderCategory(categoryId, token, requestedRoleId = "", requested
   let scrollSavedOnExit = false;
   const content = document.createElement("div");
   content.className = "category-content";
-  if (collections.length > 0) {
+  if (Array.isArray(manifest.views) && manifest.views.length > 0) {
+    content.append(buildLingzi(manifest, category.id, { initialView: focusItem?.kind || "" }));
+  } else if (collections.length > 0) {
     content.append(buildGrouped(manifest, category.id, null, {
       initialCollection: selectedRoleId,
       onSelect: (collection) => {
@@ -938,6 +1163,9 @@ async function renderCategory(categoryId, token, requestedRoleId = "", requested
     const focusId = link.dataset.itemId || "";
     const roleId = link.dataset.collection || selectedRoleId || "";
     if (!focusId) return;
+    if (link.dataset.kind === "video") {
+      try { sessionStorage.setItem("ap-lingzi-autoplay", focusId); } catch {}
+    }
     saveCategoryScroll(category.id, selectedRoleId);
     scrollSavedOnExit = true;
     replaceCategoryFocus(category.id, roleId, focusId);
@@ -1098,7 +1326,7 @@ async function renderItem(categoryId, itemId, token) {
   if (token !== routeToken) return;
   const item = (manifest.items || []).find((entry) => entry.id === itemId);
   if (!item) throw new Error("条目不存在：" + itemId);
-  const sequence = imageSequence(manifest, item);
+  const sequence = mediaSequence(manifest, item);
 
   document.body.className = "page-viewer";
   root.className = "viewer-shell";
@@ -1123,12 +1351,12 @@ async function renderItem(categoryId, itemId, token) {
       <button class="sheet-grip" type="button" data-sheet-toggle aria-label="收起或展开面板" aria-expanded="true"><span aria-hidden="true"></span></button>
       <div class="panel-head">
         <div>
-          <div class="panel-kicker">${esc((category.kicker || category.id) + " VIEWER / v0.7-d")}</div>
+          <div class="panel-kicker">${esc((category.kicker || category.id) + " VIEWER / v0.8")}</div>
           <h2>${esc(item.title)}</h2>
         </div>
         <div class="panel-meta" id="panel-meta">LOADING</div>
       </div>
-      ${imageNavMarkup(sequence, category.id)}
+      ${mediaNavMarkup(sequence, category.id)}
       <div id="viewer-controls"></div>
     </aside>`;
 
@@ -1144,28 +1372,28 @@ async function renderItem(categoryId, itemId, token) {
   const controls = document.getElementById("viewer-controls");
   const panelMeta = document.getElementById("panel-meta");
   const stageFoot = document.getElementById("stage-foot");
-  const imageNav = document.getElementById("image-nav");
+  const mediaNav = document.getElementById("media-nav");
 
   const abortController = new AbortController();
   const panel = root.querySelector(".viewer-panel");
   setupSheet(panel, abortController.signal);
   const viewerState = { disposed: false, adapter: null, abortController };
-  const goToImage = (link) => {
+  const goToMedia = (link) => {
     if (!link) return;
     const href = link.getAttribute("href");
     if (!href) return;
     history.replaceState(history.state, "", href);
     route();
   };
-  if (imageNav) {
-    imageNav.addEventListener("click", (event) => {
+  if (mediaNav) {
+    mediaNav.addEventListener("click", (event) => {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const link = event.target instanceof Element
         ? event.target.closest("a[data-image-nav]")
         : null;
       if (!link) return;
       event.preventDefault();
-      goToImage(link);
+      goToMedia(link);
     });
     window.addEventListener("keydown", (event) => {
       if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
@@ -1173,10 +1401,10 @@ async function renderItem(categoryId, itemId, token) {
       if (target instanceof HTMLElement && (target.isContentEditable || /^(?:INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return;
       const direction = event.key === "ArrowLeft" ? "prev" : event.key === "ArrowRight" ? "next" : "";
       if (!direction) return;
-      const link = imageNav.querySelector('a[data-image-nav="' + direction + '"]');
+      const link = mediaNav.querySelector('a[data-image-nav="' + direction + '"]');
       if (!link) return;
       event.preventDefault();
-      goToImage(link);
+      goToMedia(link);
     }, { signal: abortController.signal });
   }
   currentCleanup = () => {
@@ -1188,8 +1416,9 @@ async function renderItem(categoryId, itemId, token) {
   };
 
   const adapters = {
-    image: "./adapters/image.js",
-    spine: "./adapters/spine.js",
+    image: "./adapters/image.js?v=0804",
+    video: "./adapters/video.js?v=0804",
+    spine: "./adapters/spine.js?v=0804",
   };
   const adapterPath = adapters[item.kind];
 
@@ -1210,8 +1439,16 @@ async function renderItem(categoryId, itemId, token) {
       return;
     }
     viewerState.adapter = adapter;
-    if (item.kind === "image" && sequence) {
-      const openFrom = (opener) => openImageFullscreen(sequence, { categoryId: category.id, opener });
+    const capabilities = adapter.getCapabilities();
+    if (capabilities.fullscreen && sequence) {
+      const openFrom = (opener) => {
+        const detailVideo = host.querySelector(".viewer-video");
+        openMediaFullscreen(sequence, {
+          categoryId: category.id,
+          opener,
+          videoPlaying: Boolean(detailVideo && !detailVideo.paused && !detailVideo.ended),
+        });
+      };
       const imageTrigger = host.querySelector(".viewer-image");
       const fullscreenButton = controls ? controls.querySelector('[data-action="open-fullscreen"]') : null;
       if (imageTrigger) {

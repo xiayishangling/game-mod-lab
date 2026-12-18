@@ -15,6 +15,11 @@
       "id": "dingxian",
       "title": "定弦图",
       "manifest": "data/manifests/dingxian.json"
+    },
+    {
+      "id": "lingzi",
+      "title": "灵子卡",
+      "manifest": "data/manifests/lingzi.json"
     }
   ],
   "home": {
@@ -39,6 +44,10 @@
       {
         "category": "shop-q",
         "limit": 6
+      },
+      {
+        "category": "lingzi",
+        "limit": 4
       }
     ]
   }

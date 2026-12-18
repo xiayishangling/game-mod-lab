@@ -581,13 +581,6 @@ ol{margin:0;padding:0;list-style:none}
   line-height:1;
   letter-spacing:.04em;
 }
-.stage-art{
-  position:relative;
-  z-index:1;
-  width:min(62vw, 680px);
-  max-width:100%;
-}
-.stage-art img{width:100%;filter:drop-shadow(0 38px 56px rgba(0,0,0,.58))}
 .stage-foot{
   position:absolute;
   left:44px;
