@@ -60,6 +60,7 @@ body[data-theme="light"] #grades button.on{color:#fff}
 #q::-webkit-search-cancel-button{filter:grayscale(1) opacity(.6)}
 #count{color:var(--ink-2);font-size:12px;letter-spacing:.02em}
 #cap{border-top:1px solid var(--line);padding-top:10px}
+#who{display:block;color:var(--accent);font-size:12px;letter-spacing:.04em;line-height:1.45;margin-bottom:5px}
 #name{display:block;font-size:19px;letter-spacing:.06em;line-height:1.35}
 #meta{display:block;margin-top:3px;color:var(--ink-2);font-size:12px;letter-spacing:.03em}
 #strip{
@@ -103,6 +104,11 @@ body.tilt-vt #shStage{perspective:none}   /* vt 模式：透视写在 transform 
 /* 右上角工具条 */
 #tools{display:flex;gap:8px;justify-content:flex-start}
 #floatTools{position:fixed;right:16px;top:14px;display:flex;gap:8px;z-index:30}
+#floatTools a,#floatTools button{height:32px;min-width:32px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);background:var(--btn);color:var(--ink-2);border-radius:9px;
+  font:inherit;font-size:12px;line-height:1;cursor:pointer;text-decoration:none;transition:all .12s}
+#floatTools a:hover,#floatTools button:hover{color:var(--ink);border-color:var(--accent)}
+body.m-p #floatTools,body.m-l #floatTools{display:none}
 #tools button{
   width:32px;height:32px;border:1px solid var(--line);background:var(--btn);color:var(--ink-2);
   border-radius:9px;font:inherit;font-size:14px;line-height:1;cursor:pointer;
@@ -111,6 +117,21 @@ body.tilt-vt #shStage{perspective:none}   /* vt 模式：透视写在 transform 
 #tools button:hover{color:var(--ink);border-color:var(--accent)}
 #tools button.off{opacity:.42}
 #hud{position:fixed;left:12px;top:56px;white-space:pre;font:11px/1.5 ui-monospace,monospace;color:#7fd0a0;z-index:20;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+/* 更新日志弹层 */
+#logWrap{position:fixed;inset:0;z-index:90;background:rgba(3,5,9,.72);display:flex;align-items:center;justify-content:center;padding:20px}
+#logWrap[hidden]{display:none}
+#logDialog{width:min(560px,100%);max-height:min(78vh,680px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 60px var(--shadow);padding:16px 20px 6px}
+.lg-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.lg-head h2{font-size:16px;font-weight:600;letter-spacing:.06em}
+#logClose{width:30px;height:30px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink-2);font-size:18px;line-height:1;cursor:pointer}
+#logClose:hover{color:var(--ink);border-color:var(--accent)}
+.lg-entry{padding:14px 0;border-bottom:1px solid var(--line)}
+.lg-entry:last-child{border-bottom:0}
+.lg-date{font-size:11px;color:var(--ink-2);letter-spacing:.08em}
+.lg-title{font-size:14px;font-weight:600;margin:3px 0 5px;letter-spacing:.03em}
+.lg-items{margin:0 0 0 18px;padding:0;color:var(--ink);font-size:12.5px;line-height:1.9}
+.lg-msg{color:var(--ink-2);font-size:13px;padding:20px 0}
+@media (max-width:520px){#logWrap{padding:12px}#logDialog{padding:14px 16px 4px;max-height:82vh}}
 /* ==== 移动版式 ==== */
 #mTopbar,#mTop2,#mBar,#mGrip{display:none}
 body.m-p #rail{display:none !important}
@@ -128,6 +149,7 @@ body.m-p #mTop2 #grades{display:flex;gap:6px;flex:0 0 auto}
 body.m-p #mTop2 #grades button{height:32px;padding:0 10px}
 body.m-p #mTop2 #q{flex:1 1 auto;min-width:60px;height:32px}
 body.m-p #cap{position:fixed;left:16px;right:40%;bottom:calc(118px + env(safe-area-inset-bottom));text-align:left;z-index:12}
+body.m-p #who{font-size:11px;margin-bottom:2px}
 body.m-p #name{font-size:17px;line-height:1.2}
 body.m-p #meta{font-size:11px;line-height:1.35;margin-top:2px}
 body.m-p #strip{position:fixed;left:0;right:0;bottom:32px;max-height:78px;display:flex !important;flex-wrap:nowrap;
@@ -198,9 +220,9 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
     <button data-g="3">3 档</button>
     <button data-g="4">4 档</button>
   </div>
-  <input id="q" type="search" placeholder="搜名字 / 编号" autocomplete="off" spellcheck="false">
+  <input id="q" type="search" placeholder="搜角色 / 名字 / 编号" autocomplete="off" spellcheck="false">
   <div id="count"></div>
-  <div id="cap"><span id="name"></span><span id="meta"></span></div>
+  <div id="cap"><span id="who"></span><span id="name"></span><span id="meta"></span></div>
   <div id="strip"></div>
   <div class="hint">← → 翻卡 · T 换底色<br>鼠标移动看倾斜</div>
 </aside>
@@ -213,7 +235,17 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
   <div id="fail" hidden><p></p><button>重试</button></div>
 </main>
 
+<div id="floatTools">
+  <a href="https://ap-2d-art.pages.dev" target="_blank" rel="noopener" title="2D 美术档案">2D 美术</a>
+  <button id="btnLog" type="button" title="更新日志">更新日志</button>
+</div>
 
+<div id="logWrap" hidden>
+  <div id="logDialog" role="dialog" aria-modal="true" aria-labelledby="logTitle">
+    <div class="lg-head"><h2 id="logTitle">更新日志</h2><button id="logClose" type="button" aria-label="关闭">×</button></div>
+    <div id="logBody"></div>
+  </div>
+</div>
 
 <script>
 /* ==== 移动版式：缩放走 CSS 变量，不覆盖 cardshell 的 refit ==== */
@@ -256,6 +288,16 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
     b.onclick = toggle;
     return b;
   }
+  function logBtn(){
+    var b = document.createElement('button'); b.type='button'; b.title='更新日志'; b.textContent='日志';
+    b.onclick = function(){ if (window.APP && APP.log) APP.log.open(); };
+    return b;
+  }
+  function twoDBtn(){
+    var b = document.createElement('button'); b.type='button'; b.title='2D 美术档案'; b.textContent='2D';
+    b.onclick = function(){ window.open('https://ap-2d-art.pages.dev', '_blank', 'noopener'); };
+    return b;
+  }
   function enter(){
     var d = document.documentElement;
     var p = (d.requestFullscreen || d.webkitRequestFullscreen).call(d);
@@ -285,7 +327,7 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
       topbar = document.createElement('div'); topbar.id='mTopbar';
       var t = document.createElement('b'); t.textContent='灵子卡页'; topbar.appendChild(t);
       var sp = document.createElement('span'); sp.className='sp'; topbar.appendChild(sp);
-      topbar.appendChild(themeBtn()); topbar.appendChild(fsBtn());
+      topbar.appendChild(logBtn()); topbar.appendChild(twoDBtn()); topbar.appendChild(themeBtn()); topbar.appendChild(fsBtn());
       document.body.appendChild(topbar);
       top2 = document.createElement('div'); top2.id='mTop2'; document.body.appendChild(top2);
     }
@@ -294,6 +336,7 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
       var nm = document.createElement('span'); nm.className='nm'; nm.id='mNm'; bar.appendChild(nm);
       var mt = document.createElement('span'); mt.className='mt'; mt.id='mMt'; bar.appendChild(mt);
       var sp2 = document.createElement('span'); sp2.className='sp'; bar.appendChild(sp2);
+      bar.appendChild(logBtn()); bar.appendChild(twoDBtn());
       barTh = themeBtn(); bar.appendChild(barTh);
       var x = document.createElement('button'); x.type='button'; x.title='退出全屏';
       x.innerHTML = '<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>';
@@ -329,8 +372,20 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
       }
       moveTo(cap, document.body); moveTo(strip, document.body);
     }
-    else if (m === 'l'){ if (barTh){ moveTo(grades, bar, barTh); moveTo(q, bar, barTh); } moveTo(strip, document.body); moveTo(cap, document.body); }
-    else if (rail){ moveTo(grades, rail, count); moveTo(q, rail, count); moveTo(cap, rail, count); moveTo(strip, rail, hint); }
+    else if (m === 'l'){
+      /* 已归位就别再重排；boot 轮询/键盘 resize 每跑一次 apply，重插 q 会直接丢焦点 */
+      if (barTh && !(grades.parentNode === bar && q.parentNode === bar && grades.nextElementSibling === q && q.nextElementSibling === barTh)) {
+        moveTo(grades, bar, barTh); moveTo(q, bar, barTh);
+      }
+      moveTo(strip, document.body); moveTo(cap, document.body);
+    }
+    else if (rail){
+      /* 桌面同理：cap 跟着 q，顺序稳定后不再重排 */
+      if (!(grades.parentNode === rail && q.parentNode === rail && grades.nextElementSibling === q && q.nextElementSibling === cap)) {
+        moveTo(grades, rail, count); moveTo(q, rail, count); moveTo(cap, rail, count);
+      }
+      moveTo(strip, rail, hint);
+    }
   }
   function k(m){
     var W = window.innerWidth, H = window.innerHeight;
@@ -417,6 +472,7 @@ body.hide-rail #cRail svg{transform:rotate(180deg)}
 <script src="_mod/list.js"></script>
 <script src="_mod/ui.js"></script>
 <script src="_mod/hud.js"></script>
+<script src="_mod/log.js"></script>
 <script src="_mod/boot.js"></script>
 </body>
 </html>

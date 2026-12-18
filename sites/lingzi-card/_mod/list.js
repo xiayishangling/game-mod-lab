@@ -2,7 +2,7 @@
 (function (APP) {
   "use strict";
   var S = APP.state, box = null, io = null;
-  var THUMB_V = "20261213b";     /* 缩略图版本：重出缩略图就改这里，破浏览器缓存 */
+  var THUMB_V = "20261219a";     /* 缩略图版本：重出缩略图就改这里，破浏览器缓存 */
 
   function buildStrip() {
     box = document.getElementById("strip");
@@ -38,7 +38,7 @@
       var wasHidden = c.hidden;
       if (wasHidden) c.hidden = false;
       c.dataset.idx = i;
-      c.title = card.id + " " + card.name + " · " + card.stars + " 档";
+      c.title = card.id + " " + ((card.characters && card.characters.length) ? card.characters.join(" / ") + " · " : "") + card.name + " · " + card.stars + " 档";
       if (c.dataset.id !== card.id) {
         c.dataset.id = card.id;
         var im = c.firstChild;

@@ -4,7 +4,7 @@
   var S = APP.state = {
     items: [],          /* cards.json 的 cards */
     grade: "all",       /* all | 2 | 3 | 4 */
-    q: "",              /* 搜索词：名字或编号包含即可，空串=不过滤 */
+    q: "",              /* 搜索词：角色/名字/编号包含即可，空串=不过滤 */
     idx: 0,             /* 当前卡在 shown 里的下标 */
     shown: [],
     sub: []             /* 订阅者 */
@@ -14,7 +14,13 @@
     S.shown = S.items.filter(function (c) {
       if (S.grade !== "all" && String(c.stars) !== S.grade) return false;
       if (!q) return true;
-      return (c.name || "").toLowerCase().indexOf(q) >= 0 || String(c.id).indexOf(q) >= 0;
+      if ((c.name || "").toLowerCase().indexOf(q) >= 0 || String(c.id).indexOf(q) >= 0) return true;
+      var chars = c.characters || [];
+      for (var i = 0; i < chars.length; i++) {
+        if (String(chars[i]).toLowerCase().indexOf(q) >= 0) return true;
+      }
+      if (!chars.length && "通用".indexOf(q) >= 0) return true;
+      return false;
     });
     if (S.idx >= S.shown.length) S.idx = 0;
   }

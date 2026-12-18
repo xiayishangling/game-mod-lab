@@ -1,768 +1,988 @@
 {
- "count": 76,
- "generated": "2026-12-09",
- "rebuilt": "2026-12-12",
- "note": "art 指向 1600px WebP",
- "cards": [
-  {
-   "id": "10008",
-   "name": "可以吃吗",
-   "stars": 3,
-   "thumb":"_thumbs_art/10008.webp",
-   "art":"_cards_web/10008.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10011",
-   "name": "功夫是这样的！",
-   "stars": 3,
-   "thumb":"_thumbs_art/10011.webp",
-   "art":"_cards_web/10011.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10014",
-   "name": "怀疑",
-   "stars": 2,
-   "thumb":"_thumbs_art/10014.webp",
-   "art":"_cards_web/10014.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10015",
-   "name": "黯星花",
-   "stars": 2,
-   "thumb":"_thumbs_art/10015.webp",
-   "art":"_cards_web/10015.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10018",
-   "name": "飞行试验",
-   "stars": 3,
-   "thumb":"_thumbs_art/10018.webp",
-   "art":"_cards_web/10018.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10021",
-   "name": "修行中",
-   "stars": 4,
-   "thumb":"_thumbs_art/10021.webp",
-   "art":"_cards_web/10021.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10032",
-   "name": "唤灵",
-   "stars": 4,
-   "thumb":"_thumbs_art/10032.webp",
-   "art":"_cards_web/10032.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10034",
-   "name": "五谷丰登",
-   "stars": 2,
-   "thumb":"_thumbs_art/10034.webp",
-   "art":"_cards_web/10034.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10037",
-   "name": "厨房的秘密",
-   "stars": 4,
-   "thumb":"_thumbs_art/10037.webp",
-   "art":"_cards_web/10037.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10044",
-   "name": "狩猎姿态",
-   "stars": 3,
-   "thumb":"_thumbs_art/10044.webp",
-   "art":"_cards_web/10044.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10047",
-   "name": "传承",
-   "stars": 2,
-   "thumb":"_thumbs_art/10047.webp",
-   "art":"_cards_web/10047.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10048",
-   "name": "璇枢",
-   "stars": 2,
-   "thumb":"_thumbs_art/10048.webp",
-   "art":"_cards_web/10048.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10050",
-   "name": "魂引",
-   "stars": 2,
-   "thumb":"_thumbs_art/10050.webp",
-   "art":"_cards_web/10050.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10052",
-   "name": "小小木雕",
-   "stars": 2,
-   "thumb":"_thumbs_art/10052.webp",
-   "art":"_cards_web/10052.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10055",
-   "name": "远古秘钥",
-   "stars": 2,
-   "thumb":"_thumbs_art/10055.webp",
-   "art":"_cards_web/10055.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10056",
-   "name": "淳朴之音",
-   "stars": 2,
-   "thumb":"_thumbs_art/10056.webp",
-   "art":"_cards_web/10056.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10057",
-   "name": "命土",
-   "stars": 2,
-   "thumb":"_thumbs_art/10057.webp",
-   "art":"_cards_web/10057.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10058",
-   "name": "往事",
-   "stars": 2,
-   "thumb":"_thumbs_art/10058.webp",
-   "art":"_cards_web/10058.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10059",
-   "name": "禁呪",
-   "stars": 2,
-   "thumb":"_thumbs_art/10059.webp",
-   "art":"_cards_web/10059.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10060",
-   "name": "宵祝",
-   "stars": 2,
-   "thumb":"_thumbs_art/10060.webp",
-   "art":"_cards_web/10060.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10061",
-   "name": "残局",
-   "stars": 2,
-   "thumb":"_thumbs_art/10061.webp",
-   "art":"_cards_web/10061.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10062",
-   "name": "分道扬镳",
-   "stars": 2,
-   "thumb":"_thumbs_art/10062.webp",
-   "art":"_cards_web/10062.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10063",
-   "name": "屋嘟娃娃",
-   "stars": 2,
-   "thumb":"_thumbs_art/10063.webp",
-   "art":"_cards_web/10063.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10066",
-   "name": "森境之灵",
-   "stars": 2,
-   "thumb":"_thumbs_art/10066.webp",
-   "art":"_cards_web/10066.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10067",
-   "name": "水境之灵",
-   "stars": 2,
-   "thumb":"_thumbs_art/10067.webp",
-   "art":"_cards_web/10067.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10068",
-   "name": "苍鹰图腾",
-   "stars": 2,
-   "thumb":"_thumbs_art/10068.webp",
-   "art":"_cards_web/10068.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10069",
-   "name": "狼魂图腾",
-   "stars": 2,
-   "thumb":"_thumbs_art/10069.webp",
-   "art":"_cards_web/10069.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10070",
-   "name": "夜鸮图腾",
-   "stars": 2,
-   "thumb":"_thumbs_art/10070.webp",
-   "art":"_cards_web/10070.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10071",
-   "name": "羽夜的思念",
-   "stars": 4,
-   "thumb":"_thumbs_art/10071.webp",
-   "art":"_cards_web/10071.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10073",
-   "name": "岚境之灵",
-   "stars": 2,
-   "thumb":"_thumbs_art/10073.webp",
-   "art":"_cards_web/10073.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10074",
-   "name": "焰境之灵",
-   "stars": 2,
-   "thumb":"_thumbs_art/10074.webp",
-   "art":"_cards_web/10074.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10076",
-   "name": "碧空之下",
-   "stars": 4,
-   "thumb":"_thumbs_art/10076.webp",
-   "art":"_cards_web/10076.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10078",
-   "name": "星晚的追忆",
-   "stars": 3,
-   "thumb":"_thumbs_art/10078.webp",
-   "art":"_cards_web/10078.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10083",
-   "name": "一梦千约",
-   "stars": 4,
-   "thumb":"_thumbs_art/10083.webp",
-   "art":"_cards_web/10083.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10084",
-   "name": "风语之愿",
-   "stars": 3,
-   "thumb":"_thumbs_art/10084.webp",
-   "art":"_cards_web/10084.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10094",
-   "name": "陪伴",
-   "stars": 3,
-   "thumb":"_thumbs_art/10094.webp",
-   "art":"_cards_web/10094.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10095",
-   "name": "甜点时光",
-   "stars": 3,
-   "thumb":"_thumbs_art/10095.webp",
-   "art":"_cards_web/10095.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10098",
-   "name": "此身为枪",
-   "stars": 3,
-   "thumb":"_thumbs_art/10098.webp",
-   "art":"_cards_web/10098.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10101",
-   "name": "归来",
-   "stars": 3,
-   "thumb":"_thumbs_art/10101.webp",
-   "art":"_cards_web/10101.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10107",
-   "name": "药草大丰收",
-   "stars": 3,
-   "thumb":"_thumbs_art/10107.webp",
-   "art":"_cards_web/10107.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10120",
-   "name": "来者何人",
-   "stars": 3,
-   "thumb":"_thumbs_art/10120.webp",
-   "art":"_cards_web/10120.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10121",
-   "name": "折纸寄情",
-   "stars": 3,
-   "thumb":"_thumbs_art/10121.webp",
-   "art":"_cards_web/10121.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10122",
-   "name": "花之舞",
-   "stars": 4,
-   "thumb":"_thumbs_art/10122.webp",
-   "art":"_cards_web/10122.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10123",
-   "name": "桃芳春笺",
-   "stars": 3,
-   "thumb":"_thumbs_art/10123.webp",
-   "art":"_cards_web/10123.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10130",
-   "name": "女仆的疗养日",
-   "stars": 3,
-   "thumb":"_thumbs_art/10130.webp",
-   "art":"_cards_web/10130.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10132",
-   "name": "暗中观察",
-   "stars": 3,
-   "thumb":"_thumbs_art/10132.webp",
-   "art":"_cards_web/10132.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10146",
-   "name": "新生",
-   "stars": 4,
-   "thumb":"_thumbs_art/10146.webp",
-   "art":"_cards_web/10146.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10147",
-   "name": "充能时间",
-   "stars": 4,
-   "thumb":"_thumbs_art/10147.webp",
-   "art":"_cards_web/10147.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10149",
-   "name": "失控飞行",
-   "stars": 3,
-   "thumb":"_thumbs_art/10149.webp",
-   "art":"_cards_web/10149.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10154",
-   "name": "月下秘仪",
-   "stars": 4,
-   "thumb":"_thumbs_art/10154.webp",
-   "art":"_cards_web/10154.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": true
-  },
-  {
-   "id": "10155",
-   "name": "恶作剧前奏",
-   "stars": 3,
-   "thumb":"_thumbs_art/10155.webp",
-   "art":"_cards_web/10155.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10170",
-   "name": "攀高的幼崽",
-   "stars": 3,
-   "thumb":"_thumbs_art/10170.webp",
-   "art":"_cards_web/10170.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10175",
-   "name": "一点都不痛",
-   "stars": 3,
-   "thumb":"_thumbs_art/10175.webp",
-   "art":"_cards_web/10175.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10196",
-   "name": "热火朝天",
-   "stars": 4,
-   "thumb":"_thumbs_art/10196.webp",
-   "art":"_cards_web/10196.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10197",
-   "name": "安睡吧，宝贝",
-   "stars": 3,
-   "thumb":"_thumbs_art/10197.webp",
-   "art":"_cards_web/10197.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10198",
-   "name": "星之种",
-   "stars": 3,
-   "thumb":"_thumbs_art/10198.webp",
-   "art":"_cards_web/10198.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10200",
-   "name": "未来之星",
-   "stars": 3,
-   "thumb":"_thumbs_art/10200.webp",
-   "art":"_cards_web/10200.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10216",
-   "name": "耕种之时",
-   "stars": 3,
-   "thumb":"_thumbs_art/10216.webp",
-   "art":"_cards_web/10216.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10217",
-   "name": "编织温暖",
-   "stars": 3,
-   "thumb":"_thumbs_art/10217.webp",
-   "art":"_cards_web/10217.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10218",
-   "name": "点滴积累",
-   "stars": 4,
-   "thumb":"_thumbs_art/10218.webp",
-   "art":"_cards_web/10218.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10219",
-   "name": "迫不及待",
-   "stars": 4,
-   "thumb":"_thumbs_art/10219.webp",
-   "art":"_cards_web/10219.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10220",
-   "name": "捕捉「闪亮」",
-   "stars": 4,
-   "thumb":"_thumbs_art/10220.webp",
-   "art":"_cards_web/10220.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10221",
-   "name": "利箭锋芒",
-   "stars": 4,
-   "thumb":"_thumbs_art/10221.webp",
-   "art":"_cards_web/10221.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10222",
-   "name": "拉锯！战！",
-   "stars": 3,
-   "thumb":"_thumbs_art/10222.webp",
-   "art":"_cards_web/10222.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10223",
-   "name": "嘟噜的自我修养",
-   "stars": 3,
-   "thumb":"_thumbs_art/10223.webp",
-   "art":"_cards_web/10223.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10224",
-   "name": "加大火力",
-   "stars": 3,
-   "thumb":"_thumbs_art/10224.webp",
-   "art":"_cards_web/10224.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10225",
-   "name": "美味稍等片刻",
-   "stars": 3,
-   "thumb":"_thumbs_art/10225.webp",
-   "art":"_cards_web/10225.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10237",
-   "name": "碧水激浪",
-   "stars": 4,
-   "thumb":"_thumbs_art/10237.webp",
-   "art":"_cards_web/10237.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10238",
-   "name": "破坏大王",
-   "stars": 4,
-   "thumb":"_thumbs_art/10238.webp",
-   "art":"_cards_web/10238.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10239",
-   "name": "猛攻对决",
-   "stars": 4,
-   "thumb":"_thumbs_art/10239.webp",
-   "art":"_cards_web/10239.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10240",
-   "name": "林间舞会",
-   "stars": 4,
-   "thumb":"_thumbs_art/10240.webp",
-   "art":"_cards_web/10240.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10241",
-   "name": "夜栖鸮语",
-   "stars": 4,
-   "thumb":"_thumbs_art/10241.webp",
-   "art":"_cards_web/10241.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10248",
-   "name": "精打细算",
-   "stars": 3,
-   "thumb":"_thumbs_art/10248.webp",
-   "art":"_cards_web/10248.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10252",
-   "name": "今日风平浪静",
-   "stars": 3,
-   "thumb":"_thumbs_art/10252.webp",
-   "art":"_cards_web/10252.webp",
-   "sign": "layer",
-   "spine": false,
-   "blank": false
-  },
-  {
-   "id": "10253",
-   "name": "星之意志",
-   "stars": 3,
-   "thumb":"_thumbs_art/10253.webp",
-   "art":"_cards_web/10253.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  },
-  {
-   "id": "10255",
-   "name": "彻底清理！",
-   "stars": 4,
-   "thumb":"_thumbs_art/10255.webp",
-   "art":"_cards_web/10255.webp",
-   "sign": "layer",
-   "spine": true,
-   "blank": false
-  }
- ]
+  "count": 79,
+  "generated": "2026-12-09",
+  "rebuilt": "2026-12-18",
+  "note": "art 指向 1600px WebP；characters 来自任务书映射与新增三卡（10086/10148/10164）",
+  "cards": [
+    {
+      "id": "10008",
+      "name": "可以吃吗",
+      "stars": 3,
+      "thumb": "_thumbs_art/10008.webp",
+      "art": "_cards_web/10008.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "阿比"
+      ]
+    },
+    {
+      "id": "10011",
+      "name": "功夫是这样的！",
+      "stars": 3,
+      "thumb": "_thumbs_art/10011.webp",
+      "art": "_cards_web/10011.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "芃芃"
+      ]
+    },
+    {
+      "id": "10014",
+      "name": "怀疑",
+      "stars": 2,
+      "thumb": "_thumbs_art/10014.webp",
+      "art": "_cards_web/10014.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10015",
+      "name": "黯星花",
+      "stars": 2,
+      "thumb": "_thumbs_art/10015.webp",
+      "art": "_cards_web/10015.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10018",
+      "name": "飞行试验",
+      "stars": 3,
+      "thumb": "_thumbs_art/10018.webp",
+      "art": "_cards_web/10018.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "米蒂"
+      ]
+    },
+    {
+      "id": "10021",
+      "name": "修行中",
+      "stars": 4,
+      "thumb": "_thumbs_art/10021.webp",
+      "art": "_cards_web/10021.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "佩佩"
+      ]
+    },
+    {
+      "id": "10032",
+      "name": "唤灵",
+      "stars": 4,
+      "thumb": "_thumbs_art/10032.webp",
+      "art": "_cards_web/10032.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "璐璐卡"
+      ]
+    },
+    {
+      "id": "10034",
+      "name": "五谷丰登",
+      "stars": 2,
+      "thumb": "_thumbs_art/10034.webp",
+      "art": "_cards_web/10034.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10037",
+      "name": "厨房的秘密",
+      "stars": 4,
+      "thumb": "_thumbs_art/10037.webp",
+      "art": "_cards_web/10037.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "末音"
+      ]
+    },
+    {
+      "id": "10044",
+      "name": "狩猎姿态",
+      "stars": 3,
+      "thumb": "_thumbs_art/10044.webp",
+      "art": "_cards_web/10044.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "忒拉拉"
+      ]
+    },
+    {
+      "id": "10047",
+      "name": "传承",
+      "stars": 2,
+      "thumb": "_thumbs_art/10047.webp",
+      "art": "_cards_web/10047.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10048",
+      "name": "璇枢",
+      "stars": 2,
+      "thumb": "_thumbs_art/10048.webp",
+      "art": "_cards_web/10048.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10050",
+      "name": "魂引",
+      "stars": 2,
+      "thumb": "_thumbs_art/10050.webp",
+      "art": "_cards_web/10050.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10052",
+      "name": "小小木雕",
+      "stars": 2,
+      "thumb": "_thumbs_art/10052.webp",
+      "art": "_cards_web/10052.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10055",
+      "name": "远古秘钥",
+      "stars": 2,
+      "thumb": "_thumbs_art/10055.webp",
+      "art": "_cards_web/10055.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10056",
+      "name": "淳朴之音",
+      "stars": 2,
+      "thumb": "_thumbs_art/10056.webp",
+      "art": "_cards_web/10056.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10057",
+      "name": "命土",
+      "stars": 2,
+      "thumb": "_thumbs_art/10057.webp",
+      "art": "_cards_web/10057.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10058",
+      "name": "往事",
+      "stars": 2,
+      "thumb": "_thumbs_art/10058.webp",
+      "art": "_cards_web/10058.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10059",
+      "name": "禁呪",
+      "stars": 2,
+      "thumb": "_thumbs_art/10059.webp",
+      "art": "_cards_web/10059.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10060",
+      "name": "宵祝",
+      "stars": 2,
+      "thumb": "_thumbs_art/10060.webp",
+      "art": "_cards_web/10060.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10061",
+      "name": "残局",
+      "stars": 2,
+      "thumb": "_thumbs_art/10061.webp",
+      "art": "_cards_web/10061.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10062",
+      "name": "分道扬镳",
+      "stars": 2,
+      "thumb": "_thumbs_art/10062.webp",
+      "art": "_cards_web/10062.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10063",
+      "name": "屋嘟娃娃",
+      "stars": 2,
+      "thumb": "_thumbs_art/10063.webp",
+      "art": "_cards_web/10063.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "璐璐卡"
+      ]
+    },
+    {
+      "id": "10066",
+      "name": "森境之灵",
+      "stars": 2,
+      "thumb": "_thumbs_art/10066.webp",
+      "art": "_cards_web/10066.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10067",
+      "name": "水境之灵",
+      "stars": 2,
+      "thumb": "_thumbs_art/10067.webp",
+      "art": "_cards_web/10067.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10068",
+      "name": "苍鹰图腾",
+      "stars": 2,
+      "thumb": "_thumbs_art/10068.webp",
+      "art": "_cards_web/10068.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10069",
+      "name": "狼魂图腾",
+      "stars": 2,
+      "thumb": "_thumbs_art/10069.webp",
+      "art": "_cards_web/10069.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10070",
+      "name": "夜鸮图腾",
+      "stars": 2,
+      "thumb": "_thumbs_art/10070.webp",
+      "art": "_cards_web/10070.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10071",
+      "name": "羽夜的思念",
+      "stars": 4,
+      "thumb": "_thumbs_art/10071.webp",
+      "art": "_cards_web/10071.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "夏儿"
+      ]
+    },
+    {
+      "id": "10073",
+      "name": "岚境之灵",
+      "stars": 2,
+      "thumb": "_thumbs_art/10073.webp",
+      "art": "_cards_web/10073.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10074",
+      "name": "焰境之灵",
+      "stars": 2,
+      "thumb": "_thumbs_art/10074.webp",
+      "art": "_cards_web/10074.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10076",
+      "name": "碧空之下",
+      "stars": 4,
+      "thumb": "_thumbs_art/10076.webp",
+      "art": "_cards_web/10076.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "法兰塔"
+      ]
+    },
+    {
+      "id": "10078",
+      "name": "星晚的追忆",
+      "stars": 3,
+      "thumb": "_thumbs_art/10078.webp",
+      "art": "_cards_web/10078.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "末音"
+      ]
+    },
+    {
+      "id": "10083",
+      "name": "一梦千约",
+      "stars": 4,
+      "thumb": "_thumbs_art/10083.webp",
+      "art": "_cards_web/10083.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "兰香子"
+      ]
+    },
+    {
+      "id": "10084",
+      "name": "风语之愿",
+      "stars": 3,
+      "thumb": "_thumbs_art/10084.webp",
+      "art": "_cards_web/10084.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "西芙莉雅"
+      ]
+    },
+    {
+      "id": "10086",
+      "name": "庭有时雨",
+      "stars": 3,
+      "characters": [
+        "源千代"
+      ],
+      "thumb": "_thumbs_art/10086.webp",
+      "art": "_cards_web/10086.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false
+    },
+    {
+      "id": "10094",
+      "name": "陪伴",
+      "stars": 3,
+      "thumb": "_thumbs_art/10094.webp",
+      "art": "_cards_web/10094.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "夏儿"
+      ]
+    },
+    {
+      "id": "10095",
+      "name": "甜点时光",
+      "stars": 3,
+      "thumb": "_thumbs_art/10095.webp",
+      "art": "_cards_web/10095.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "莉莉"
+      ]
+    },
+    {
+      "id": "10098",
+      "name": "此身为枪",
+      "stars": 3,
+      "thumb": "_thumbs_art/10098.webp",
+      "art": "_cards_web/10098.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "夏儿"
+      ]
+    },
+    {
+      "id": "10101",
+      "name": "归来",
+      "stars": 3,
+      "thumb": "_thumbs_art/10101.webp",
+      "art": "_cards_web/10101.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "法兰塔"
+      ]
+    },
+    {
+      "id": "10107",
+      "name": "药草大丰收",
+      "stars": 3,
+      "thumb": "_thumbs_art/10107.webp",
+      "art": "_cards_web/10107.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "璐璐卡"
+      ]
+    },
+    {
+      "id": "10120",
+      "name": "来者何人",
+      "stars": 3,
+      "thumb": "_thumbs_art/10120.webp",
+      "art": "_cards_web/10120.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "兰香子"
+      ]
+    },
+    {
+      "id": "10121",
+      "name": "折纸寄情",
+      "stars": 3,
+      "thumb": "_thumbs_art/10121.webp",
+      "art": "_cards_web/10121.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "涂山小玉"
+      ]
+    },
+    {
+      "id": "10122",
+      "name": "花之舞",
+      "stars": 4,
+      "thumb": "_thumbs_art/10122.webp",
+      "art": "_cards_web/10122.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "涂山小玉"
+      ]
+    },
+    {
+      "id": "10123",
+      "name": "桃芳春笺",
+      "stars": 3,
+      "thumb": "_thumbs_art/10123.webp",
+      "art": "_cards_web/10123.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "涂山小玉"
+      ]
+    },
+    {
+      "id": "10130",
+      "name": "女仆的疗养日",
+      "stars": 3,
+      "thumb": "_thumbs_art/10130.webp",
+      "art": "_cards_web/10130.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "姬瑟贝露"
+      ]
+    },
+    {
+      "id": "10132",
+      "name": "暗中观察",
+      "stars": 3,
+      "thumb": "_thumbs_art/10132.webp",
+      "art": "_cards_web/10132.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "米砂"
+      ]
+    },
+    {
+      "id": "10146",
+      "name": "新生",
+      "stars": 4,
+      "thumb": "_thumbs_art/10146.webp",
+      "art": "_cards_web/10146.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "米砂"
+      ]
+    },
+    {
+      "id": "10147",
+      "name": "充能时间",
+      "stars": 4,
+      "thumb": "_thumbs_art/10147.webp",
+      "art": "_cards_web/10147.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "阿比"
+      ]
+    },
+    {
+      "id": "10148",
+      "name": "不思议集市",
+      "stars": 3,
+      "characters": [
+        "源千代"
+      ],
+      "thumb": "_thumbs_art/10148.webp",
+      "art": "_cards_web/10148.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false
+    },
+    {
+      "id": "10149",
+      "name": "失控飞行",
+      "stars": 3,
+      "thumb": "_thumbs_art/10149.webp",
+      "art": "_cards_web/10149.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "寒悠悠"
+      ]
+    },
+    {
+      "id": "10154",
+      "name": "月下秘仪",
+      "stars": 4,
+      "thumb": "_thumbs_art/10154.webp",
+      "art": "_cards_web/10154.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": true,
+      "characters": [
+        "红宝石"
+      ]
+    },
+    {
+      "id": "10155",
+      "name": "恶作剧前奏",
+      "stars": 3,
+      "thumb": "_thumbs_art/10155.webp",
+      "art": "_cards_web/10155.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "红宝石"
+      ]
+    },
+    {
+      "id": "10164",
+      "name": "斩尽妖影",
+      "stars": 4,
+      "characters": [
+        "源千代"
+      ],
+      "thumb": "_thumbs_art/10164.webp",
+      "art": "_cards_web/10164.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false
+    },
+    {
+      "id": "10170",
+      "name": "攀高的幼崽",
+      "stars": 3,
+      "thumb": "_thumbs_art/10170.webp",
+      "art": "_cards_web/10170.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "卡塔露"
+      ]
+    },
+    {
+      "id": "10175",
+      "name": "一点都不痛",
+      "stars": 3,
+      "thumb": "_thumbs_art/10175.webp",
+      "art": "_cards_web/10175.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "艾妮丝"
+      ]
+    },
+    {
+      "id": "10196",
+      "name": "热火朝天",
+      "stars": 4,
+      "thumb": "_thumbs_art/10196.webp",
+      "art": "_cards_web/10196.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "忒拉拉"
+      ]
+    },
+    {
+      "id": "10197",
+      "name": "安睡吧，宝贝",
+      "stars": 3,
+      "thumb": "_thumbs_art/10197.webp",
+      "art": "_cards_web/10197.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10198",
+      "name": "星之种",
+      "stars": 3,
+      "thumb": "_thumbs_art/10198.webp",
+      "art": "_cards_web/10198.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10200",
+      "name": "未来之星",
+      "stars": 3,
+      "thumb": "_thumbs_art/10200.webp",
+      "art": "_cards_web/10200.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "枫糖"
+      ]
+    },
+    {
+      "id": "10216",
+      "name": "耕种之时",
+      "stars": 3,
+      "thumb": "_thumbs_art/10216.webp",
+      "art": "_cards_web/10216.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": []
+    },
+    {
+      "id": "10217",
+      "name": "编织温暖",
+      "stars": 3,
+      "thumb": "_thumbs_art/10217.webp",
+      "art": "_cards_web/10217.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "姬瑟贝露"
+      ]
+    },
+    {
+      "id": "10218",
+      "name": "点滴积累",
+      "stars": 4,
+      "thumb": "_thumbs_art/10218.webp",
+      "art": "_cards_web/10218.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "璐璐卡"
+      ]
+    },
+    {
+      "id": "10219",
+      "name": "迫不及待",
+      "stars": 4,
+      "thumb": "_thumbs_art/10219.webp",
+      "art": "_cards_web/10219.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "米砂"
+      ]
+    },
+    {
+      "id": "10220",
+      "name": "捕捉「闪亮」",
+      "stars": 4,
+      "thumb": "_thumbs_art/10220.webp",
+      "art": "_cards_web/10220.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "诺诺"
+      ]
+    },
+    {
+      "id": "10221",
+      "name": "利箭锋芒",
+      "stars": 4,
+      "thumb": "_thumbs_art/10221.webp",
+      "art": "_cards_web/10221.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "米蒂"
+      ]
+    },
+    {
+      "id": "10222",
+      "name": "拉锯！战！",
+      "stars": 3,
+      "thumb": "_thumbs_art/10222.webp",
+      "art": "_cards_web/10222.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "枫糖"
+      ]
+    },
+    {
+      "id": "10223",
+      "name": "嘟噜的自我修养",
+      "stars": 3,
+      "thumb": "_thumbs_art/10223.webp",
+      "art": "_cards_web/10223.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "诺诺"
+      ]
+    },
+    {
+      "id": "10224",
+      "name": "加大火力",
+      "stars": 3,
+      "thumb": "_thumbs_art/10224.webp",
+      "art": "_cards_web/10224.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "卡塔露"
+      ]
+    },
+    {
+      "id": "10225",
+      "name": "美味稍等片刻",
+      "stars": 3,
+      "thumb": "_thumbs_art/10225.webp",
+      "art": "_cards_web/10225.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "阿比",
+        "艾妮丝"
+      ]
+    },
+    {
+      "id": "10237",
+      "name": "碧水激浪",
+      "stars": 4,
+      "thumb": "_thumbs_art/10237.webp",
+      "art": "_cards_web/10237.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "夏儿"
+      ]
+    },
+    {
+      "id": "10238",
+      "name": "破坏大王",
+      "stars": 4,
+      "thumb": "_thumbs_art/10238.webp",
+      "art": "_cards_web/10238.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "阿比"
+      ]
+    },
+    {
+      "id": "10239",
+      "name": "猛攻对决",
+      "stars": 4,
+      "thumb": "_thumbs_art/10239.webp",
+      "art": "_cards_web/10239.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "红宝石"
+      ]
+    },
+    {
+      "id": "10240",
+      "name": "林间舞会",
+      "stars": 4,
+      "thumb": "_thumbs_art/10240.webp",
+      "art": "_cards_web/10240.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "米砂"
+      ]
+    },
+    {
+      "id": "10241",
+      "name": "夜栖鸮语",
+      "stars": 4,
+      "thumb": "_thumbs_art/10241.webp",
+      "art": "_cards_web/10241.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "莉莉"
+      ]
+    },
+    {
+      "id": "10248",
+      "name": "精打细算",
+      "stars": 3,
+      "thumb": "_thumbs_art/10248.webp",
+      "art": "_cards_web/10248.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "佩佩"
+      ]
+    },
+    {
+      "id": "10252",
+      "name": "今日风平浪静",
+      "stars": 3,
+      "thumb": "_thumbs_art/10252.webp",
+      "art": "_cards_web/10252.webp",
+      "sign": "layer",
+      "spine": false,
+      "blank": false,
+      "characters": [
+        "源千代",
+        "涂山小玉"
+      ]
+    },
+    {
+      "id": "10253",
+      "name": "星之意志",
+      "stars": 3,
+      "thumb": "_thumbs_art/10253.webp",
+      "art": "_cards_web/10253.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "星临者",
+        "星临者β"
+      ]
+    },
+    {
+      "id": "10255",
+      "name": "彻底清理！",
+      "stars": 4,
+      "thumb": "_thumbs_art/10255.webp",
+      "art": "_cards_web/10255.webp",
+      "sign": "layer",
+      "spine": true,
+      "blank": false,
+      "characters": [
+        "姬瑟贝露"
+      ]
+    }
+  ]
 }

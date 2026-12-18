@@ -36,19 +36,40 @@
   };
   if (APP.ArtSlot && APP.ArtSlot.onState) APP.ArtSlot.onState(APP.notifyArt);
 
+  function hitRoles(q) {
+    var out = [];
+    S.shown.forEach(function (c) {
+      (c.characters || []).forEach(function (name) {
+        if (String(name).toLowerCase().indexOf(q) >= 0 && out.indexOf(name) < 0) out.push(name);
+      });
+    });
+    return out;
+  }
+
   function countText() {
     var base = "全部 " + S.items.length +
       " · 2 档 " + S.items.filter(function (x) { return x.stars === 2; }).length +
       " · 3 档 " + S.items.filter(function (x) { return x.stars === 3; }).length +
       " · 4 档 " + S.items.filter(function (x) { return x.stars === 4; }).length;
     var q = (S.q || "").trim();
-    return q ? "匹配 " + S.shown.length + " / " + S.items.length + "  · 搜「" + q + "」" : base;
+    if (!q) return base;
+    var hit = hitRoles(q.toLowerCase());
+    var prefix = hit.length ? "角色 " + hit.join(" / ") : "匹配 " + S.shown.length + " / " + S.items.length;
+    var line = prefix +
+      " · 2 档 " + S.shown.filter(function (x) { return x.stars === 2; }).length +
+      " · 3 档 " + S.shown.filter(function (x) { return x.stars === 3; }).length +
+      " · 4 档 " + S.shown.filter(function (x) { return x.stars === 4; }).length;
+    return hit.length ? line : line + " · 搜「" + q + "」";
   }
 
   function paint() {
     var c = S.cur();
     var cnt = document.getElementById("count"); if (cnt) cnt.textContent = countText();
-    if (!c) { APP.CardShell.hide(); say((S.q || "").trim() ? "没有匹配的卡" : "这一档没有卡", true); return; }
+    var who = document.getElementById("who");
+    if (!c) {
+      if (who) who.textContent = "";
+      APP.CardShell.hide(); say((S.q || "").trim() ? "没有匹配的卡" : "这一档没有卡", true); return;
+    }
     APP.CardShell.show(c);
     APP.list.mark();
     var m = (APP.Spine && APP.Spine.modelOf) ? APP.Spine.modelOf(c.id) : null;
@@ -57,6 +78,9 @@
       : (m0 && m0.engine === "cubism") ? "Cubism 动效"
       : (m && m.fit) ? "Spine 动效"
       : c.blank ? "无独立卡面（空置）" : "静图";
+    if (who) who.textContent = (c.characters && c.characters.length)
+      ? "角色 · " + c.characters.join(" / ")
+      : "通用 · 无特定角色";
     document.getElementById("name").textContent = c.name;
     document.getElementById("meta").textContent = c.id + " · " + c.stars + " 档（" +
       (c.stars === 2 ? "蓝" : c.stars === 3 ? "紫" : "金") + "） · " + anim;
@@ -87,7 +111,7 @@
     document.querySelectorAll("#grades button").forEach(function (b) {
       b.addEventListener("click", function () { grade(b.dataset.g); });
     });
-    /* 搜索：名字/编号包含即可。只过滤，不排序不高亮不记历史。Esc 清空 */
+    /* 搜索：角色/名字/编号包含即可。只过滤，不排序不高亮不记历史。Esc 清空 */
     var q = document.getElementById("q");
     if (q) {
       q.value = S.q || "";

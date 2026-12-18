@@ -1331,12 +1331,64 @@ async function route() {
   updateFullscreenButtons();
 }
 
+function setupChangelog() {
+  const openButton = document.querySelector('[data-action="open-changelog"]');
+  const dialog = document.getElementById("changelogDialog");
+  if (!openButton || !dialog) return;
+  const body = document.getElementById("changelogBody");
+  const closeButton = dialog.querySelector('[data-action="close-changelog"]');
+  let loaded = false;
+  let loading = false;
+
+  function renderLog(data) {
+    const entries = Array.isArray(data?.entries) ? data.entries : [];
+    if (!entries.length) {
+      body.innerHTML = '<p class="changelog-status">暂无更新记录。</p>';
+      return;
+    }
+    body.innerHTML = entries.map((entry) => {
+      const items = Array.isArray(entry.items) ? entry.items : [];
+      const list = items.length
+        ? "<ul>" + items.map((item) => "<li>" + esc(String(item)) + "</li>").join("") + "</ul>"
+        : "";
+      return '<article class="changelog-entry">' +
+        '<div class="changelog-entry-head"><time class="changelog-date">' + esc(String(entry.date || "")) +
+        '</time><h3>' + esc(String(entry.title || "")) + '</h3></div>' + list + "</article>";
+    }).join("");
+  }
+
+  async function loadLog() {
+    if (loading) return;
+    loading = true;
+    if (!loaded) body.innerHTML = '<p class="changelog-status">正在载入更新日志…</p>';
+    try {
+      const response = await fetch("changelog.json", { cache: "no-store" });
+      if (!response.ok) throw new Error("changelog.json " + response.status);
+      const data = await response.json();
+      renderLog(data);
+      loaded = true;
+    } catch {
+      body.innerHTML = '<p class="changelog-status">更新日志暂不可用。</p>';
+    } finally {
+      loading = false;
+    }
+  }
+
+  openButton.addEventListener("click", () => {
+    if (!dialog.open) dialog.showModal();
+    if (!loaded && !loading) loadLog();
+  });
+  if (closeButton) closeButton.addEventListener("click", () => { if (dialog.open) dialog.close(); });
+  dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+}
+
 function init() {
   if (!root) return;
   window.addEventListener("hashchange", route);
   window.addEventListener("beforeunload", clearCurrent);
   setupToTop();
   setupFullscreen();
+  setupChangelog();
   route();
 }
 

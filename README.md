@@ -8,7 +8,7 @@
 
 | 目录 | 项目 | 说明 | 状态 |
 |---|---|---|---|
-| [`sites/lingzi-card/`](sites/lingzi-card/) | 灵子卡查看器 | 76 张卡的在线浏览页，含 Spine / Cubism 动效与三态版式 | 在线 |
+| [`sites/lingzi-card/`](sites/lingzi-card/) | 灵子卡查看器 | 79 张卡的在线浏览页，含 Spine / Cubism 动效与三态版式 | 在线 |
 | [`sites/ap-2d-art/`](sites/ap-2d-art/) | 2D 美术档案 | 20 过场 / 216 定弦 / 6 Q版；图片与 Spine 查看、手机页面模板 | 在线 |
 | [`sites/silver-palace/`](sites/silver-palace/) | Silver Palace 本性查看器 | 21 位角色、126 个本性节点的静态浏览页 | 在线 |
 
@@ -20,7 +20,8 @@
 
 ### 功能
 
-- 76 张卡面，按 2 / 3 / 4 档筛选，支持名字与编号搜索
+- 79 张卡面，按 2 / 3 / 4 档筛选，支持名字与编号搜索
+- 更新日志入口与独立数据：`changelog.json`
 - 动效直出：Spine（.skel + atlas）与 Cubism 4（model3 + moc3）同页共存，切卡时释放画布
 - 三态版式：桌面 / 手机竖屏 / 手机横屏，由单一状态源驱动，不用 `@media` 切换版式
 - 手机端：`100dvh` + `env(safe-area-inset-*)`，按浏览器能力分三档降级
@@ -37,14 +38,16 @@
     _mod/ui.js         底色主题、收起、粒子层
     _mod/hud.js        顶栏与提示
     _mod/boot.js       启动与调度
-    cards.json         76 张卡的索引数据（编号 / 名字 / 档位 / 资源路径）
+    _mod/log.js        更新日志弹层
+    cards.json         79 张卡的索引数据（编号 / 名字 / 档位 / 资源路径）
+    changelog.json     更新日志数据
 
 ### 实现要点
 
 - **版式单一状态源**：JS 算一次 `mode()`，写到 `body` 的 class 上，CSS 按 class 命中；不在媒体查询里做布局切换。
 - **缩放不抢所有权**：布局缩放走 CSS 变量 `--k`，不覆盖第三方库写在元素上的 `transform`。
 - **动效生命周期**：切卡时递增 token 使旧加载失效，释放画布与纹理，控制移动端内存。
-- **验收脚本化**：33 项交互断言（用 `elementFromPoint` 判按钮是否真能点）+ 30 张卡取景回归 + 55 项覆盖场景（脚本本地维护，不随公开仓发布）。
+- **验收脚本化**：33 项交互断言（用 `elementFromPoint` 判按钮是否真能点）+ 32 张卡取景回归 + 42 个模型缩略图 + 56 项覆盖场景（脚本本地维护，不随公开仓发布）。
 
 ### 技术栈
 

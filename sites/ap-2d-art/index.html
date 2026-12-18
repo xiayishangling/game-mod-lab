@@ -82,6 +82,8 @@
     </a>
     <nav class="site-nav" id="site-nav" aria-label="内容分类"></nav>
     <div class="header-tools">
+      <button type="button" class="header-link" data-action="open-changelog" aria-haspopup="dialog" aria-controls="changelogDialog">更新日志</button>
+      <a class="header-link" href="https://lingzi-card.pages.dev" target="_blank" rel="noopener" aria-label="打开灵子卡页">灵子卡页 ↗</a>
       <button class="fs-toggle" type="button" data-fullscreen-toggle aria-label="进入全屏" title="进入全屏" hidden><span class="fs-label">全屏</span></button>
       <button type="button" class="theme-toggle" data-action="toggle-theme" aria-pressed="false" aria-label="切换到纸白主题" title="切换黑白主题">
         <span class="theme-option theme-option-light" aria-hidden="true">白</span>
@@ -90,6 +92,17 @@
       <div class="header-note"><span class="status-dot"></span><span>ACCEPTED / 07D</span></div>
     </div>
   </header>
+
+  <dialog class="changelog-dialog" id="changelogDialog" aria-labelledby="changelogTitle">
+    <div class="changelog-head">
+      <div>
+        <span class="changelog-kicker">CHANGELOG</span>
+        <h2 id="changelogTitle">更新日志</h2>
+      </div>
+      <button type="button" class="changelog-close" data-action="close-changelog" aria-label="关闭更新日志">×</button>
+    </div>
+    <div class="changelog-body" id="changelogBody" aria-live="polite"></div>
+  </dialog>
 
   <main id="app-root" class="page"></main>
 
